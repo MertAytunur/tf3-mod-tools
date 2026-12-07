@@ -13,6 +13,12 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### `maxdeck` switched off again in the test ISO
+- Owner: "no i was talking about deck level" - the top-deck patch was not what they meant. `maxdeck` is removed from
+  `TEST_FEATURES` (code kept in `build.py`); the test ISO now differs from stable only by half-price packs.
+- A search of the whole ISO found no text containing "Deck Level" / "Deck Lv" in the English data, so the in-game
+  "deck level" is not yet located; waiting for the owner to say where it is shown.
+
 ### Test ISO only: everyone uses their top deck; pack prices halved
 - Owner asked for every character's deck level set to the maximum and all pack DP costs halved. Both are new and
   unplayed, so they are `TEST_FEATURES` (`maxdeck`, `halfprice`) and only in `TF3_mod_test.iso`; the stable ISO is

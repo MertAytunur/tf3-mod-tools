@@ -13,6 +13,12 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### Half-price packs promoted to the stable ISO
+- Owner: "keep half price and move it to stable". The halving is now unconditional in `build.py` (no longer a test
+  feature); `TEST_FEATURES` is empty again, so the stable and test ISOs currently have identical game content.
+- Both ISOs rebuilt; prices verified halved and identical in all three copies of the pack table
+  (25 / 50 / 62 / 75 / 100 / 125 / 150 / 286 DP). Not checked in the in-game shop by me.
+
 ### `maxdeck` removed from the test ISO (owner changed their mind)
 - Owner: "do not make them go with only one deck please revert all of those changes". `maxdeck` is out of
   `TEST_FEATURES`; the test ISO was rebuilt and both deck functions (rel_story 0x3178, BOOT 0x58C80) were verified

@@ -1,0 +1,48 @@
+# RCP541 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+5323 Exiled Force
+5323 Exiled Force
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+4963 Nobleman of Crossout
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

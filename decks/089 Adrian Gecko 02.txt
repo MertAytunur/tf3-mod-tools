@@ -1,0 +1,48 @@
+# RCP089 - Adrian Gecko 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7264 Cloudian - Eye of the Typhoon
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+7279 Cloudian - Cirrostratus
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7280 Cloudian - Altus
+7278 Cloudian - Acid Cloud
+7278 Cloudian - Acid Cloud
+7613 Cloudian - Storm Dragon
+7613 Cloudian - Storm Dragon
+7613 Cloudian - Storm Dragon
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+7305 Cloudian Squall
+7305 Cloudian Squall
+7305 Cloudian Squall
+7270 Summon Cloud
+7270 Summon Cloud
+7270 Summon Cloud
+5908 Salvage
+5908 Salvage
+7304 Fog Control
+7269 Diamond-Dust Cyclone
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4354 Swords of Revealing Light
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+7273 Rain Storm
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

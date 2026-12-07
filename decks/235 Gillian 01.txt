@@ -1,0 +1,70 @@
+# RCP235 - Gillian 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5316 Freed the Matchless General
+5719 D.D. Warrior Lady
+5932 D.D. Assailant
+4262 D.D. Warrior
+5323 Exiled Force
+5318 Marauding Captain
+5017 Command Knight
+5488 Blade Knight
+5426 Don Zaloog
+7431 Field-Commander Rahz
+7822 X-Saber Galahad
+7821 X-Saber Anapelera
+5245 Zombyra the Dark
+6111 Ninja Grandmaster Sasuke
+6103 Mystic Swordsman LV2
+6457 Warrior Lady of the Wasteland
+5145 Goblin Attack Force
+5901 Getsu Fuhma
+7824 X-Saber Passiul
+7895 Comrade Swordsman of Landstar
+5328 Reinforcement of the Army
+5330 The Warrior Returning Alive
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5505 Enemy Controller
+5212 United We Stand
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+4861 Solemn Judgment
+4988 Dust Tornado
+
+[extra]  # 7 cards
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+7835 X-Saber Wayne
+7551 X-Saber Urbellum
+7698 Colossal Fighter
+7734 Stardust Dragon
+7898 Black Rose Dragon
+
+[side]  # 15 cards
+5243 Swift Gaia the Fierce Knight
+4368 Millennium Shield
+4764 Big Shield Gardna
+5244 Obnoxious Celtic Guard
+6333 Mid Shield Gardna
+7895 Comrade Swordsman of Landstar
+5981 Weapon Change
+7223 Symbols of Duty
+4310 Axe of Despair
+5537 Terraforming
+4317 Black Pendant
+6446 D.D. Trap Hole
+7935 Giant Trap Hole
+5624 Adhesion Trap Hole
+4691 Acid Trap Hole

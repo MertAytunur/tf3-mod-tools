@@ -1,0 +1,65 @@
+# RCP209 - Trueman 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7419 The Dark Creator
+7420 Dark Nephthys
+7418 Dark Horus
+7983 Darkness Destroyer
+7563 Darknight Parshath
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+3769 Dark Archetype
+3769 Dark Archetype
+7727 Dark Hunter
+7422 Dark Crusader
+7561 Dark Grepher
+7600 Dark Valkyria
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+3770 Dark Psycho Eye
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+7452 The Beginning of the End
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5432 Book of Moon
+5432 Book of Moon
+7519 D.D.R. - Different Dimension Reincarnation
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5675 My Body as a Shield
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+4887 Mirror Force
+7471 Escape from the Dark Dimension
+7470 Dark Illusion
+
+[extra]  # 0 cards
+
+[side]  # 15 cards
+6878 Dark Lucius LV8
+6985 Umbral Soul
+6877 Dark Lucius LV6
+4093 Dark Chimera
+4390 Dark Rabbit
+4557 Dark Elf
+6876 Dark Lucius LV4
+4119 Dark Gray
+4187 Dark Shade
+4978 Dark Bat
+4179 Dark Prisoner
+4294 Dark Artist
+4215 Winged Cleaver
+4251 Meda Bat
+4129 Dark Plant

@@ -1,0 +1,54 @@
+# RCP014 - Syrus Truesdale 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6385 Gyroid
+6385 Gyroid
+6385 Gyroid
+6044 King of the Swamp
+6044 King of the Swamp
+6258 The Earth - Hex-Sealed Fusion
+6258 The Earth - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4966 Premature Burial
+6398 Power Bond
+6748 Vehicroid Connection Zone
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+4837 Polymerization
+4837 Polymerization
+5129 Limiter Removal
+5114 Torrential Tribute
+6746 No Entry!!
+6746 No Entry!!
+6746 No Entry!!
+4887 Mirror Force
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+5124 Magic Cylinder
+5799 Sakuretsu Armor
+
+[extra]  # 6 cards
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

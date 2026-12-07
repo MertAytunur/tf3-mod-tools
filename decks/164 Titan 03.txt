@@ -1,0 +1,57 @@
+# RCP164 - Titan 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5773 Shadowknight Archfiend
+5773 Shadowknight Archfiend
+5776 Infernalqueen Archfiend
+5776 Infernalqueen Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+5772 Vilepawn Archfiend
+5774 Darkbishop Archfiend
+5778 Skull Archfiend of Lightning
+5778 Skull Archfiend of Lightning
+4054 Sangan
+5791 Pandemonium
+5791 Pandemonium
+5791 Pandemonium
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5787 Checkmate
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7708 Dark Resonator
+7708 Dark Resonator
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

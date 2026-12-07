@@ -1,0 +1,63 @@
+# RCP001 - Jaden Yuki 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7574 Honest
+7574 Honest
+6654 Dandylion
+6770 Neo-Spacian Grand Mole
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+6674 O - Oversoul
+6674 O - Oversoul
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5330 The Warrior Returning Alive
+4966 Premature Burial
+6432 Miracle Fusion
+6432 Miracle Fusion
+4887 Mirror Force
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7491 Elemental Hero Prisma
+7574 Honest
+6672 E - Emergency Call
+6674 O - Oversoul
+5236 Foolish Burial
+5236 Foolish Burial
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+6782 Future Fusion
+6653 Elemental Hero Neos
+4910 Giant Trunade
+4835 Fissure
+5114 Torrential Tribute
+
+[extra]  # 15 cards
+7806 Elemental Hero Divine Neos
+7806 Elemental Hero Divine Neos
+7806 Elemental Hero Divine Neos
+7177 Elemental Hero Magma Neos
+7177 Elemental Hero Magma Neos
+6766 Elemental Hero Aqua Neos
+6766 Elemental Hero Aqua Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+6988 Elemental Hero Glow Neos
+6988 Elemental Hero Glow Neos
+6765 Elemental Hero Dark Neos
+6765 Elemental Hero Dark Neos
+6767 Elemental Hero Flare Neos
+6767 Elemental Hero Flare Neos
+
+[side]  # 0 cards

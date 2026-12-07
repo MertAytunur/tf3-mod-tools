@@ -1,0 +1,49 @@
+# RCP196 - Kagemaru 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6565 Raviel, Lord of Phantasms
+6564 Hamon, Lord of Striking Thunder
+6563 Uria, Lord of Searing Flames
+3765 Lord of Dark Summons
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+5526 Spirit Reaper
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+5225 The Dark Door
+5225 The Dark Door
+7001 Card Trader
+7001 Card Trader
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+3720 Fallen Paradise
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5905 Smashing Ground
+4803 Brain Control
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5298 Nightmare Wheel
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 1 cards
+7342 Armityle the Chaos Phantom
+
+[side]  # 0 cards

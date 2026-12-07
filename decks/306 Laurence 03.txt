@@ -1,0 +1,57 @@
+# RCP306 - Laurence 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5320 Warrior Dai Grepher
+5320 Warrior Dai Grepher
+5320 Warrior Dai Grepher
+5719 D.D. Warrior Lady
+5932 D.D. Assailant
+5932 D.D. Assailant
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5323 Exiled Force
+5318 Marauding Captain
+5318 Marauding Captain
+5017 Command Knight
+5017 Command Knight
+5059 Gearfried the Iron Knight
+5059 Gearfried the Iron Knight
+6103 Mystic Swordsman LV2
+6103 Mystic Swordsman LV2
+4054 Sangan
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5330 The Warrior Returning Alive
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+7684 Tune Warrior
+7684 Tune Warrior
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

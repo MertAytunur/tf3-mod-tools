@@ -1,0 +1,48 @@
+# RCP506 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6075 Necroface
+6075 Necroface
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+4914 Banisher of the Light
+5719 D.D. Warrior Lady
+4597 Morphing Jar
+7413 Cyber Valley
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4909 Mystical Space Typhoon
+4821 Card Destruction
+6161 Gold Sarcophagus
+5236 Foolish Burial
+5328 Reinforcement of the Army
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

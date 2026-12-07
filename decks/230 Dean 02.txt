@@ -1,0 +1,48 @@
+# RCP230 - Dean 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6696 Voltanis the Adjudicator
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7574 Honest
+7574 Honest
+7052 Gellenduo
+7052 Gellenduo
+6000 Marshmallon
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+6217 Divine Wrath
+6217 Divine Wrath
+4804 Negate Attack
+4804 Negate Attack
+6918 Black Horn of Heaven
+6918 Black Horn of Heaven
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

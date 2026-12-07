@@ -1,0 +1,48 @@
+# RCP328 - Enzo 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+7609 Golden Ladybug
+7609 Golden Ladybug
+7609 Golden Ladybug
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5209 Marie the Fallen One
+5209 Marie the Fallen One
+5204 Cure Mermaid
+6000 Marshmallon
+5236 Foolish Burial
+5236 Foolish Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5350 Emergency Provisions
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+5134 Gravity Bind
+5994 Draining Shield
+5994 Draining Shield
+5994 Draining Shield
+4887 Mirror Force
+7400 Dimensional Prison
+7400 Dimensional Prison
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

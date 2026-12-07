@@ -1,0 +1,50 @@
+# RCP024 - Chazz Princeton 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+6236 Sacred Phoenix of Nephthys
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+6558 Gorz the Emissary of Darkness
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+7246 Herald of Creation
+7246 Herald of Creation
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4597 Morphing Jar
+6603 Treeborn Frog
+6603 Treeborn Frog
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+4835 Fissure
+4818 Scapegoat
+4803 Brain Control
+5127 Cold Wave
+5127 Cold Wave
+5432 Book of Moon
+5432 Book of Moon
+4905 Rush Recklessly
+4966 Premature Burial
+5114 Torrential Tribute
+4887 Mirror Force
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

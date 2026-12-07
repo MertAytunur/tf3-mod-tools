@@ -1,0 +1,57 @@
+# RCP452 - Mokuma 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6502 Broww, Huntsman of Dark World
+6502 Broww, Huntsman of Dark World
+6501 Beiige, Vanguard of Dark World
+6501 Beiige, Vanguard of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+4597 Morphing Jar
+4054 Sangan
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+6512 Dark World Lightning
+6512 Dark World Lightning
+4821 Card Destruction
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7708 Dark Resonator
+7708 Dark Resonator
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

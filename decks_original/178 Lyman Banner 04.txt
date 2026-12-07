@@ -1,0 +1,50 @@
+# RCP178 - Lyman Banner 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6648 Helios Trice Megistus
+6647 Helios Duo Megistus
+6647 Helios Duo Megistus
+5719 D.D. Warrior Lady
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+6646 Helios - The Primordial Sun
+6646 Helios - The Primordial Sun
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+5323 Exiled Force
+5323 Exiled Force
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+4914 Banisher of the Light
+4597 Morphing Jar
+4891 Heavy Storm
+5842 Chaos Greed
+6670 Grand Convergence
+6670 Grand Convergence
+6670 Grand Convergence
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4857 Soul Release
+4821 Card Destruction
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5675 My Body as a Shield
+5675 My Body as a Shield
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

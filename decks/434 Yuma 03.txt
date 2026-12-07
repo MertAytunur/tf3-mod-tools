@@ -1,0 +1,48 @@
+# RCP434 - Yuma 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6794 Zeta Reticulant
+6794 Zeta Reticulant
+6658 Destiny Hero - Doom Lord
+6658 Destiny Hero - Doom Lord
+6658 Destiny Hero - Doom Lord
+6784 Elemental Hero Stratos
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+4054 Sangan
+5526 Spirit Reaper
+7516 Caius the Shadow Monarch
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5236 Foolish Burial
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5609 Dark Core
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

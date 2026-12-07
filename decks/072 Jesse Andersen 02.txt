@@ -1,0 +1,48 @@
+# RCP072 - Jesse Andersen 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7171 Rainbow Dragon
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7077 Crystal Beast Cobalt Eagle
+7073 Crystal Beacon
+7073 Crystal Beacon
+7073 Crystal Beacon
+7124 Crystal Promise
+7124 Crystal Promise
+7124 Crystal Promise
+7080 Rare Value
+7080 Rare Value
+7080 Rare Value
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+5537 Terraforming
+7123 Crystal Abundance
+7123 Crystal Abundance
+7122 Crystal Blessing
+7122 Crystal Blessing
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4887 Mirror Force
+5114 Torrential Tribute
+7130 Crystal Raigeki
+7130 Crystal Raigeki
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

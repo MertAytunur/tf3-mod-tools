@@ -1,0 +1,48 @@
+# RCP150 - Fonda Fontaine 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7352 Nurse Reficule the Fallen One
+7352 Nurse Reficule the Fallen One
+7352 Nurse Reficule the Fallen One
+5877 Burning Algae
+5877 Burning Algae
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4108 Mask of Darkness
+4108 Mask of Darkness
+4054 Sangan
+6000 Marshmallon
+5526 Spirit Reaper
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5151 Rain of Mercy
+5151 Rain of Mercy
+5151 Rain of Mercy
+5743 Soul Taker
+5743 Soul Taker
+5743 Soul Taker
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+5134 Gravity Bind
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+4887 Mirror Force
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

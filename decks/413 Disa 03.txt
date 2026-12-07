@@ -1,0 +1,48 @@
+# RCP413 - Disa 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+7117 Raiza the Storm Monarch
+6114 Mobius the Frost Monarch
+5965 Zaborg the Thunder Monarch
+6558 Gorz the Emissary of Darkness
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4108 Mask of Darkness
+4108 Mask of Darkness
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+5719 D.D. Warrior Lady
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4842 Monster Reborn
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5448 Reckless Greed
+5448 Reckless Greed
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

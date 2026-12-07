@@ -1,0 +1,48 @@
+# RCP507 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6075 Necroface
+6075 Necroface
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+4914 Banisher of the Light
+6332 D.D. Survivor
+6332 D.D. Survivor
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4597 Morphing Jar
+5526 Spirit Reaper
+6000 Marshmallon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+5841 Chaos End
+5842 Chaos Greed
+6161 Gold Sarcophagus
+4821 Card Destruction
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+5432 Book of Moon
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5134 Gravity Bind
+6278 Threatening Roar
+6278 Threatening Roar
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+4861 Solemn Judgment
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

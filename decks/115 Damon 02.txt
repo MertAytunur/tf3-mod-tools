@@ -1,0 +1,48 @@
+# RCP115 - Damon 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+6417 Cyber Archfiend
+6417 Cyber Archfiend
+6417 Cyber Archfiend
+4918 Flash Assailant
+4918 Flash Assailant
+4918 Flash Assailant
+6000 Marshmallon
+5526 Spirit Reaper
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+4352 Ookazi
+4352 Ookazi
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+3721 Slash Draw
+3721 Slash Draw
+6904 Chain Strike
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+6054 Level Limit - Area B
+6438 Fire Darts
+6438 Fire Darts
+6438 Fire Darts
+5124 Magic Cylinder
+4956 Ceasefire
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+5620 Secret Barrel
+5620 Secret Barrel
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

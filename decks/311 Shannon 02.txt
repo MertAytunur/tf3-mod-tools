@@ -1,0 +1,51 @@
+# RCP311 - Shannon 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4486 Kuwagata α
+4486 Kuwagata α
+4486 Kuwagata α
+4058 Hercules Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+6044 King of the Swamp
+6044 King of the Swamp
+4723 Javelin Beetle
+4723 Javelin Beetle
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6235 Insect Knight
+6235 Insect Knight
+6235 Insect Knight
+6602 Doom Dozer
+6602 Doom Dozer
+7569 Aztekipede, the Worm Warrior
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+6996 Advanced Ritual Art
+4702 Javelin Beetle Pact
+6129 Dark Factory of Mass Production
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+
+[extra]  # 3 cards
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+
+[side]  # 0 cards

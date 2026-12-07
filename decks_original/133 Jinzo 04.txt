@@ -1,0 +1,65 @@
+# RCP133 - Jinzo 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7890 Storm Caller
+7719 Psychic Snail
+7719 Psychic Snail
+7721 Destructotron
+7721 Destructotron
+7720 Telekinetic Shocker
+7889 Power Injector
+7718 Psychic Commander
+7718 Psychic Commander
+7718 Psychic Commander
+7717 Mind Protector
+7717 Mind Protector
+7716 Krebons
+7716 Krebons
+7891 Psychic Jumper
+7891 Psychic Jumper
+7714 Mind Master
+7714 Mind Master
+7911 Teleport
+4891 Heavy Storm
+7747 Emergency Teleport
+7747 Emergency Teleport
+7747 Emergency Teleport
+4898 Snatch Steal
+4860 Change of Heart
+7745 Psi-Station
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4817 Mind Control
+4817 Mind Control
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5114 Torrential Tribute
+7789 Psychic Overload
+7789 Psychic Overload
+4887 Mirror Force
+
+[extra]  # 15 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7900 Psychic Lifetrancer
+7900 Psychic Lifetrancer
+7900 Psychic Lifetrancer
+7736 Goyo Guardian
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Urquizas
+7550 Flamvell Urquizas
+7737 Magical Android
+7737 Magical Android
+7737 Magical Android
+
+[side]  # 0 cards

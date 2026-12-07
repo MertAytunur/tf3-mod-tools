@@ -1,0 +1,50 @@
+# RCP124 - Mindy 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6262 Rescue Cat
+6262 Rescue Cat
+6340 Des Wombat
+6340 Des Wombat
+6340 Des Wombat
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+6243 Catnipped Kitty
+6243 Catnipped Kitty
+6243 Catnipped Kitty
+4597 Morphing Jar
+4891 Heavy Storm
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4966 Premature Burial
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5395 Magic Reflector
+6054 Level Limit - Area B
+5675 My Body as a Shield
+5232 Judgment of Anubis
+6281 Beast Soul Swap
+6281 Beast Soul Swap
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+4956 Ceasefire
+5990 Wall of Revealing Light
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

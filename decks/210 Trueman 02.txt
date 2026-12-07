@@ -1,0 +1,48 @@
+# RCP210 - Trueman 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7419 The Dark Creator
+7419 The Dark Creator
+7418 Dark Horus
+7418 Dark Horus
+7420 Dark Nephthys
+7420 Dark Nephthys
+7561 Dark Grepher
+7561 Dark Grepher
+7561 Dark Grepher
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+4930 Mystic Tomato
+4930 Mystic Tomato
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+6558 Gorz the Emissary of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5236 Foolish Burial
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

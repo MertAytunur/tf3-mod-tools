@@ -1,0 +1,56 @@
+# RCP317 - Faty 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4041 Dark Magician
+4041 Dark Magician
+4041 Dark Magician
+5699 Mirage Knight
+5880 Dark Magician of Chaos
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4264 Beastking of the Swamps
+4264 Beastking of the Swamps
+4054 Sangan
+5526 Spirit Reaper
+5719 D.D. Warrior Lady
+6939 Card Trooper
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+6901 Instant Fusion
+6901 Instant Fusion
+6138 Fusion Weapon
+6138 Fusion Weapon
+6431 Fusion Recovery
+5166 Thousand Knives
+6057 Dark Magic Attack
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+
+[extra]  # 8 cards
+5698 Dark Flare Knight
+5698 Dark Flare Knight
+5698 Dark Flare Knight
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+4021 Flame Swordsman
+4021 Flame Swordsman
+6128 Sanwitch
+
+[side]  # 0 cards

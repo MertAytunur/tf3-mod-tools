@@ -1,0 +1,50 @@
+# RCP104 - Professor Thelonius Viper 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7522 Evil Dragon Ananta
+7522 Evil Dragon Ananta
+7522 Evil Dragon Ananta
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+5759 Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+7546 Worm Dimikles
+7546 Worm Dimikles
+7546 Worm Dimikles
+4054 Sangan
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+4597 Morphing Jar
+4481 Sinister Serpent
+4891 Heavy Storm
+4911 Painful Choice
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+4818 Scapegoat
+7166 Snake Rain
+7166 Snake Rain
+7166 Snake Rain
+4821 Card Destruction
+4812 Graceful Charity
+4966 Premature Burial
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+5114 Torrential Tribute
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

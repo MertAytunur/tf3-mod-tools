@@ -1,0 +1,48 @@
+# RCP091 - Adrian Gecko 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5881 Manticore of Darkness
+5881 Manticore of Darkness
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+6380 Green Baboon, Defender of the Forest
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4054 Sangan
+4597 Morphing Jar
+5236 Foolish Burial
+5236 Foolish Burial
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4821 Card Destruction
+6213 Monster Reincarnation
+4842 Monster Reborn
+4966 Premature Burial
+4909 Mystical Space Typhoon
+4354 Swords of Revealing Light
+4803 Brain Control
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+7400 Dimensional Prison
+7400 Dimensional Prison
+4953 Backup Soldier
+4953 Backup Soldier
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

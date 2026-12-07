@@ -1,0 +1,48 @@
+# RCP330 - Enzo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7609 Golden Ladybug
+7609 Golden Ladybug
+7609 Golden Ladybug
+5204 Cure Mermaid
+5204 Cure Mermaid
+5882 Stealth Bird
+5882 Stealth Bird
+5209 Marie the Fallen One
+6000 Marshmallon
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5236 Foolish Burial
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+5134 Gravity Bind
+4887 Mirror Force
+5124 Magic Cylinder
+5994 Draining Shield
+5994 Draining Shield
+7400 Dimensional Prison
+7400 Dimensional Prison
+4956 Ceasefire
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

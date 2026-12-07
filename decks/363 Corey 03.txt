@@ -1,0 +1,48 @@
+# RCP363 - Corey 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5361 Kelbek
+5361 Kelbek
+4880 Wall of Illusion
+4880 Wall of Illusion
+7413 Cyber Valley
+7413 Cyber Valley
+6000 Marshmallon
+5526 Spirit Reaper
+4054 Sangan
+4597 Morphing Jar
+5496 Lava Golem
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5225 The Dark Door
+5225 The Dark Door
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+6161 Gold Sarcophagus
+4965 The Shallow Grave
+5134 Gravity Bind
+5990 Wall of Revealing Light
+4887 Mirror Force
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+7349 Dark Bribe
+7349 Dark Bribe
+5232 Judgment of Anubis
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

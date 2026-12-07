@@ -1,0 +1,53 @@
+# RCP156 - The Gambler 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4749 Barrel Dragon
+5964 Blowback Dragon
+5964 Blowback Dragon
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6879 Snipe Hunter
+7675 Twin-Barrel Dragon
+7675 Twin-Barrel Dragon
+7675 Twin-Barrel Dragon
+5599 Roulette Barrel
+5599 Roulette Barrel
+5599 Roulette Barrel
+4054 Sangan
+5424 Dice Jar
+5424 Dice Jar
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4022 Time Wizard
+4597 Morphing Jar
+4891 Heavy Storm
+6783 Overload Fusion
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+7651 Lucky Chance
+7651 Lucky Chance
+7651 Lucky Chance
+
+[extra]  # 3 cards
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+
+[side]  # 0 cards

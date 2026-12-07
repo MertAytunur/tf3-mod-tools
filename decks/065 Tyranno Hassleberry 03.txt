@@ -1,0 +1,48 @@
+# RCP065 - Tyranno Hassleberry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6816 Super Conductor Tyranno
+6816 Super Conductor Tyranno
+6816 Super Conductor Tyranno
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+7433 Black Veloci
+7433 Black Veloci
+7433 Black Veloci
+7108 Destroyersaurus
+7108 Destroyersaurus
+7108 Destroyersaurus
+5256 Gilasaurus
+5256 Gilasaurus
+5256 Gilasaurus
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+6823 Jurassic World
+6823 Jurassic World
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+6811 Fossil Excavation
+6811 Fossil Excavation
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

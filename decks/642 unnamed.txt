@@ -1,0 +1,48 @@
+# RCP642 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6502 Broww, Huntsman of Dark World
+6502 Broww, Huntsman of Dark World
+6502 Broww, Huntsman of Dark World
+6501 Beiige, Vanguard of Dark World
+6501 Beiige, Vanguard of Dark World
+6501 Beiige, Vanguard of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6974 Kahkki, Guerilla of Dark World
+7348 Mad Reloader
+7348 Mad Reloader
+4597 Morphing Jar
+4054 Sangan
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+6512 Dark World Lightning
+6512 Dark World Lightning
+5352 Dragged Down into the Grave
+5352 Dragged Down into the Grave
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+5123 Card of Safe Return
+5123 Card of Safe Return
+6515 Gateway to Dark World
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6516 The Forces of Darkness
+4887 Mirror Force
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

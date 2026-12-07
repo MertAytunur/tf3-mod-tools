@@ -1,0 +1,48 @@
+# RCP141 - Dorothy 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5285 Makyura the Destructor
+4913 Cyber Jar
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+4965 The Shallow Grave
+6541 Magical Mallet
+6541 Magical Mallet
+6541 Magical Mallet
+5231 Cathedral of Nobles
+5236 Foolish Burial
+5236 Foolish Burial
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+5431 Book of Taiyou
+5431 Book of Taiyou
+5431 Book of Taiyou
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5354 Spell Reproduction
+5354 Spell Reproduction
+5354 Spell Reproduction
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5210 Jar of Greed
+5210 Jar of Greed
+6068 Desert Sunlight
+6068 Desert Sunlight
+6068 Desert Sunlight
+5448 Reckless Greed
+5448 Reckless Greed
+5448 Reckless Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

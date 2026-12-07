@@ -1,0 +1,48 @@
+# RCP135 - Sadie 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+7203 King Pyron
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5526 Spirit Reaper
+5687 Bowganian
+5687 Bowganian
+6000 Marshmallon
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5107 Mask of the Accursed
+5107 Mask of the Accursed
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4966 Premature Burial
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP237 - Gillian 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7821 X-Saber Anapelera
+7821 X-Saber Anapelera
+7821 X-Saber Anapelera
+5719 D.D. Warrior Lady
+7822 X-Saber Galahad
+7822 X-Saber Galahad
+7822 X-Saber Galahad
+5323 Exiled Force
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+7824 X-Saber Passiul
+7824 X-Saber Passiul
+7824 X-Saber Passiul
+7823 X-Saber Palomlo
+7823 X-Saber Palomlo
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4678 Harpie's Feather Duster
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4885 Last Will
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 12 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7551 X-Saber Urbellum
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7697 Gaia Knight, the Force of Earth
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+7835 X-Saber Wayne
+
+[side]  # 0 cards

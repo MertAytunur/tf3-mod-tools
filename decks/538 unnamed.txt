@@ -1,0 +1,48 @@
+# RCP538 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6195 Pitch-Black Warwolf
+6195 Pitch-Black Warwolf
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+5323 Exiled Force
+6558 Gorz the Emissary of Darkness
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5544 Raigeki Break
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

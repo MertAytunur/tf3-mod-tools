@@ -1,0 +1,57 @@
+# RCP041 - Blair Flannigan 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5177 Maiden in Love
+5177 Maiden in Love
+5177 Maiden in Love
+6167 Silent Magician LV4
+6167 Silent Magician LV4
+6167 Silent Magician LV4
+6170 Silent Magician LV8
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7208 Crystal Seer
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7574 Honest
+7574 Honest
+5719 D.D. Warrior Lady
+6000 Marshmallon
+5178 Cupid Kiss
+5178 Cupid Kiss
+6133 Level Up!
+6133 Level Up!
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5180 Happy Marriage
+4887 Mirror Force
+5114 Torrential Tribute
+5179 Defense Maiden
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7534 Flamvell Magical
+7534 Flamvell Magical
+
+[extra]  # 9 cards
+7734 Stardust Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7549 Mist Wurm
+7737 Magical Android
+7735 Red Dragon Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

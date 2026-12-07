@@ -1,0 +1,48 @@
+# RCP314 - Yan 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5947 Warrior of Zera
+5947 Warrior of Zera
+5947 Warrior of Zera
+5976 Archlord Zerato
+5976 Archlord Zerato
+5976 Archlord Zerato
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7574 Honest
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+5023 Airknight Parshath
+5023 Airknight Parshath
+7046 Neo-Parshath, the Sky Paladin
+7052 Gellenduo
+7052 Gellenduo
+5719 D.D. Warrior Lady
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5537 Terraforming
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4842 Monster Reborn
+4966 Premature Burial
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4803 Brain Control
+5905 Smashing Ground
+5988 Light of Judgment
+5988 Light of Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

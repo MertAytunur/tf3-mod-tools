@@ -1,0 +1,64 @@
+# RCP218 - Mimicry 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+6390 Cyber Dragon
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7722 Gladiator Beast Equeste
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7287 Gladiator Beast Hoplomus
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7284 Gladiator Beast Murmillo
+4891 Heavy Storm
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5127 Cold Wave
+5127 Cold Wave
+5127 Cold Wave
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7698 Colossal Fighter
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7302 Gladiator Beast Gaiodiaz
+7898 Black Rose Dragon
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

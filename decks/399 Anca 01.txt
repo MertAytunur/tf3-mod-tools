@@ -1,0 +1,55 @@
+# RCP399 - Anca 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+5017 Command Knight
+5017 Command Knight
+5017 Command Knight
+5898 Mataza the Zapper
+5898 Mataza the Zapper
+5323 Exiled Force
+5323 Exiled Force
+5719 D.D. Warrior Lady
+5932 D.D. Assailant
+5932 D.D. Assailant
+5059 Gearfried the Iron Knight
+5059 Gearfried the Iron Knight
+4917 UFO Turtle
+4917 UFO Turtle
+4915 Giant Rat
+4915 Giant Rat
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+5327 The A. Forces
+5327 The A. Forces
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5432 Book of Moon
+5355 Shrink
+5330 The Warrior Returning Alive
+4866 Royal Decree
+4866 Royal Decree
+7684 Tune Warrior
+7684 Tune Warrior
+
+[extra]  # 7 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

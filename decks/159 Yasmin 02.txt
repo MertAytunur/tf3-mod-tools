@@ -1,0 +1,48 @@
+# RCP159 - Yasmin 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5515 Gravekeeper's Chief
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5510 Gravekeeper's Curse
+5510 Gravekeeper's Curse
+5510 Gravekeeper's Curse
+5516 Gravekeeper's Cannonholder
+5516 Gravekeeper's Cannonholder
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5526 Spirit Reaper
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+5540 Royal Tribute
+5540 Royal Tribute
+5540 Royal Tribute
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4909 Mystical Space Typhoon
+4354 Swords of Revealing Light
+5432 Book of Moon
+5432 Book of Moon
+5134 Gravity Bind
+4870 Magical Thorn
+4870 Magical Thorn
+4870 Magical Thorn
+5548 Rite of Spirit
+5548 Rite of Spirit
+4887 Mirror Force
+5124 Magic Cylinder
+5232 Judgment of Anubis
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

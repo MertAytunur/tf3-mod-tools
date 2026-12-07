@@ -1,0 +1,48 @@
+# RCP425 - Lily 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+4064 Kuriboh
+4064 Kuriboh
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+5526 Spirit Reaper
+6000 Marshmallon
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+5271 Spirit Message "I"
+5272 Spirit Message "N"
+5273 Spirit Message "A"
+5274 Spirit Message "L"
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5224 Destiny Board
+5224 Destiny Board
+5224 Destiny Board
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+6278 Threatening Roar
+6278 Threatening Roar
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

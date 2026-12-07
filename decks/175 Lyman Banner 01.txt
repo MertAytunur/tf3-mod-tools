@@ -1,0 +1,50 @@
+# RCP175 - Lyman Banner 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4762 Reflect Bounder
+4762 Reflect Bounder
+4762 Reflect Bounder
+4795 Copycat
+4795 Copycat
+6390 Cyber Dragon
+6390 Cyber Dragon
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5526 Spirit Reaper
+4054 Sangan
+4597 Morphing Jar
+6558 Gorz the Emissary of Darkness
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5505 Enemy Controller
+5505 Enemy Controller
+5977 Opti-Camouflage Armor
+5432 Book of Moon
+5432 Book of Moon
+5574 Cloning
+5574 Cloning
+5621 Physical Double
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+6858 Cyber Shadow Gardna
+5124 Magic Cylinder
+6448 Dimension Wall
+6448 Dimension Wall
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

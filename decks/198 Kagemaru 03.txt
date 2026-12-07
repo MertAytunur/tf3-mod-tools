@@ -1,0 +1,48 @@
+# RCP198 - Kagemaru 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6564 Hamon, Lord of Striking Thunder
+6564 Hamon, Lord of Striking Thunder
+4758 Jinzo
+4758 Jinzo
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5687 Bowganian
+5687 Bowganian
+5419 Swarm of Locusts
+6000 Marshmallon
+5526 Spirit Reaper
+4054 Sangan
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5225 The Dark Door
+5225 The Dark Door
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+7001 Card Trader
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+3720 Fallen Paradise
+4842 Monster Reborn
+5217 Lightning Vortex
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

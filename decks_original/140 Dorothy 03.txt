@@ -1,0 +1,48 @@
+# RCP140 - Dorothy 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4766 Dark Magician Girl
+4468 The Immortal of Thunder
+4468 The Immortal of Thunder
+4468 The Immortal of Thunder
+5695 Granadora
+5695 Granadora
+5695 Granadora
+4485 Cockroach Knight
+4485 Cockroach Knight
+4485 Cockroach Knight
+5903 Gryphon's Feather Duster
+5903 Gryphon's Feather Duster
+5903 Gryphon's Feather Duster
+5847 Thunder Crash
+5847 Thunder Crash
+5847 Thunder Crash
+4873 Sword of Deep-Seated
+4873 Sword of Deep-Seated
+4873 Sword of Deep-Seated
+5350 Emergency Provisions
+5350 Emergency Provisions
+5350 Emergency Provisions
+5792 Altar for Tribute
+5792 Altar for Tribute
+5792 Altar for Tribute
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+7235 The Gift of Greed
+7235 The Gift of Greed
+7235 The Gift of Greed
+7329 An Unfortunate Report
+7329 An Unfortunate Report
+7329 An Unfortunate Report
+7328 Foolish Revival
+7328 Foolish Revival
+7328 Foolish Revival
+7479 Fine
+7479 Fine
+7479 Fine
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

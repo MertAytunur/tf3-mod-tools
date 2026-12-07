@@ -1,0 +1,63 @@
+# RCP034 - Zane Truesdale 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+7574 Honest
+7574 Honest
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6939 Card Trooper
+6398 Power Bond
+6398 Power Bond
+4837 Polymerization
+5129 Limiter Removal
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+7400 Dimensional Prison
+7840 Ally of Justice - Cyclone Creator
+7840 Ally of Justice - Cyclone Creator
+7840 Ally of Justice - Cyclone Creator
+4817 Mind Control
+4817 Mind Control
+4817 Mind Control
+4054 Sangan
+6654 Dandylion
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 15 cards
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6397 Cyber End Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7734 Stardust Dragon
+7549 Mist Wurm
+7737 Magical Android
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

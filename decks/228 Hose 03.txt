@@ -1,0 +1,49 @@
+# RCP228 - Hose 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6689 Majestic Mech - Goryu
+4758 Jinzo
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+6190 Thestalos the Firestorm Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+6770 Neo-Spacian Grand Mole
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+7219 Double Summon
+5099 Soul Exchange
+5099 Soul Exchange
+4803 Brain Control
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5432 Book of Moon
+5355 Shrink
+4963 Nobleman of Crossout
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 1 cards
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

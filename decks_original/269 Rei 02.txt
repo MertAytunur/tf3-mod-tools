@@ -1,0 +1,48 @@
+# RCP269 - Rei 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7826 Ally of Justice - Thousand Arms
+7826 Ally of Justice - Thousand Arms
+7826 Ally of Justice - Thousand Arms
+7810 Genex Searcher
+7810 Genex Searcher
+7810 Genex Searcher
+7839 Genex Neutron
+7839 Genex Neutron
+7839 Genex Neutron
+7807 Genex Controller
+7807 Genex Controller
+7827 Ally of Justice - Unknown Crusher
+7827 Ally of Justice - Unknown Crusher
+7827 Ally of Justice - Unknown Crusher
+7840 Ally of Justice - Cyclone Creator
+7840 Ally of Justice - Cyclone Creator
+7825 Ally Bomb
+7825 Ally Bomb
+7825 Ally Bomb
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5212 United We Stand
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+5919 DNA Transplant
+5919 DNA Transplant
+5919 DNA Transplant
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP056 - Bastion Misawa 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6481 Water Dragon
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+5927 Abyss Soldier
+5927 Abyss Soldier
+6480 Oxygeddon
+6480 Oxygeddon
+6480 Oxygeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5564 Lekunga
+5564 Lekunga
+7663 Oyster Meister
+7663 Oyster Meister
+4597 Morphing Jar
+6603 Treeborn Frog
+4933 Umiiruka
+4933 Umiiruka
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4835 Fissure
+4803 Brain Control
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+6492 Bonding - H2O
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+6440 Spiritual Water Art - Aoi
+4887 Mirror Force
+5912 Destruction Ring
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP413 - Disa 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6190 Thestalos the Firestorm Monarch
+7659 Kuraz the Light Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+5719 D.D. Warrior Lady
+5323 Exiled Force
+4054 Sangan
+5526 Spirit Reaper
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+4597 Morphing Jar
+6603 Treeborn Frog
+6603 Treeborn Frog
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5686 Metal Reflect Slime
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

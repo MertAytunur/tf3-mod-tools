@@ -1,0 +1,48 @@
+# RCP053 - Bastion Misawa 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7604 Batteryman Industrial Strength
+7604 Batteryman Industrial Strength
+7603 Batteryman Charger
+7603 Batteryman Charger
+6685 Super-Electromagnetic Voltech Dragon
+5965 Zaborg the Thunder Monarch
+6339 Batteryman AA
+6339 Batteryman AA
+6339 Batteryman AA
+5975 White Magician Pikeru
+4597 Morphing Jar
+6703 Batteryman D
+6703 Batteryman D
+6703 Batteryman D
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+3763 Plasma Warrior Eitom
+3763 Plasma Warrior Eitom
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6542 Inferno Reckless Summon
+4842 Monster Reborn
+4936 Luminous Spark
+7629 Short Circuit
+4821 Card Destruction
+6348 Battery Charger
+6348 Battery Charger
+6348 Battery Charger
+4966 Premature Burial
+4910 Giant Trunade
+7766 Judgment of Thunder
+7766 Judgment of Thunder
+7647 Portable Battery Pack
+7647 Portable Battery Pack
+5114 Torrential Tribute
+4887 Mirror Force
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

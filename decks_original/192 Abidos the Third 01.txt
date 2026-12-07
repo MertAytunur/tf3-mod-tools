@@ -1,0 +1,50 @@
+# RCP192 - Abidos the Third 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6024 Spirit of the Pharaoh
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5415 Royal Keeper
+5415 Royal Keeper
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+5427 Des Lacooda
+5427 Des Lacooda
+6023 Pharaonic Protector
+6023 Pharaonic Protector
+6022 Pharaoh's Servant
+6022 Pharaoh's Servant
+4104 Clown Zombie
+4104 Clown Zombie
+4597 Morphing Jar
+4891 Heavy Storm
+7224 Amulet of Ambition
+4909 Mystical Space Typhoon
+6059 Thousand Energy
+6059 Thousand Energy
+4842 Monster Reborn
+4856 Tribute to The Doomed
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+6061 The Third Sarcophagus
+6062 The Second Sarcophagus
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5441 Curse of Royal
+5114 Torrential Tribute
+6066 Human-Wave Tactics
+4887 Mirror Force
+6063 The First Sarcophagus
+6063 The First Sarcophagus
+5438 Tutan Mask
+5438 Tutan Mask
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

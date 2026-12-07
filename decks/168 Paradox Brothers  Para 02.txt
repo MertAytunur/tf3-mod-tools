@@ -1,0 +1,61 @@
+# RCP168 - Paradox Brothers • Para 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4518 Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+4418 Giga-Tech Wolf
+4418 Giga-Tech Wolf
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6390 Cyber Dragon
+6390 Cyber Dragon
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+6939 Card Trooper
+4054 Sangan
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+6398 Power Bond
+6782 Future Fusion
+6783 Overload Fusion
+5129 Limiter Removal
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7807 Genex Controller
+7807 Genex Controller
+
+[extra]  # 13 cards
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP079 - Sartorius 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+7423 Armageddon Knight
+7423 Armageddon Knight
+4054 Sangan
+4913 Cyber Jar
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7407 Samsara Lotus
+7407 Samsara Lotus
+7407 Samsara Lotus
+6603 Treeborn Frog
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+7623 Cup of Ace
+7623 Cup of Ace
+7623 Cup of Ace
+4911 Painful Choice
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+3734 Suit of Sword X
+4812 Graceful Charity
+4966 Premature Burial
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

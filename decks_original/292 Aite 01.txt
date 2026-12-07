@@ -1,0 +1,58 @@
+# RCP292 - Aite 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5825 Coach Goblin
+5770 Goblin of Greed
+7295 Goblin Black Ops
+7295 Goblin Black Ops
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5561 Goblin Zombie
+7606 Goblin Recon Squad
+7606 Goblin Recon Squad
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+7842 Goblin Decoy Squad
+7842 Goblin Decoy Squad
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+5714 Blindly Loyal Goblin
+5714 Blindly Loyal Goblin
+5956 Soul-Absorbing Bone Tower
+6331 Medusa Worm
+5760 D.D. Trainer
+6096 Goblin Calligrapher
+5973 Goblin King
+5973 Goblin King
+4346 Goblin's Secret Remedy
+4842 Monster Reborn
+4895 Upstart Goblin
+5985 Goblin Thief
+5389 Smoke Grenade of the Thief
+6130 Hammer Shot
+4354 Swords of Revealing Light
+4876 Robbin' Goblin
+7138 Hard-sellin' Goblin
+4949 Minor Goblin Official
+6625 Goblin Out of the Frying Pan
+6280 Good Goblin Housekeeping
+6145 Heavy Slump
+7479 Fine
+6449 Prepare to Strike Back
+6282 Assault on GHQ
+5987 Micro Ray
+
+[extra]  # 0 cards
+
+[side]  # 10 cards
+5587 Second Goblin
+5983 Earthquake
+5391 Second Coin Toss
+5735 Non-Spellcasting Area
+5674 Jar Robber
+5733 Token Thanksgiving
+6129 Dark Factory of Mass Production
+7472 Gemini Trap Hole
+6364 Token Feastevil
+5398 Bubble Crash

@@ -1,0 +1,53 @@
+# RCP201 - Chumley Huffington 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5814 Big Koala
+5814 Big Koala
+5815 Des Kangaroo
+5815 Des Kangaroo
+6242 Maji-Gire Panda
+5172 Dizzy Angel
+5172 Dizzy Angel
+5171 Dizzy Tiger
+5171 Dizzy Tiger
+5713 Gyaku-Gire Panda
+4054 Sangan
+5661 Des Koala
+5661 Des Koala
+6044 King of the Swamp
+6044 King of the Swamp
+6258 The Earth - Hex-Sealed Fusion
+6258 The Earth - Hex-Sealed Fusion
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4597 Morphing Jar
+6995 Ancient Rules
+5190 Ayer's Rock Sunrise
+4891 Heavy Storm
+5173 Hot Sauce Bottle
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+5174 Flipping the Table
+5174 Flipping the Table
+4348 Dian Keto the Cure Master
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+5838 Wild Nature's Release
+4837 Polymerization
+4837 Polymerization
+5267 Destruction Punch
+6281 Beast Soul Swap
+5114 Torrential Tribute
+7013 Birthright
+4887 Mirror Force
+
+[extra]  # 3 cards
+6127 Master of Oz
+6127 Master of Oz
+6127 Master of Oz
+
+[side]  # 0 cards

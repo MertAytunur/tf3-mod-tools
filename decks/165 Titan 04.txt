@@ -1,0 +1,48 @@
+# RCP165 - Titan 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7370 Imprisoned Queen Archfiend
+5778 Skull Archfiend of Lightning
+5778 Skull Archfiend of Lightning
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5776 Infernalqueen Archfiend
+5776 Infernalqueen Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+7561 Dark Grepher
+7561 Dark Grepher
+6400 Summon Priest
+6400 Summon Priest
+5791 Pandemonium
+5791 Pandemonium
+5791 Pandemonium
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5236 Foolish Burial
+4803 Brain Control
+5905 Smashing Ground
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,59 @@
+# RCP357 - Pablo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7386 Grinder Golem
+7386 Grinder Golem
+5496 Lava Golem
+5496 Lava Golem
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+7534 Flamvell Magical
+7534 Flamvell Magical
+7534 Flamvell Magical
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+5526 Spirit Reaper
+6000 Marshmallon
+4054 Sangan
+5323 Exiled Force
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+5505 Enemy Controller
+5505 Enemy Controller
+6231 Owner's Seal
+4803 Brain Control
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4354 Swords of Revealing Light
+5432 Book of Moon
+6142 Spirit Barrier
+6142 Spirit Barrier
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 11 cards
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7736 Goyo Guardian
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7737 Magical Android
+7552 Ally of Justice - Catastor
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

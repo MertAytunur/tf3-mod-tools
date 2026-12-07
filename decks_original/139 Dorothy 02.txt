@@ -1,0 +1,48 @@
+# RCP139 - Dorothy 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4766 Dark Magician Girl
+5642 Aitsu
+5642 Aitsu
+5642 Aitsu
+4137 Octoberser
+4137 Octoberser
+4137 Octoberser
+4411 Saber Slasher
+4411 Saber Slasher
+4411 Saber Slasher
+4117 Doma The Angel of Silence
+4117 Doma The Angel of Silence
+4117 Doma The Angel of Silence
+4638 Stone Ogre Grotto
+4638 Stone Ogre Grotto
+4638 Stone Ogre Grotto
+4454 Spike Seadra
+4454 Spike Seadra
+4454 Spike Seadra
+4628 Ill Witch
+4628 Ill Witch
+4628 Ill Witch
+4100 Crawling Dragon
+4100 Crawling Dragon
+4100 Crawling Dragon
+4620 Hunter Spider
+4620 Hunter Spider
+4620 Hunter Spider
+4466 Bolt Escargot
+4466 Bolt Escargot
+4466 Bolt Escargot
+4654 Machine Attacker
+4654 Machine Attacker
+4654 Machine Attacker
+4504 Morinphen
+4504 Morinphen
+4504 Morinphen
+4584 Leo Wizard
+4584 Leo Wizard
+4584 Leo Wizard
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

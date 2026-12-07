@@ -1,0 +1,48 @@
+# RCP170 - Paradox Brothers • Para 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+5477 Toon Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+6939 Card Trooper
+5526 Spirit Reaper
+6879 Snipe Hunter
+6558 Gorz the Emissary of Darkness
+4597 Morphing Jar
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+6051 Spell Economics
+6051 Spell Economics
+5906 Dimension Fusion
+7519 D.D.R. - Different Dimension Reincarnation
+5236 Foolish Burial
+5236 Foolish Burial
+4842 Monster Reborn
+4966 Premature Burial
+6161 Gold Sarcophagus
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+4821 Card Destruction
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+4910 Giant Trunade
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

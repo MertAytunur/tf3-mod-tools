@@ -1,0 +1,50 @@
+# RCP106 - Vellian Crowler 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+7294 Ancient Gear Knight
+7294 Ancient Gear Knight
+7294 Ancient Gear Knight
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
+4054 Sangan
+4597 Morphing Jar
+7683 Geartown
+7683 Geartown
+7683 Geartown
+5537 Terraforming
+5537 Terraforming
+6578 Ancient Gear Castle
+6578 Ancient Gear Castle
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5129 Limiter Removal
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+4887 Mirror Force
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

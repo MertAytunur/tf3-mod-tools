@@ -1,0 +1,56 @@
+# RCP149 - Jagger Princeton 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7896 Tiger Dragon
+7896 Tiger Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+4747 Lord of D.
+4747 Lord of D.
+4747 Lord of D.
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+7119 Dweller in the Depths
+7119 Dweller in the Depths
+4597 Morphing Jar
+4891 Heavy Storm
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+5345 Stamping Destruction
+5345 Stamping Destruction
+4821 Card Destruction
+4812 Graceful Charity
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+5213 Mage Power
+6782 Future Fusion
+6782 Future Fusion
+5217 Lightning Vortex
+5114 Torrential Tribute
+4887 Mirror Force
+5347 Dragon's Rage
+5347 Dragon's Rage
+
+[extra]  # 6 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+
+[side]  # 0 cards

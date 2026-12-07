@@ -1,0 +1,63 @@
+# RCP059 - Bastion Misawa 07
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+7838 Sphere of Chaos
+5300 Byser Shock
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6400 Summon Priest
+6400 Summon Priest
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+7840 Ally of Justice - Cyclone Creator
+7687 Junk Synchron
+7708 Dark Resonator
+5526 Spirit Reaper
+6000 Marshmallon
+7716 Krebons
+7716 Krebons
+7535 Guard of Flamvell
+7535 Guard of Flamvell
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4860 Change of Heart
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4817 Mind Control
+4817 Mind Control
+4817 Mind Control
+7692 Synchro Blast Wave
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7734 Stardust Dragon
+7371 Dark End Dragon
+7738 Thought Ruler Archfiend
+7372 Light End Dragon
+7735 Red Dragon Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Urquizas
+7668 Queen of Thorns
+7552 Ally of Justice - Catastor
+7737 Magical Android
+
+[side]  # 0 cards

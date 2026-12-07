@@ -1,0 +1,51 @@
+# RCP069 - Aster Phoenix 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6784 Elemental Hero Stratos
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7095 Destiny Hero - Disk Commander
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6753 Destiny Hero - Dasher
+6654 Dandylion
+4054 Sangan
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+7248 Trade-In
+7248 Trade-In
+7248 Trade-In
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5276 Fusion Gate
+5276 Fusion Gate
+5537 Terraforming
+4837 Polymerization
+6782 Future Fusion
+4818 Scapegoat
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+4861 Solemn Judgment
+
+[extra]  # 3 cards
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+
+[side]  # 0 cards

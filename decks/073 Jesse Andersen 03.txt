@@ -1,0 +1,48 @@
+# RCP073 - Jesse Andersen 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7406 Rainbow Dark Dragon
+7406 Rainbow Dark Dragon
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7077 Crystal Beast Cobalt Eagle
+7077 Crystal Beast Cobalt Eagle
+4054 Sangan
+5526 Spirit Reaper
+3757 Advanced Dark
+3757 Advanced Dark
+3757 Advanced Dark
+5537 Terraforming
+5537 Terraforming
+5236 Foolish Burial
+5236 Foolish Burial
+7073 Crystal Beacon
+7073 Crystal Beacon
+7080 Rare Value
+7080 Rare Value
+7124 Crystal Promise
+4821 Card Destruction
+5217 Lightning Vortex
+5217 Lightning Vortex
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4887 Mirror Force
+5114 Torrential Tribute
+7638 Rainbow Gravity
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

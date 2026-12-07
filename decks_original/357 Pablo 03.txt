@@ -1,0 +1,51 @@
+# RCP357 - Pablo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7386 Grinder Golem
+7386 Grinder Golem
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+7534 Flamvell Magical
+7534 Flamvell Magical
+7534 Flamvell Magical
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5526 Spirit Reaper
+5526 Spirit Reaper
+6000 Marshmallon
+6000 Marshmallon
+7493 Arms Hole
+7493 Arms Hole
+7493 Arms Hole
+4891 Heavy Storm
+4842 Monster Reborn
+7741 Junk Barrage
+7741 Junk Barrage
+7741 Junk Barrage
+7691 Synchro Boost
+7691 Synchro Boost
+7691 Synchro Boost
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+
+[extra]  # 3 cards
+7698 Colossal Fighter
+7698 Colossal Fighter
+7698 Colossal Fighter
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP433 - Yuma 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6794 Zeta Reticulant
+6794 Zeta Reticulant
+6869 Greed Quasar
+6374 Divine Knight Ishzark
+6374 Divine Knight Ishzark
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+4262 D.D. Warrior
+4262 D.D. Warrior
+5719 D.D. Warrior Lady
+4054 Sangan
+5526 Spirit Reaper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5236 Foolish Burial
+5236 Foolish Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5099 Soul Exchange
+5099 Soul Exchange
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5114 Torrential Tribute
+6619 Karma Cut
+4667 Crush Card Virus
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

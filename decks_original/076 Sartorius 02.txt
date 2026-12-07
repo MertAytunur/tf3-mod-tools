@@ -1,0 +1,50 @@
+# RCP076 - Sartorius 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7590 Arcana Force EX - The Dark Ruler
+7590 Arcana Force EX - The Dark Ruler
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+3724 Arcana Force XII - The Hanged Man
+7587 Arcana Force XIV - Temperance
+7587 Arcana Force XIV - Temperance
+7584 Arcana Force IV - The Emperor
+7584 Arcana Force IV - The Emperor
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7572 Hecatrice
+7572 Hecatrice
+7572 Hecatrice
+4597 Morphing Jar
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+4891 Heavy Storm
+7573 Valhalla, Hall of the Fallen
+7573 Valhalla, Hall of the Fallen
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4817 Mind Control
+4817 Mind Control
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+7624 Light Barrier
+7624 Light Barrier
+7624 Light Barrier
+4354 Swords of Revealing Light
+7640 Reversal of Fate
+7640 Reversal of Fate
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+5990 Wall of Revealing Light
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

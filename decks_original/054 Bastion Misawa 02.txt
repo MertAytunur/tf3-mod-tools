@@ -1,0 +1,48 @@
+# RCP054 - Bastion Misawa 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5175 Swordsman Of Doom Lithmus
+5175 Swordsman Of Doom Lithmus
+5175 Swordsman Of Doom Lithmus
+7770 Dark Simorgh
+7770 Dark Simorgh
+7770 Dark Simorgh
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4891 Heavy Storm
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4966 Premature Burial
+5176 Ritual of Lithmus
+5176 Ritual of Lithmus
+5114 Torrential Tribute
+5627 Final Attack Orders
+5627 Final Attack Orders
+6142 Spirit Barrier
+6142 Spirit Barrier
+4887 Mirror Force
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+7469 Dark Spirit Art - Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

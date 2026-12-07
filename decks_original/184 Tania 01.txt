@@ -1,0 +1,50 @@
+# RCP184 - Tania 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5195 Amazon Archer
+5195 Amazon Archer
+5295 Amazoness Fighter
+5295 Amazoness Fighter
+5291 Amazoness Chain Master
+5291 Amazoness Chain Master
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5647 Amazoness Tiger
+5647 Amazoness Tiger
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5017 Command Knight
+5017 Command Knight
+5646 Amazoness Blowpiper
+5646 Amazoness Blowpiper
+4597 Morphing Jar
+5182 Amazoness Arena
+5182 Amazoness Arena
+5296 Amazoness Spellcaster
+5296 Amazoness Spellcaster
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5217 Lightning Vortex
+5286 Amazoness Archers
+5286 Amazoness Archers
+5299 Dramatic Rescue
+5299 Dramatic Rescue
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

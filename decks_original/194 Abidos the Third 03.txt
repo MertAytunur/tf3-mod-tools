@@ -1,0 +1,50 @@
+# RCP194 - Abidos the Third 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6024 Spirit of the Pharaoh
+5902 Ryu Kokki
+5902 Ryu Kokki
+5415 Royal Keeper
+5415 Royal Keeper
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5526 Spirit Reaper
+5427 Des Lacooda
+5427 Des Lacooda
+4104 Clown Zombie
+4104 Clown Zombie
+4104 Clown Zombie
+4597 Morphing Jar
+7857 Zombie World
+7857 Zombie World
+4891 Heavy Storm
+7224 Amulet of Ambition
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+6061 The Third Sarcophagus
+6062 The Second Sarcophagus
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+6063 The First Sarcophagus
+6063 The First Sarcophagus
+5438 Tutan Mask
+5438 Tutan Mask
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

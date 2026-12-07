@@ -1,0 +1,49 @@
+# RCP155 - The Gambler 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5943 Maximum Six
+5943 Maximum Six
+4429 Dice Armadillo
+6255 Abare Ushioni
+6255 Abare Ushioni
+5022 Kryuel
+5022 Kryuel
+4373 Jirai Gumo
+4373 Jirai Gumo
+7296 Gambler of Legend
+7296 Gambler of Legend
+7296 Gambler of Legend
+4435 Goddess of Whim
+4435 Goddess of Whim
+4054 Sangan
+6031 Sand Gambler
+6031 Sand Gambler
+6031 Sand Gambler
+5494 Question
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+5541 Reversal Quiz
+5944 Dangerous Machine Type-6
+5944 Dangerous Machine Type-6
+5944 Dangerous Machine Type-6
+6809 The Paths of Destiny
+6809 The Paths of Destiny
+4950 Gamble
+7641 Tour of Doom
+7641 Tour of Doom
+5401 Ominous Fortunetelling
+5401 Ominous Fortunetelling
+6147 Mind Crush
+5268 Blind Destruction
+5268 Blind Destruction
+7651 Lucky Chance
+7651 Lucky Chance
+5797 Dice Re-Roll
+5797 Dice Re-Roll
+
+[extra]  # 0 cards
+
+[side]  # 1 cards
+7580 Jinzo - Lord

@@ -1,0 +1,48 @@
+# RCP053 - Bastion Misawa 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6339 Batteryman AA
+6339 Batteryman AA
+6339 Batteryman AA
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+7605 Batteryman Micro-Cell
+7603 Batteryman Charger
+7603 Batteryman Charger
+7603 Batteryman Charger
+7604 Batteryman Industrial Strength
+7604 Batteryman Industrial Strength
+6703 Batteryman D
+6703 Batteryman D
+7574 Honest
+7574 Honest
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+5965 Zaborg the Thunder Monarch
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+6542 Inferno Reckless Summon
+6348 Battery Charger
+6348 Battery Charger
+6348 Battery Charger
+7629 Short Circuit
+7629 Short Circuit
+7751 Recycling Batteries
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+7647 Portable Battery Pack
+7647 Portable Battery Pack
+5114 Torrential Tribute
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP496 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+5427 Des Lacooda
+5427 Des Lacooda
+7413 Cyber Valley
+7413 Cyber Valley
+6000 Marshmallon
+5526 Spirit Reaper
+4597 Morphing Jar
+4054 Sangan
+5496 Lava Golem
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+6161 Gold Sarcophagus
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4886 Waboku
+4886 Waboku
+4886 Waboku
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5793 Frozen Soul
+5793 Frozen Soul
+5134 Gravity Bind
+5990 Wall of Revealing Light
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP263 - Walter 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7833 Worm King
+7833 Worm King
+7833 Worm King
+7831 Worm Illidan
+7831 Worm Illidan
+7545 Worm Cartaros
+7545 Worm Cartaros
+7545 Worm Cartaros
+7829 Worm Gurus
+7829 Worm Gurus
+7546 Worm Dimikles
+7546 Worm Dimikles
+7546 Worm Dimikles
+7832 Worm Jeetrikups
+7832 Worm Jeetrikups
+7832 Worm Jeetrikups
+7574 Honest
+7574 Honest
+7574 Honest
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+5217 Lightning Vortex
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

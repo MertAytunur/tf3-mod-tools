@@ -1,0 +1,48 @@
+# RCP025 - Chazz Princeton 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+6476 Infernal Incinerator
+5489 Helpoemer
+5771 Mefist the Infernal General
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5763 Pandemonium Watchbear
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+5817 Strike Ninja
+5817 Strike Ninja
+6474 Chthonian Soldier
+6473 Reborn Zombie
+4054 Sangan
+4597 Morphing Jar
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+4857 Soul Release
+4857 Soul Release
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+6494 Chthonian Blast
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

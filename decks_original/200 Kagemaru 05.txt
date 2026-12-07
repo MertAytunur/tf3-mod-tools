@@ -1,0 +1,50 @@
+# RCP200 - Kagemaru 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7091 The Wicked Avatar
+7092 The Wicked Eraser
+6405 The Wicked Dreadroot
+6558 Gorz the Emissary of Darkness
+5902 Ryu Kokki
+5902 Ryu Kokki
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4860 Change of Heart
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5675 My Body as a Shield
+5675 My Body as a Shield
+5675 My Body as a Shield
+5114 Torrential Tribute
+4887 Mirror Force
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

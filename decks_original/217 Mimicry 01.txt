@@ -1,0 +1,50 @@
+# RCP217 - Mimicry 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+7397 Thunder King Rai-Oh
+6155 Red Gadget
+6155 Red Gadget
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6770 Neo-Spacian Grand Mole
+5905 Smashing Ground
+4835 Fissure
+6130 Hammer Shot
+6130 Hammer Shot
+6130 Hammer Shot
+4963 Nobleman of Crossout
+5399 Royal Oppression
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+4657 Kunai with Chain
+4657 Kunai with Chain
+4657 Kunai with Chain
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+4692 Widespread Ruin
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

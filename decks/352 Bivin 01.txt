@@ -1,0 +1,57 @@
+# RCP352 - Bivin 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+5902 Ryu Kokki
+5902 Ryu Kokki
+5410 Vampire Lord
+7340 Il Blud
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4716 Crab Turtle
+4054 Sangan
+5526 Spirit Reaper
+4698 Turtle Oath
+4698 Turtle Oath
+5430 Book of Life
+5430 Book of Life
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+5446 Trap Dustshoot
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+
+[extra]  # 9 cards
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

@@ -1,0 +1,54 @@
+# RCP017 - Syrus Truesdale 07
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6388 UFOroid
+6388 UFOroid
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6386 Steamroid
+6386 Steamroid
+6387 Drillroid
+6387 Drillroid
+5028 Thunder Nyan Nyan
+5067 Rocket Warrior
+5067 Rocket Warrior
+4054 Sangan
+6385 Gyroid
+6385 Gyroid
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4597 Morphing Jar
+5983 Earthquake
+5983 Earthquake
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4966 Premature Burial
+6398 Power Bond
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+4837 Polymerization
+4837 Polymerization
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+5124 Magic Cylinder
+
+[extra]  # 6 cards
+6395 UFOroid Fighter
+6395 UFOroid Fighter
+6395 UFOroid Fighter
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

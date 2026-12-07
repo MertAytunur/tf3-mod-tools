@@ -1,0 +1,48 @@
+# RCP090 - Adrian Gecko 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7392 Exodius the Ultimate Forbidden Lord
+7392 Exodius the Ultimate Forbidden Lord
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7401 Vortex Trooper
+7401 Vortex Trooper
+7401 Vortex Trooper
+6038 Emissary of the Afterlife
+6038 Emissary of the Afterlife
+4054 Sangan
+4597 Morphing Jar
+5526 Spirit Reaper
+6000 Marshmallon
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+5236 Foolish Burial
+5236 Foolish Burial
+4821 Card Destruction
+6213 Monster Reincarnation
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+6054 Level Limit - Area B
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4953 Backup Soldier
+4953 Backup Soldier
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5134 Gravity Bind
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP603 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5771 Mefist the Infernal General
+5771 Mefist the Infernal General
+5771 Mefist the Infernal General
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+5526 Spirit Reaper
+6603 Treeborn Frog
+4054 Sangan
+6042 Night Assailant
+4108 Mask of Darkness
+4108 Mask of Darkness
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+7473 Drastic Drop Off
+7473 Drastic Drop Off
+7473 Drastic Drop Off
+5404 Drop Off
+5446 Trap Dustshoot
+4667 Crush Card Virus
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP134 - Sadie 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+5687 Bowganian
+5687 Bowganian
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5661 Des Koala
+5661 Des Koala
+6000 Marshmallon
+5526 Spirit Reaper
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4909 Mystical Space Typhoon
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5124 Magic Cylinder
+4956 Ceasefire
+5620 Secret Barrel
+5620 Secret Barrel
+4865 Just Desserts
+4865 Just Desserts
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,55 @@
+# RCP036 - Zane Truesdale 08
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4749 Barrel Dragon
+4749 Barrel Dragon
+5964 Blowback Dragon
+5964 Blowback Dragon
+5964 Blowback Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5526 Spirit Reaper
+6000 Marshmallon
+6939 Card Trooper
+4597 Morphing Jar
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4818 Scapegoat
+6782 Future Fusion
+6783 Overload Fusion
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5905 Smashing Ground
+4803 Brain Control
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+6278 Threatening Roar
+6278 Threatening Roar
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+
+[extra]  # 7 cards
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

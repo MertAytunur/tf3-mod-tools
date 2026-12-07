@@ -1,0 +1,48 @@
+# RCP445 - Inoso 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5831 Gigantes
+5831 Gigantes
+5831 Gigantes
+7558 Earth Giant Gaia Plate
+7558 Earth Giant Gaia Plate
+6324 Megarock Dragon
+6324 Megarock Dragon
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6610 Sand Moth
+6610 Sand Moth
+7706 Big Piece Golem
+7706 Big Piece Golem
+6770 Neo-Spacian Grand Mole
+5323 Exiled Force
+6939 Card Trooper
+4054 Sangan
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+4963 Nobleman of Crossout
+5432 Book of Moon
+5432 Book of Moon
+6362 Rock Bombardment
+6362 Rock Bombardment
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP023 - Chazz Princeton 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6540 Armed Dragon LV10
+6107 Armed Dragon LV7
+6107 Armed Dragon LV7
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+4054 Sangan
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+4803 Brain Control
+6511 Pot of Avarice
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6133 Level Up!
+6133 Level Up!
+6907 Level Down!?
+5675 My Body as a Shield
+5675 My Body as a Shield
+5560 Interdimensional Matter Transporter
+5560 Interdimensional Matter Transporter
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

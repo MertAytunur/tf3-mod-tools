@@ -1,0 +1,48 @@
+# RCP299 - Joshua 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+7297 Enishi, Shien's Chancellor
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6967 The Six Samurai - Kamon
+7298 Spirit of the Six Samurai
+7298 Spirit of the Six Samurai
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+7458 Six Samurai United
+7458 Six Samurai United
+7458 Six Samurai United
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+7007 Return of the Six Samurai
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP096 - Jim Crocodile Cook 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+6155 Red Gadget
+6155 Red Gadget
+4913 Cyber Jar
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4891 Heavy Storm
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+7399 Burden of the Mighty
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4835 Fissure
+4835 Fissure
+6511 Pot of Avarice
+4910 Giant Trunade
+5217 Lightning Vortex
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

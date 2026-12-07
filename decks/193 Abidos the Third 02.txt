@@ -1,0 +1,48 @@
+# RCP193 - Abidos the Third 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6024 Spirit of the Pharaoh
+4104 Clown Zombie
+4104 Clown Zombie
+4104 Clown Zombie
+6023 Pharaonic Protector
+6023 Pharaonic Protector
+6023 Pharaonic Protector
+6022 Pharaoh's Servant
+6022 Pharaoh's Servant
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+7359 Mezuki
+7359 Mezuki
+5902 Ryu Kokki
+5902 Ryu Kokki
+5526 Spirit Reaper
+6062 The Second Sarcophagus
+6061 The Third Sarcophagus
+6059 Thousand Energy
+6059 Thousand Energy
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5123 Card of Safe Return
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4354 Swords of Revealing Light
+5905 Smashing Ground
+6063 The First Sarcophagus
+6063 The First Sarcophagus
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6520 The League of Uniform Nomenclature
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

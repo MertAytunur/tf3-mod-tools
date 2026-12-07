@@ -1,0 +1,48 @@
+# RCP176 - Lyman Banner 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+6558 Gorz the Emissary of Darkness
+4742 Blast Sphere
+4742 Blast Sphere
+4742 Blast Sphere
+4762 Reflect Bounder
+4762 Reflect Bounder
+4762 Reflect Bounder
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+4795 Copycat
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4354 Swords of Revealing Light
+4818 Scapegoat
+5432 Book of Moon
+5432 Book of Moon
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+4956 Ceasefire
+4887 Mirror Force
+5114 Torrential Tribute
+5232 Judgment of Anubis
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

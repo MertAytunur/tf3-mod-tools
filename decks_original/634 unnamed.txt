@@ -1,0 +1,50 @@
+# RCP634 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4739 Thousand-Eyes Idol
+4739 Thousand-Eyes Idol
+4739 Thousand-Eyes Idol
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+6411 Soitsu
+6411 Soitsu
+6411 Soitsu
+5813 Soul Tiger
+5813 Soul Tiger
+5813 Soul Tiger
+4368 Millennium Shield
+4368 Millennium Shield
+4368 Millennium Shield
+4372 Labyrinth Wall
+5760 D.D. Trainer
+5760 D.D. Trainer
+4372 Labyrinth Wall
+5760 D.D. Trainer
+4372 Labyrinth Wall
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+5642 Aitsu
+5642 Aitsu
+5642 Aitsu
+4505 Kattapillar
+4505 Kattapillar
+4505 Kattapillar
+4284 Petit Moth
+4284 Petit Moth
+4284 Petit Moth
+4030 Skull Servant
+4030 Skull Servant
+4030 Skull Servant
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,59 @@
+# RCP033 - Zane Truesdale 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6854 Cyber Ogre
+6854 Cyber Ogre
+6854 Cyber Ogre
+6390 Cyber Dragon
+6390 Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6044 King of the Swamp
+6044 King of the Swamp
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+7413 Cyber Valley
+7413 Cyber Valley
+6939 Card Trooper
+4054 Sangan
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+6398 Power Bond
+6398 Power Bond
+6782 Future Fusion
+6431 Fusion Recovery
+5129 Limiter Removal
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+6859 Byroad Sacrifice
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 11 cards
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6397 Cyber End Dragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP188 - Don Zaloog 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5662 Cliff the Trap Remover
+5662 Cliff the Trap Remover
+5662 Cliff the Trap Remover
+5718 Dark Scorpion - Chick the Yellow
+5718 Dark Scorpion - Chick the Yellow
+5765 Dark Scorpion - Gorg the Strong
+4054 Sangan
+5526 Spirit Reaper
+5323 Exiled Force
+6558 Gorz the Emissary of Darkness
+5790 Mustering of the Dark Scorpions
+5790 Mustering of the Dark Scorpions
+5184 Dark Scorpion - Tragedy of Love
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

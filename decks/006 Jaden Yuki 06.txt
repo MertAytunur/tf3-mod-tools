@@ -1,0 +1,54 @@
+# RCP006 - Jaden Yuki 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6406 Winged Kuriboh LV10
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6927 Elemental Hero Heat
+6927 Elemental Hero Heat
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+7024 Elemental Hero Lady Heat
+7377 Armor Breaker
+7492 Card Ejector
+6939 Card Trooper
+7345 Card Blocker
+6654 Dandylion
+6044 King of the Swamp
+6044 King of the Swamp
+7178 Necro Gardna
+7093 Spell Striker
+7576 Miracle Flipper
+6314 Winged Kuriboh
+6314 Winged Kuriboh
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+6636 The Flute of Summoning Kuriboh
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6407 Transcendent Wings
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+3753 The Rival's Name
+7555 Berserker Crush
+4966 Premature Burial
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+5114 Torrential Tribute
+4887 Mirror Force
+6356 Hero Signal
+
+[extra]  # 6 cards
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+7026 Elemental Hero Inferno
+7026 Elemental Hero Inferno
+7026 Elemental Hero Inferno
+
+[side]  # 0 cards

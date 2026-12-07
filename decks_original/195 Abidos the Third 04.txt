@@ -1,0 +1,50 @@
+# RCP195 - Abidos the Third 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7854 Red-Eyes Zombie Dragon
+7854 Red-Eyes Zombie Dragon
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7359 Mezuki
+7359 Mezuki
+7359 Mezuki
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5526 Spirit Reaper
+4597 Morphing Jar
+7857 Zombie World
+7857 Zombie World
+7857 Zombie World
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+6542 Inferno Reckless Summon
+4842 Monster Reborn
+4842 Monster Reborn
+4835 Fissure
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4821 Card Destruction
+4812 Graceful Charity
+4966 Premature Burial
+7932 Trap of the Imperial Tomb
+7932 Trap of the Imperial Tomb
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

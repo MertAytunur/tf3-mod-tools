@@ -1,0 +1,57 @@
+# RCP325 - Deron 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+6507 Familiar-Possessed - Aussa
+6510 Familiar-Possessed - Wynn
+6508 Familiar-Possessed - Eria
+6509 Familiar-Possessed - Hiita
+4538 Gemini Elf
+4538 Gemini Elf
+4538 Gemini Elf
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+6605 Princess Pikeru
+6606 Princess Curran
+4766 Dark Magician Girl
+5031 Injection Fairy Lily
+6616 Trial of the Princesses
+6616 Trial of the Princesses
+5752 Magical Dimension
+5752 Magical Dimension
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5213 Mage Power
+5432 Book of Moon
+5432 Book of Moon
+6168 Magician's Circle
+6168 Magician's Circle
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7534 Flamvell Magical
+7534 Flamvell Magical
+
+[extra]  # 9 cards
+7734 Stardust Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7736 Goyo Guardian
+
+[side]  # 0 cards

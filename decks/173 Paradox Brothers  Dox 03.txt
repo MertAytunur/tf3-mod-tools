@@ -1,0 +1,50 @@
+# RCP173 - Paradox Brothers • Dox 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4377 Sanga of the Thunder
+4377 Sanga of the Thunder
+4377 Sanga of the Thunder
+4379 Suijin
+4379 Suijin
+6558 Gorz the Emissary of Darkness
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+6120 Unshaven Angler
+6120 Unshaven Angler
+6120 Unshaven Angler
+7246 Herald of Creation
+7246 Herald of Creation
+7574 Honest
+7574 Honest
+6390 Cyber Dragon
+6390 Cyber Dragon
+4054 Sangan
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5099 Soul Exchange
+5099 Soul Exchange
+5613 Tribute Doll
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5217 Lightning Vortex
+5355 Shrink
+5355 Shrink
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

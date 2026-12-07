@@ -1,0 +1,48 @@
+# RCP186 - Tania 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5645 Amazoness Paladin
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5295 Amazoness Fighter
+5295 Amazoness Fighter
+5295 Amazoness Fighter
+5647 Amazoness Tiger
+5647 Amazoness Tiger
+5291 Amazoness Chain Master
+5291 Amazoness Chain Master
+5017 Command Knight
+5017 Command Knight
+5017 Command Knight
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5432 Book of Moon
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5296 Amazoness Spellcaster
+5399 Royal Oppression
+5399 Royal Oppression
+5399 Royal Oppression
+5106 Mask of Restrict
+5106 Mask of Restrict
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5286 Amazoness Archers
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

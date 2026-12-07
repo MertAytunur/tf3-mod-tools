@@ -1,0 +1,58 @@
+# RCP487 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5902 Ryu Kokki
+5902 Ryu Kokki
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5323 Exiled Force
+5323 Exiled Force
+7718 Psychic Commander
+7716 Krebons
+4054 Sangan
+5526 Spirit Reaper
+5426 Don Zaloog
+6770 Neo-Spacian Grand Mole
+6939 Card Trooper
+5031 Injection Fairy Lily
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 10 cards
+7736 Goyo Guardian
+7736 Goyo Guardian
+7734 Stardust Dragon
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7737 Magical Android
+7698 Colossal Fighter
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

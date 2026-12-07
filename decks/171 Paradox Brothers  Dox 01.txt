@@ -1,0 +1,48 @@
+# RCP171 - Paradox Brothers • Dox 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4377 Sanga of the Thunder
+4377 Sanga of the Thunder
+4379 Suijin
+4379 Suijin
+4375 Wall Shadow
+4372 Labyrinth Wall
+4372 Labyrinth Wall
+4374 Shadow Ghoul
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+6120 Unshaven Angler
+6120 Unshaven Angler
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+7246 Herald of Creation
+7246 Herald of Creation
+4054 Sangan
+4658 Magical Labyrinth
+4658 Magical Labyrinth
+5099 Soul Exchange
+5099 Soul Exchange
+5613 Tribute Doll
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5217 Lightning Vortex
+5355 Shrink
+5355 Shrink
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

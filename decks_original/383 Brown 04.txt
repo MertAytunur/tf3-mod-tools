@@ -1,0 +1,48 @@
+# RCP383 - Brown 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7580 Jinzo - Lord
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7149 Mist Archfiend
+7149 Mist Archfiend
+5586 Giant Orc
+5586 Giant Orc
+7204 Shadow Delver
+7204 Shadow Delver
+7423 Armageddon Knight
+7423 Armageddon Knight
+4054 Sangan
+5526 Spirit Reaper
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+5727 Wicked-Breaking Flamberge - Baou
+4966 Premature Burial
+4910 Giant Trunade
+6268 Swords of Concealing Light
+4667 Crush Card Virus
+5858 Dark Mirror Force
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+7469 Dark Spirit Art - Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

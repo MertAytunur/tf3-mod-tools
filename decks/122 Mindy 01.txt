@@ -1,0 +1,48 @@
+# RCP122 - Mindy 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6340 Des Wombat
+6340 Des Wombat
+6340 Des Wombat
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6000 Marshmallon
+5536 Dark Snake Syndrome
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+5124 Magic Cylinder
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+5620 Secret Barrel
+5620 Secret Barrel
+4865 Just Desserts
+4865 Just Desserts
+6278 Threatening Roar
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP204 - Chumley Huffington 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6380 Green Baboon, Defender of the Forest
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6400 Summon Priest
+6400 Summon Priest
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5661 Des Koala
+5661 Des Koala
+7710 Jutte Fighter
+7710 Jutte Fighter
+4054 Sangan
+5323 Exiled Force
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4817 Mind Control
+4817 Mind Control
+4817 Mind Control
+5905 Smashing Ground
+4835 Fissure
+6511 Pot of Avarice
+4910 Giant Trunade
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+5162 Creature Swap
+5162 Creature Swap
+5236 Foolish Burial
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7697 Gaia Knight, the Force of Earth
+7737 Magical Android
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

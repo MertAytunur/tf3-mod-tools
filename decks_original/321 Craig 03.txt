@@ -1,0 +1,48 @@
+# RCP321 - Craig 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6308 Machiners Force
+6308 Machiners Force
+6307 Commander Covington
+6307 Commander Covington
+6307 Commander Covington
+6304 Machiners Sniper
+6304 Machiners Sniper
+6304 Machiners Sniper
+6302 Machiners Soldier
+6302 Machiners Soldier
+6302 Machiners Soldier
+6303 Machiners Defender
+6303 Machiners Defender
+6303 Machiners Defender
+4663 Megamorph
+5755 Unity
+4842 Monster Reborn
+4842 Monster Reborn
+5212 United We Stand
+4966 Premature Burial
+4966 Premature Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5129 Limiter Removal
+5610 Raregold Armor
+5610 Raregold Armor
+5675 My Body as a Shield
+5675 My Body as a Shield
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

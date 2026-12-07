@@ -1,0 +1,50 @@
+# RCP206 - Yubel 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7411 Yubel - The Ultimate Nightmare
+7410 Yubel - Terror Incarnate
+7410 Yubel - Terror Incarnate
+7409 Yubel
+7409 Yubel
+7202 Doom Shaman
+7202 Doom Shaman
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+7407 Samsara Lotus
+7407 Samsara Lotus
+4891 Heavy Storm
+7256 Swing of Memories
+7256 Swing of Memories
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5560 Interdimensional Matter Transporter
+5560 Interdimensional Matter Transporter
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+3766 Zero Sprite
+6582 Damage Condenser
+7470 Dark Illusion
+7470 Dark Illusion
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

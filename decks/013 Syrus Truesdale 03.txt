@@ -1,0 +1,54 @@
+# RCP013 - Syrus Truesdale 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5030 Twin-Headed Behemoth
+7423 Armageddon Knight
+7423 Armageddon Knight
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
+4054 Sangan
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5236 Foolish Burial
+5236 Foolish Burial
+6782 Future Fusion
+6783 Overload Fusion
+7217 Cyberdark Impact!
+5129 Limiter Removal
+7570 Allure of Darkness
+7570 Allure of Darkness
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 6 cards
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+5502 F.G.D.
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP383 - Brown 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+7580 Jinzo - Lord
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+7423 Armageddon Knight
+7423 Armageddon Knight
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+4054 Sangan
+5526 Spirit Reaper
+4930 Mystic Tomato
+4930 Mystic Tomato
+6558 Gorz the Emissary of Darkness
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4910 Giant Trunade
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+5355 Shrink
+5355 Shrink
+5505 Enemy Controller
+5505 Enemy Controller
+5099 Soul Exchange
+5099 Soul Exchange
+7570 Allure of Darkness
+7570 Allure of Darkness
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

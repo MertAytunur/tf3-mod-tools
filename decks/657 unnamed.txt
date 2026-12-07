@@ -1,0 +1,48 @@
+# RCP657 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6694 Layard the Liberator
+6694 Layard the Liberator
+7574 Honest
+7574 Honest
+7574 Honest
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6696 Voltanis the Adjudicator
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+5719 D.D. Warrior Lady
+6000 Marshmallon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4963 Nobleman of Crossout
+6710 Miraculous Descent
+6710 Miraculous Descent
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+4804 Negate Attack
+4804 Negate Attack
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

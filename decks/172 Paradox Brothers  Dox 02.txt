@@ -1,0 +1,48 @@
+# RCP172 - Paradox Brothers • Dox 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4375 Wall Shadow
+4372 Labyrinth Wall
+4372 Labyrinth Wall
+4788 Total Defense Shogun
+4788 Total Defense Shogun
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4126 Dream Clown
+4126 Dream Clown
+4126 Dream Clown
+6248 Blade Rabbit
+6254 Golem Sentry
+6254 Golem Sentry
+4880 Wall of Illusion
+4880 Wall of Illusion
+5323 Exiled Force
+6770 Neo-Spacian Grand Mole
+5031 Injection Fairy Lily
+5840 Stumbling
+5840 Stumbling
+5840 Stumbling
+4658 Magical Labyrinth
+4658 Magical Labyrinth
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4354 Swords of Revealing Light
+4818 Scapegoat
+5432 Book of Moon
+5432 Book of Moon
+5905 Smashing Ground
+5162 Creature Swap
+5162 Creature Swap
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

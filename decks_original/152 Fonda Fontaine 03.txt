@@ -1,0 +1,53 @@
+# RCP152 - Fonda Fontaine 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5209 Marie the Fallen One
+5209 Marie the Fallen One
+5207 The Forgiving Maiden
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+5204 Cure Mermaid
+5204 Cure Mermaid
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4054 Sangan
+5526 Spirit Reaper
+6044 King of the Swamp
+6044 King of the Swamp
+6000 Marshmallon
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4818 Scapegoat
+4803 Brain Control
+4966 Premature Burial
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+4993 Mirror Wall
+4993 Mirror Wall
+5114 Torrential Tribute
+4887 Mirror Force
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+
+[extra]  # 3 cards
+5208 St. Joan
+5208 St. Joan
+5208 St. Joan
+
+[side]  # 0 cards

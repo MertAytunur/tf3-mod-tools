@@ -1,0 +1,54 @@
+# RCP069 - Aster Phoenix 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+7096 Destiny Hero - Plasma
+6753 Destiny Hero - Dasher
+6784 Elemental Hero Stratos
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+7416 Destiny Hero - Dunker
+6755 Destiny Hero - Defender
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+4597 Morphing Jar
+7095 Destiny Hero - Disk Commander
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+7466 Chain Material
+7466 Chain Material
+7466 Chain Material
+
+[extra]  # 3 cards
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+7615 Destiny End Dragoon
+
+[side]  # 0 cards

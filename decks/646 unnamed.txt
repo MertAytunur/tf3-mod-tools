@@ -1,0 +1,50 @@
+# RCP646 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5902 Ryu Kokki
+5902 Ryu Kokki
+7359 Mezuki
+7359 Mezuki
+7340 Il Blud
+5561 Goblin Zombie
+5561 Goblin Zombie
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6390 Cyber Dragon
+6390 Cyber Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
+6939 Card Trooper
+4054 Sangan
+5526 Spirit Reaper
+5719 D.D. Warrior Lady
+5323 Exiled Force
+6879 Snipe Hunter
+4597 Morphing Jar
+6603 Treeborn Frog
+4891 Heavy Storm
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5430 Book of Life
+5430 Book of Life
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

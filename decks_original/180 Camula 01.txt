@@ -1,0 +1,50 @@
+# RCP180 - Camula 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6293 Vampire Genesis
+6287 Vampire's Curse
+6287 Vampire's Curse
+5020 Patrician of Darkness
+5410 Vampire Lord
+5410 Vampire Lord
+4915 Giant Rat
+4915 Giant Rat
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5958 Vampire Lady
+5958 Vampire Lady
+5526 Spirit Reaper
+4597 Morphing Jar
+7857 Zombie World
+7857 Zombie World
+6291 Overpowering Eye
+6291 Overpowering Eye
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+5435 Call of the Mummy
+5435 Call of the Mummy
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

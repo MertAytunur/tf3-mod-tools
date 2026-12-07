@@ -1,0 +1,50 @@
+# RCP068 - Aster Phoenix 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6661 Destiny Hero - Dreadmaster
+6661 Destiny Hero - Dreadmaster
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+7416 Destiny Hero - Dunker
+7416 Destiny Hero - Dunker
+6755 Destiny Hero - Defender
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+7577 Destiny Hero - Dread Servant
+7577 Destiny Hero - Dread Servant
+7577 Destiny Hero - Dread Servant
+4597 Morphing Jar
+7095 Destiny Hero - Disk Commander
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6950 Destiny Draw
+6950 Destiny Draw
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4354 Swords of Revealing Light
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+6953 Eternal Dread
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+6952 D - Counter
+6952 D - Counter
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

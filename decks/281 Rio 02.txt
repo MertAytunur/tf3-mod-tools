@@ -1,0 +1,48 @@
+# RCP281 - Rio 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+6330 Guardian Statue
+6330 Guardian Statue
+6330 Guardian Statue
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+6331 Medusa Worm
+6331 Medusa Worm
+6331 Medusa Worm
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+4915 Giant Rat
+4915 Giant Rat
+6322 Criosphinx
+5427 Des Lacooda
+5427 Des Lacooda
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5432 Book of Moon
+5134 Gravity Bind
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+5114 Torrential Tribute
+5124 Magic Cylinder
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

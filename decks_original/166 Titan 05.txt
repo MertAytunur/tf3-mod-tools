@@ -1,0 +1,53 @@
+# RCP166 - Titan 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7514 Gaap the Divine Soldier
+7514 Gaap the Divine Soldier
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5778 Skull Archfiend of Lightning
+5778 Skull Archfiend of Lightning
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+6400 Summon Priest
+6400 Summon Priest
+6400 Summon Priest
+7532 Soldier of Mist Valley
+7532 Soldier of Mist Valley
+7716 Krebons
+7716 Krebons
+4891 Heavy Storm
+4898 Snatch Steal
+4860 Change of Heart
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+4803 Brain Control
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4310 Axe of Despair
+4310 Axe of Despair
+4310 Axe of Despair
+4966 Premature Burial
+4910 Giant Trunade
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+7470 Dark Illusion
+7470 Dark Illusion
+
+[extra]  # 3 cards
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+7738 Thought Ruler Archfiend
+
+[side]  # 0 cards

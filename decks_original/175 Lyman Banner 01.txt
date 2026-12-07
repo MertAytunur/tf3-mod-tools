@@ -1,0 +1,50 @@
+# RCP175 - Lyman Banner 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4762 Reflect Bounder
+4762 Reflect Bounder
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+5424 Dice Jar
+5525 Cobra Jar
+5597 Dimension Jar
+4597 Morphing Jar
+6596 Parasitic Ticky
+4795 Copycat
+4795 Copycat
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5977 Opti-Camouflage Armor
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5168 Mystic Box
+5168 Mystic Box
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+5632 Fiend's Sanctuary
+4910 Giant Trunade
+5009 Riryoku
+5904 Stray Lambs
+5904 Stray Lambs
+5574 Cloning
+5574 Cloning
+5114 Torrential Tribute
+6858 Cyber Shadow Gardna
+4864 Horn of Heaven
+6918 Black Horn of Heaven
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+4887 Mirror Force
+6448 Dimension Wall
+6448 Dimension Wall
+5621 Physical Double
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP220 - Wade 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4518 Cannon Soldier
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+4054 Sangan
+6654 Dandylion
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+6000 Marshmallon
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+6314 Winged Kuriboh
+4891 Heavy Storm
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4354 Swords of Revealing Light
+5290 Spell Shattering Arrow
+5217 Lightning Vortex
+6054 Level Limit - Area B
+6359 Kozaky's Self-Destruct Button
+6359 Kozaky's Self-Destruct Button
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+4887 Mirror Force
+4956 Ceasefire
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

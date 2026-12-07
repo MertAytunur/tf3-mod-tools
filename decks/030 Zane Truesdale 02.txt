@@ -1,0 +1,53 @@
+# RCP030 - Zane Truesdale 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+7423 Armageddon Knight
+7423 Armageddon Knight
+6118 Masked Dragon
+6118 Masked Dragon
+5030 Twin-Headed Behemoth
+4054 Sangan
+6939 Card Trooper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5236 Foolish Burial
+5236 Foolish Burial
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7217 Cyberdark Impact!
+6782 Future Fusion
+6783 Overload Fusion
+5129 Limiter Removal
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+
+[extra]  # 5 cards
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+5502 F.G.D.
+5502 F.G.D.
+
+[side]  # 0 cards

@@ -1,0 +1,63 @@
+# RCP235 - Gillian 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4774 Sword Hunter
+5316 Freed the Matchless General
+7821 X-Saber Anapelera
+4262 D.D. Warrior
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5017 Command Knight
+5932 D.D. Assailant
+5323 Exiled Force
+6334 White Ninja
+7428 Future Samurai
+7276 Chamberlain of the Six Samurai
+6192 Tactical Espionage Expert
+5318 Marauding Captain
+4126 Dream Clown
+5137 Hayabusa Knight
+7824 X-Saber Passiul
+6103 Mystic Swordsman LV2
+4475 Armed Ninja
+5816 Crimson Ninja
+4889 Share the Pain
+5505 Enemy Controller
+4932 Gaia Power
+5162 Creature Swap
+6003 Shield Crush
+6458 Divine Sword - Phoenix Blade
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+4339 Sogen
+6999 Twister
+6212 Back to Square One
+5538 Banner of Courage
+5388 Fusion Sword Murasame Blade
+5217 Lightning Vortex
+5327 The A. Forces
+4836 Trap Hole
+5331 Ready for Intercepting
+4988 Dust Tornado
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 15 cards
+5243 Swift Gaia the Fierce Knight
+4368 Millennium Shield
+4764 Big Shield Gardna
+5244 Obnoxious Celtic Guard
+6333 Mid Shield Gardna
+7895 Comrade Swordsman of Landstar
+5981 Weapon Change
+7223 Symbols of Duty
+4310 Axe of Despair
+5537 Terraforming
+4317 Black Pendant
+6446 D.D. Trap Hole
+7935 Giant Trap Hole
+5624 Adhesion Trap Hole
+4691 Acid Trap Hole

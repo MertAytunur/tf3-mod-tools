@@ -1,0 +1,48 @@
+# RCP114 - Damon 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6101 Dark Mimic LV1
+6101 Dark Mimic LV1
+6101 Dark Mimic LV1
+6102 Dark Mimic LV3
+4522 Muka Muka
+4522 Muka Muka
+5023 Airknight Parshath
+5023 Airknight Parshath
+6390 Cyber Dragon
+6390 Cyber Dragon
+4597 Morphing Jar
+4054 Sangan
+5526 Spirit Reaper
+6939 Card Trooper
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+6511 Pot of Avarice
+5217 Lightning Vortex
+4963 Nobleman of Crossout
+5505 Enemy Controller
+5355 Shrink
+5355 Shrink
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

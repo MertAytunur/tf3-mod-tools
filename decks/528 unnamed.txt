@@ -1,0 +1,58 @@
+# RCP528 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5648 Skilled White Magician
+5648 Skilled White Magician
+5648 Skilled White Magician
+4041 Dark Magician
+4041 Dark Magician
+4983 Buster Blader
+4983 Buster Blader
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5410 Vampire Lord
+5410 Vampire Lord
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+6044 King of the Swamp
+6044 King of the Swamp
+4054 Sangan
+4837 Polymerization
+4837 Polymerization
+5752 Magical Dimension
+5752 Magical Dimension
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+6168 Magician's Circle
+7534 Flamvell Magical
+7534 Flamvell Magical
+
+[extra]  # 10 cards
+5628 Dark Paladin
+5628 Dark Paladin
+5628 Dark Paladin
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7734 Stardust Dragon
+
+[side]  # 0 cards

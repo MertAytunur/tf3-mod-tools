@@ -1,0 +1,57 @@
+# RCP017 - Syrus Truesdale 07
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6388 UFOroid
+6388 UFOroid
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5932 D.D. Assailant
+5932 D.D. Assailant
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6385 Gyroid
+6385 Gyroid
+6738 Submarineroid
+6738 Submarineroid
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
+6044 King of the Swamp
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4837 Polymerization
+4837 Polymerization
+6398 Power Bond
+5129 Limiter Removal
+5328 Reinforcement of the Army
+5162 Creature Swap
+5162 Creature Swap
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4861 Solemn Judgment
+
+[extra]  # 9 cards
+6395 UFOroid Fighter
+6395 UFOroid Fighter
+6395 UFOroid Fighter
+6394 Steam Gyroid
+6394 Steam Gyroid
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

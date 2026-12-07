@@ -1,0 +1,50 @@
+# RCP321 - Craig 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6304 Machiners Sniper
+6304 Machiners Sniper
+6304 Machiners Sniper
+6302 Machiners Soldier
+6302 Machiners Soldier
+6302 Machiners Soldier
+6303 Machiners Defender
+6303 Machiners Defender
+6303 Machiners Defender
+6307 Commander Covington
+6307 Commander Covington
+6308 Machiners Force
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
+4054 Sangan
+5719 D.D. Warrior Lady
+7219 Double Summon
+7219 Double Summon
+7219 Double Summon
+4354 Swords of Revealing Light
+5129 Limiter Removal
+4842 Monster Reborn
+4966 Premature Burial
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+4851 Ultimate Offering
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+6278 Threatening Roar
+6278 Threatening Roar
+5400 Bottomless Trap Hole
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

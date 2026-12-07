@@ -1,0 +1,48 @@
+# RCP454 - Sanzyudai Yuki 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+5484 Newdoria
+5484 Newdoria
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+4758 Jinzo
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6939 Card Trooper
+4054 Sangan
+5526 Spirit Reaper
+6879 Snipe Hunter
+5719 D.D. Warrior Lady
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7423 Armageddon Knight
+7423 Armageddon Knight
+6603 Treeborn Frog
+4597 Morphing Jar
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

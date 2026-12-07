@@ -1,0 +1,50 @@
+# RCP440 - Wisteria 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+7258 Evil Hero Malicious Edge
+7258 Evil Hero Malicious Edge
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6390 Cyber Dragon
+6390 Cyber Dragon
+7782 Divine Fowl King Alector
+6558 Gorz the Emissary of Darkness
+6236 Sacred Phoenix of Nephthys
+6237 Hand of Nephthys
+6784 Elemental Hero Stratos
+6879 Snipe Hunter
+6770 Neo-Spacian Grand Mole
+6654 Dandylion
+6603 Treeborn Frog
+5526 Spirit Reaper
+4054 Sangan
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

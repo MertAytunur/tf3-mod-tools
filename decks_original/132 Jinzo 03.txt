@@ -1,0 +1,50 @@
+# RCP132 - Jinzo 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7580 Jinzo - Lord
+6558 Gorz the Emissary of Darkness
+4758 Jinzo
+4758 Jinzo
+4758 Jinzo
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+5817 Strike Ninja
+7561 Dark Grepher
+7561 Dark Grepher
+4054 Sangan
+7579 Jinzo - Returner
+7579 Jinzo - Returner
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+7452 The Beginning of the End
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5906 Dimension Fusion
+4842 Monster Reborn
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4835 Fissure
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4966 Premature Burial
+4910 Giant Trunade
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+5217 Lightning Vortex
+4887 Mirror Force
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

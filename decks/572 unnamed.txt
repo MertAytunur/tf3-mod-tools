@@ -1,0 +1,48 @@
+# RCP572 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7117 Raiza the Storm Monarch
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+5037 Slate Warrior
+5037 Slate Warrior
+5037 Slate Warrior
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+5334 Spear Dragon
+5334 Spear Dragon
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+5832 Silpheed
+5832 Silpheed
+4935 Rising Air Current
+4935 Rising Air Current
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP607 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+4742 Blast Sphere
+4742 Blast Sphere
+6000 Marshmallon
+5526 Spirit Reaper
+4597 Morphing Jar
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5432 Book of Moon
+5432 Book of Moon
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5134 Gravity Bind
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+5738 Ojama Trio
+5124 Magic Cylinder
+4956 Ceasefire
+5935 Zoma the Spirit
+5935 Zoma the Spirit
+6448 Dimension Wall
+6448 Dimension Wall
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

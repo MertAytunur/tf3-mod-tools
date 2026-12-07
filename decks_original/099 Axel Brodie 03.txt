@@ -1,0 +1,51 @@
+# RCP099 - Axel Brodie 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+7578 Volcanic Queen
+7578 Volcanic Queen
+7578 Volcanic Queen
+7104 Volcanic Hammerer
+7104 Volcanic Hammerer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7415 Volcanic Counter
+7415 Volcanic Counter
+7415 Volcanic Counter
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+4597 Morphing Jar
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3772 Volcanic Wall
+3772 Volcanic Wall
+3772 Volcanic Wall
+7086 Blaze Accelerator
+7086 Blaze Accelerator
+7088 Tri-Blaze Accelerator
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

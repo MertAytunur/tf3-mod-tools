@@ -1,0 +1,50 @@
+# RCP213 - Fujiwara 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+3778 Clear Vice Dragon
+3778 Clear Vice Dragon
+3778 Clear Vice Dragon
+3777 Clear Vicious Knight
+3777 Clear Vicious Knight
+3777 Clear Vicious Knight
+3776 Clear Rage Golem
+3776 Clear Rage Golem
+3776 Clear Rage Golem
+3775 Clear Phantom
+3775 Clear Phantom
+3775 Clear Phantom
+3774 Clear Cube
+3774 Clear Cube
+3774 Clear Cube
+3782 Attribute Bomb
+3782 Attribute Bomb
+3782 Attribute Bomb
+3781 Attribute Mastery
+3781 Attribute Mastery
+3781 Attribute Mastery
+4891 Heavy Storm
+3780 Clear Wall
+3780 Clear Wall
+3780 Clear Wall
+3779 Clear World
+3779 Clear World
+3779 Clear World
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4887 Mirror Force
+3783 Attribute Gravity
+3783 Attribute Gravity
+3783 Attribute Gravity
+3784 Attribute Chameleon
+3784 Attribute Chameleon
+3784 Attribute Chameleon
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

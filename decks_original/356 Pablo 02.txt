@@ -1,0 +1,68 @@
+# RCP356 - Pablo 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 60 cards
+6388 UFOroid
+6388 UFOroid
+6388 UFOroid
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7291 Witch Doctor of Sparta
+7291 Witch Doctor of Sparta
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4054 Sangan
+5526 Spirit Reaper
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+6000 Marshmallon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+7493 Arms Hole
+7493 Arms Hole
+7493 Arms Hole
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+7741 Junk Barrage
+7741 Junk Barrage
+7741 Junk Barrage
+6161 Gold Sarcophagus
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

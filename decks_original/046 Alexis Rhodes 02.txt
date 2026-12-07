@@ -1,0 +1,51 @@
+# RCP046 - Alexis Rhodes 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6666 Cyber Prima
+6666 Cyber Prima
+6472 Blade Skater
+6472 Blade Skater
+5719 D.D. Warrior Lady
+6482 Etoile Cyber
+6482 Etoile Cyber
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5017 Command Knight
+5017 Command Knight
+6665 Cyber Gymnast
+6665 Cyber Gymnast
+4054 Sangan
+6000 Marshmallon
+6258 The Earth - Hex-Sealed Fusion
+6258 The Earth - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5170 Ground Collapse
+5170 Ground Collapse
+5170 Ground Collapse
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 3 cards
+6485 Cyber Blader
+6485 Cyber Blader
+6485 Cyber Blader
+
+[side]  # 0 cards

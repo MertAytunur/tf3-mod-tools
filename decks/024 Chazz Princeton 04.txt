@@ -1,0 +1,57 @@
+# RCP024 - Chazz Princeton 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6821 Light and Darkness Dragon
+6558 Gorz the Emissary of Darkness
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+7208 Crystal Seer
+7208 Crystal Seer
+7246 Herald of Creation
+7246 Herald of Creation
+6603 Treeborn Frog
+4054 Sangan
+5526 Spirit Reaper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5432 Book of Moon
+5432 Book of Moon
+5905 Smashing Ground
+4835 Fissure
+4818 Scapegoat
+5355 Shrink
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+7400 Dimensional Prison
+7534 Flamvell Magical
+7534 Flamvell Magical
+
+[extra]  # 9 cards
+7736 Goyo Guardian
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7737 Magical Android
+7549 Mist Wurm
+7548 Brionac, Dragon of the Ice Barrier
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

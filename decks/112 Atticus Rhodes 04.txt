@@ -1,0 +1,50 @@
+# RCP112 - Atticus Rhodes 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+7982 Red-Eyes Wyvern
+6109 Red-Eyes B. Chick
+6109 Red-Eyes B. Chick
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6547 Axe Dragonute
+6547 Axe Dragonute
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7567 Prime Material Dragon
+7094 Exploder Dragon
+6134 Inferno Fire Blast
+6134 Inferno Fire Blast
+5236 Foolish Burial
+5236 Foolish Burial
+7570 Allure of Darkness
+7570 Allure of Darkness
+6995 Ancient Rules
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+6433 Dragon's Mirror
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+7400 Dimensional Prison
+
+[extra]  # 2 cards
+5502 F.G.D.
+5502 F.G.D.
+
+[side]  # 0 cards

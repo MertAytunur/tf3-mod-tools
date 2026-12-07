@@ -1,0 +1,48 @@
+# RCP217 - Mimicry 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6155 Red Gadget
+6155 Red Gadget
+6151 Green Gadget
+6151 Green Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+7405 Fossil Dyna Pachycephalo
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+6770 Neo-Spacian Grand Mole
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5905 Smashing Ground
+4835 Fissure
+6130 Hammer Shot
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5432 Book of Moon
+5432 Book of Moon
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5399 Royal Oppression
+5399 Royal Oppression
+5399 Royal Oppression
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

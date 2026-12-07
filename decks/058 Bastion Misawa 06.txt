@@ -1,0 +1,60 @@
+# RCP058 - Bastion Misawa 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+7359 Mezuki
+7359 Mezuki
+7359 Mezuki
+5561 Goblin Zombie
+5561 Goblin Zombie
+4915 Giant Rat
+4915 Giant Rat
+7849 Plaguespreader Zombie
+5902 Ryu Kokki
+7804 Red Ogre
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+6939 Card Trooper
+5526 Spirit Reaper
+5323 Exiled Force
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5123 Card of Safe Return
+5123 Card of Safe Return
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5236 Foolish Burial
+5162 Creature Swap
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 12 cards
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7851 Revived King Ha Des
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7734 Stardust Dragon
+7735 Red Dragon Archfiend
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7737 Magical Android
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

@@ -1,0 +1,53 @@
+# RCP196 - Kagemaru 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6565 Raviel, Lord of Phantasms
+6564 Hamon, Lord of Striking Thunder
+6563 Uria, Lord of Searing Flames
+6794 Zeta Reticulant
+6794 Zeta Reticulant
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+3765 Lord of Dark Summons
+5422 Guardian Sphinx
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+5736 Different Dimension Gate
+5736 Different Dimension Gate
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+3720 Fallen Paradise
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+4835 Fissure
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5125 Solemn Wishes
+5125 Solemn Wishes
+4887 Mirror Force
+5439 Ordeal of a Traveler
+5439 Ordeal of a Traveler
+5990 Wall of Revealing Light
+6682 Macro Cosmos
+6682 Macro Cosmos
+5918 Begone, Knave!
+5918 Begone, Knave!
+
+[extra]  # 3 cards
+7342 Armityle the Chaos Phantom
+7342 Armityle the Chaos Phantom
+7342 Armityle the Chaos Phantom
+
+[side]  # 0 cards

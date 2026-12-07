@@ -1,0 +1,49 @@
+# RCP365 - Simon 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6236 Sacred Phoenix of Nephthys
+6558 Gorz the Emissary of Darkness
+6114 Mobius the Frost Monarch
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5932 D.D. Assailant
+5323 Exiled Force
+5248 Kycoo the Ghost Destroyer
+6879 Snipe Hunter
+7397 Thunder King Rai-Oh
+6960 Gene-Warped Warwolf
+6939 Card Trooper
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+5426 Don Zaloog
+4930 Mystic Tomato
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5212 United We Stand
+5213 Mage Power
+5432 Book of Moon
+4966 Premature Burial
+5355 Shrink
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5328 Reinforcement of the Army
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+4861 Solemn Judgment
+
+[extra]  # 1 cards
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

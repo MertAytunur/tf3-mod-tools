@@ -1,0 +1,48 @@
+# RCP116 - Damon 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+7192 Renge, Gatekeeper of Dark World
+7192 Renge, Gatekeeper of Dark World
+7192 Renge, Gatekeeper of Dark World
+5760 D.D. Trainer
+5760 D.D. Trainer
+5760 D.D. Trainer
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5309 Opticlops
+5309 Opticlops
+5309 Opticlops
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7389 Hand Destruction
+7389 Hand Destruction
+7389 Hand Destruction
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4354 Swords of Revealing Light
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+7228 Common Charity
+7228 Common Charity
+4953 Backup Soldier
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

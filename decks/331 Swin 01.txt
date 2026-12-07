@@ -1,0 +1,48 @@
+# RCP331 - Swin 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+5874 Sea Serpent Warrior of Darkness
+5874 Sea Serpent Warrior of Darkness
+5896 Orca Mega-Fortress of Darkness
+5896 Orca Mega-Fortress of Darkness
+5069 The Legendary Fisherman
+5069 The Legendary Fisherman
+5894 Torpedo Fish
+5894 Torpedo Fish
+5897 Cannonball Spear Shellfish
+5897 Cannonball Spear Shellfish
+5967 Mermaid Knight
+5967 Mermaid Knight
+4926 Mother Grizzly
+4926 Mother Grizzly
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5537 Terraforming
+5908 Salvage
+5908 Salvage
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+6054 Level Limit - Area B
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

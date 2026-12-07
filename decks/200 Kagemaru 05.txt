@@ -1,0 +1,57 @@
+# RCP200 - Kagemaru 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7091 The Wicked Avatar
+6405 The Wicked Dreadroot
+7092 The Wicked Eraser
+6558 Gorz the Emissary of Darkness
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+7384 Phantom Skyblaster
+7384 Phantom Skyblaster
+5902 Ryu Kokki
+5526 Spirit Reaper
+4054 Sangan
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+5099 Soul Exchange
+5430 Book of Life
+5430 Book of Life
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7708 Dark Resonator
+7708 Dark Resonator
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7737 Magical Android
+7549 Mist Wurm
+7736 Goyo Guardian
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7552 Ally of Justice - Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

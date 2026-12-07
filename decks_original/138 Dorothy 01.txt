@@ -1,0 +1,60 @@
+# RCP138 - Dorothy 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4766 Dark Magician Girl
+7534 Flamvell Magical
+7532 Soldier of Mist Valley
+7807 Genex Controller
+7684 Tune Warrior
+7840 Ally of Justice - Cyclone Creator
+7537 X-Saber Airbellum
+7492 Card Ejector
+7895 Comrade Swordsman of Landstar
+7718 Psychic Commander
+7819 Flamvell Archer
+7531 Shaman of Mist Valley
+7667 Nettles
+7824 X-Saber Passiul
+7716 Krebons
+7891 Psychic Jumper
+7849 Plaguespreader Zombie
+7812 Ice Blast User Rice
+7689 Magna Drago
+7894 Fiend Roar Deity Raven
+7690 Frequency Magician
+7817 Wind User of Mist Valley
+7685 Water Spirit
+7535 Guard of Flamvell
+7823 X-Saber Palomlo
+7661 Hanewata
+7850 The White Stone of Legend
+7714 Mind Master
+7742 Battle Tuned
+7742 Battle Tuned
+7742 Battle Tuned
+7693 Synchronized Realm
+7693 Synchronized Realm
+7693 Synchronized Realm
+7743 De-Synchro
+7743 De-Synchro
+7743 De-Synchro
+7691 Synchro Boost
+7691 Synchro Boost
+7691 Synchro Boost
+
+[extra]  # 12 cards
+7549 Mist Wurm
+7836 Ally of Justice - Light Gazer
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7551 X-Saber Urbellum
+7900 Psychic Lifetrancer
+7697 Gaia Knight, the Force of Earth
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Urquizas
+7552 Ally of Justice - Catastor
+7835 X-Saber Wayne
+7737 Magical Android
+
+[side]  # 0 cards

@@ -1,0 +1,56 @@
+# RCP034 - Zane Truesdale 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6569 Cyber Laser Dragon
+6569 Cyber Laser Dragon
+6568 Cyber Barrier Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6662 Cyber Kirin
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+4597 Morphing Jar
+5225 The Dark Door
+5225 The Dark Door
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5532 Different Dimension Capsule
+5532 Different Dimension Capsule
+4966 Premature Burial
+4910 Giant Trunade
+6398 Power Bond
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6577 Photon Generator Unit
+4963 Nobleman of Crossout
+5129 Limiter Removal
+6581 Attack Reflector Unit
+6581 Attack Reflector Unit
+3756 Final Fusion
+4887 Mirror Force
+6947 Damage Polarizer
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+6946 Return Soul
+
+[extra]  # 6 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

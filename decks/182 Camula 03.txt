@@ -1,0 +1,57 @@
+# RCP182 - Camula 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7854 Red-Eyes Zombie Dragon
+7854 Red-Eyes Zombie Dragon
+7855 Malevolent Mech - Goku En
+7855 Malevolent Mech - Goku En
+5902 Ryu Kokki
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7856 Paladin of the Cursed Dragon
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+7359 Mezuki
+5526 Spirit Reaper
+7857 Zombie World
+7857 Zombie World
+7857 Zombie World
+5537 Terraforming
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5123 Card of Safe Return
+5123 Card of Safe Return
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+
+[extra]  # 9 cards
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

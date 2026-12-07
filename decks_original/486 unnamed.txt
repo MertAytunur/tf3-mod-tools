@@ -1,0 +1,48 @@
+# RCP486 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5902 Ryu Kokki
+5902 Ryu Kokki
+5902 Ryu Kokki
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4054 Sangan
+5526 Spirit Reaper
+4970 Bubonic Vermin
+4970 Bubonic Vermin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

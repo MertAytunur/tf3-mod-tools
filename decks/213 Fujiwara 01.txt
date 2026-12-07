@@ -1,0 +1,49 @@
+# RCP213 - Fujiwara 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3778 Clear Vice Dragon
+3778 Clear Vice Dragon
+3777 Clear Vicious Knight
+3777 Clear Vicious Knight
+3777 Clear Vicious Knight
+3776 Clear Rage Golem
+3776 Clear Rage Golem
+3776 Clear Rage Golem
+3775 Clear Phantom
+3775 Clear Phantom
+3775 Clear Phantom
+3774 Clear Cube
+3774 Clear Cube
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+3779 Clear World
+3779 Clear World
+3779 Clear World
+5537 Terraforming
+5537 Terraforming
+3780 Clear Wall
+3780 Clear Wall
+3781 Attribute Mastery
+3781 Attribute Mastery
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5905 Smashing Ground
+4835 Fissure
+4887 Mirror Force
+5114 Torrential Tribute
+3784 Attribute Chameleon
+3784 Attribute Chameleon
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 1 cards
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

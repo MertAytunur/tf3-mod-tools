@@ -1,0 +1,48 @@
+# RCP226 - Hose 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5813 Soul Tiger
+5813 Soul Tiger
+5813 Soul Tiger
+5702 Battle Footballer
+5702 Battle Footballer
+5702 Battle Footballer
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4008 Mystical Elf
+4008 Mystical Elf
+4008 Mystical Elf
+4261 Prevent Rat
+4261 Prevent Rat
+4261 Prevent Rat
+4054 Sangan
+6000 Marshmallon
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4938 Messenger of Peace
+4909 Mystical Space Typhoon
+5134 Gravity Bind
+4953 Backup Soldier
+4953 Backup Soldier
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

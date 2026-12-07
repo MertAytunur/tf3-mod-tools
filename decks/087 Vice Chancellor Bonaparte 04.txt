@@ -1,0 +1,59 @@
+# RCP087 - Vice Chancellor Bonaparte 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3740 Toy Emperor
+3740 Toy Emperor
+3740 Toy Emperor
+3739 Toy Soldier
+3739 Toy Soldier
+3739 Toy Soldier
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4108 Mask of Darkness
+4108 Mask of Darkness
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6390 Cyber Dragon
+6390 Cyber Dragon
+6770 Neo-Spacian Grand Mole
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+5446 Trap Dustshoot
+7807 Genex Controller
+7807 Genex Controller
+
+[extra]  # 11 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

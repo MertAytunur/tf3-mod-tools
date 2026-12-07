@@ -1,0 +1,48 @@
+# RCP027 - Chazz Princeton 07
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6821 Light and Darkness Dragon
+6821 Light and Darkness Dragon
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6558 Gorz the Emissary of Darkness
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7052 Gellenduo
+7052 Gellenduo
+7246 Herald of Creation
+7246 Herald of Creation
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+6603 Treeborn Frog
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5505 Enemy Controller
+5505 Enemy Controller
+5432 Book of Moon
+5432 Book of Moon
+6161 Gold Sarcophagus
+5162 Creature Swap
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

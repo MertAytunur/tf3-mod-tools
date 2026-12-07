@@ -1,0 +1,50 @@
+# RCP190 - Don Zaloog 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5765 Dark Scorpion - Gorg the Strong
+5719 D.D. Warrior Lady
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5932 D.D. Assailant
+5932 D.D. Assailant
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+5323 Exiled Force
+5323 Exiled Force
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+4054 Sangan
+5718 Dark Scorpion - Chick the Yellow
+5662 Cliff the Trap Remover
+4597 Morphing Jar
+4891 Heavy Storm
+5184 Dark Scorpion - Tragedy of Love
+5184 Dark Scorpion - Tragedy of Love
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5217 Lightning Vortex
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+5114 Torrential Tribute
+4887 Mirror Force
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

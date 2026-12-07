@@ -1,0 +1,49 @@
+# RCP395 - Jaime 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6806 Cosmic Horror Gangi'el
+6806 Cosmic Horror Gangi'el
+6805 Alien Mother
+6805 Alien Mother
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7299 Alien Telepath
+7299 Alien Telepath
+7299 Alien Telepath
+6800 Alien Grey
+6800 Alien Grey
+6390 Cyber Dragon
+6390 Cyber Dragon
+4054 Sangan
+5526 Spirit Reaper
+7129 Otherworld - The "A" Zone
+7129 Otherworld - The "A" Zone
+7129 Otherworld - The "A" Zone
+7128 "A" Cell Breeding Device
+7128 "A" Cell Breeding Device
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+4966 Premature Burial
+4891 Heavy Storm
+5905 Smashing Ground
+4835 Fissure
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7325 Cell Explosion Virus
+7325 Cell Explosion Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 1 cards
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

@@ -1,0 +1,57 @@
+# RCP021 - Chazz Princeton 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+4597 Morphing Jar
+6541 Magical Mallet
+4891 Heavy Storm
+6470 Ojamagic
+6470 Ojamagic
+5839 Ojama Delta Hurricane!!
+5839 Ojama Delta Hurricane!!
+3760 Ojamandala
+3760 Ojamandala
+7001 Card Trader
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5170 Ground Collapse
+5170 Ground Collapse
+7223 Symbols of Duty
+7223 Symbols of Duty
+4821 Card Destruction
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+5738 Ojama Trio
+5114 Torrential Tribute
+4887 Mirror Force
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+3761 Pride Shout
+3761 Pride Shout
+3761 Pride Shout
+4962 Magical Hats
+4962 Magical Hats
+
+[extra]  # 6 cards
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+
+[side]  # 0 cards

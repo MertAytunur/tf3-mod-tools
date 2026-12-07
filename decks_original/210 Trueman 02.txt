@@ -1,0 +1,50 @@
+# RCP210 - Trueman 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7419 The Dark Creator
+7419 The Dark Creator
+7420 Dark Nephthys
+7420 Dark Nephthys
+7418 Dark Horus
+7418 Dark Horus
+7578 Volcanic Queen
+7578 Volcanic Queen
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+3769 Dark Archetype
+3769 Dark Archetype
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+3770 Dark Psycho Eye
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+3773 The Unchosen One
+3773 The Unchosen One
+3773 The Unchosen One
+4803 Brain Control
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+4887 Mirror Force
+7471 Escape from the Dark Dimension
+7471 Escape from the Dark Dimension
+7470 Dark Illusion
+7470 Dark Illusion
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

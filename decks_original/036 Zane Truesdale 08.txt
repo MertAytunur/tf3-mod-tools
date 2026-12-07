@@ -1,0 +1,55 @@
+# RCP036 - Zane Truesdale 08
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+4749 Barrel Dragon
+4758 Jinzo
+5964 Blowback Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5594 Spell Canceller
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+4891 Heavy Storm
+6783 Overload Fusion
+6783 Overload Fusion
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5906 Dimension Fusion
+5906 Dimension Fusion
+4835 Fissure
+4818 Scapegoat
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6782 Future Fusion
+6782 Future Fusion
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5990 Wall of Revealing Light
+
+[extra]  # 6 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+
+[side]  # 0 cards

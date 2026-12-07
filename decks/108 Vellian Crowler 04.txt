@@ -1,0 +1,50 @@
+# RCP108 - Vellian Crowler 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6933 Ancient Gear Gadjiltron Chimera
+6933 Ancient Gear Gadjiltron Chimera
+6390 Cyber Dragon
+6390 Cyber Dragon
+6879 Snipe Hunter
+4054 Sangan
+7683 Geartown
+7683 Geartown
+7683 Geartown
+5537 Terraforming
+5537 Terraforming
+7248 Trade-In
+7248 Trade-In
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4835 Fissure
+4842 Monster Reborn
+4966 Premature Burial
+5355 Shrink
+5355 Shrink
+5129 Limiter Removal
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

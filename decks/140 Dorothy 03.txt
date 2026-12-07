@@ -1,0 +1,50 @@
+# RCP140 - Dorothy 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5695 Granadora
+5695 Granadora
+5695 Granadora
+4468 The Immortal of Thunder
+4766 Dark Magician Girl
+6390 Cyber Dragon
+6390 Cyber Dragon
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5719 D.D. Warrior Lady
+5932 D.D. Assailant
+5932 D.D. Assailant
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5323 Exiled Force
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+5505 Enemy Controller
+5505 Enemy Controller
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4861 Solemn Judgment
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

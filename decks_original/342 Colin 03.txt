@@ -1,0 +1,48 @@
+# RCP342 - Colin 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4580 Witch of the Black Forest
+6507 Familiar-Possessed - Aussa
+6507 Familiar-Possessed - Aussa
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+6508 Familiar-Possessed - Eria
+6508 Familiar-Possessed - Eria
+6509 Familiar-Possessed - Hiita
+6509 Familiar-Possessed - Hiita
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4913 Cyber Jar
+6343 Elemental Mistress Doriado
+6343 Elemental Mistress Doriado
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+4434 Magician of Faith
+4842 Monster Reborn
+5752 Magical Dimension
+5752 Magical Dimension
+6350 Doriado's Blessing
+6350 Doriado's Blessing
+4354 Swords of Revealing Light
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+7916 Secret Village of the Spellcasters
+5114 Torrential Tribute
+4887 Mirror Force
+5990 Wall of Revealing Light
+6222 Fuh-Rin-Ka-Zan
+6222 Fuh-Rin-Ka-Zan
+6168 Magician's Circle
+6168 Magician's Circle
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

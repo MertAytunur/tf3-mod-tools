@@ -1,0 +1,48 @@
+# RCP129 - Dark Magician Girl 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5906 Dimension Fusion
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

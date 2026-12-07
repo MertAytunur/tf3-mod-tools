@@ -1,0 +1,48 @@
+# RCP358 - Mathew 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+7346 Beast King Barbaros
+7346 Beast King Barbaros
+5768 Great Maju Garzett
+5323 Exiled Force
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4663 Megamorph
+5213 Mage Power
+5212 United We Stand
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

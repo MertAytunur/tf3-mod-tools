@@ -1,0 +1,50 @@
+# RCP049 - Alexis Rhodes 05
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7025 Ice Master
+7343 White Night Dragon
+7984 White Night Queen
+7984 White Night Queen
+7813 Royal Knight of the Ice Barrier
+6928 Cold Enchanter
+6928 Cold Enchanter
+7814 Intoxicated Bug of the Ice Barrier
+7814 Intoxicated Bug of the Ice Barrier
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+7812 Ice Blast User Rice
+7812 Ice Blast User Rice
+4597 Morphing Jar
+7527 Blizzed, Guard of the Ice Barrier
+7527 Blizzed, Guard of the Ice Barrier
+6603 Treeborn Frog
+4933 Umiiruka
+4933 Umiiruka
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7627 Wetlands
+7627 Wetlands
+3742 White Veil
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4887 Mirror Force
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

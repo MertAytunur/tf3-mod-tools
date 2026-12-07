@@ -1,0 +1,48 @@
+# RCP244 - Terence 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6991 Lycanthrope
+6991 Lycanthrope
+6992 Cú Chulainn the Awakened
+6992 Cú Chulainn the Awakened
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+7365 Gladiator Beast Andal
+7365 Gladiator Beast Andal
+7365 Gladiator Beast Andal
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+5643 Sonic Duck
+5643 Sonic Duck
+6996 Advanced Ritual Art
+6997 Synthesis Spell
+6998 Emblem of the Awakening
+6998 Emblem of the Awakening
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6129 Dark Factory of Mass Production
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4891 Heavy Storm
+5905 Smashing Ground
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

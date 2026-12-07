@@ -1,0 +1,48 @@
+# RCP075 - Sartorius 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7590 Arcana Force EX - The Dark Ruler
+7589 Arcana Force XXI - The World
+7589 Arcana Force XXI - The World
+7587 Arcana Force XIV - Temperance
+7587 Arcana Force XIV - Temperance
+7586 Arcana Force VII - The Chariot
+7586 Arcana Force VII - The Chariot
+7586 Arcana Force VII - The Chariot
+7585 Arcana Force VI - The Lovers
+7585 Arcana Force VI - The Lovers
+7585 Arcana Force VI - The Lovers
+7584 Arcana Force IV - The Emperor
+7584 Arcana Force IV - The Emperor
+7583 Arcana Force III - The Empress
+7583 Arcana Force III - The Empress
+7574 Honest
+7574 Honest
+7574 Honest
+4924 Shining Angel
+4924 Shining Angel
+7624 Light Barrier
+7624 Light Barrier
+7624 Light Barrier
+5537 Terraforming
+5537 Terraforming
+7623 Cup of Ace
+7623 Cup of Ace
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7640 Reversal of Fate
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

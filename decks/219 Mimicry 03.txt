@@ -1,0 +1,63 @@
+# RCP219 - Mimicry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+6400 Summon Priest
+6400 Summon Priest
+6400 Summon Priest
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+6772 Neo-Spacian Dark Panther
+6772 Neo-Spacian Dark Panther
+7716 Krebons
+7716 Krebons
+7561 Dark Grepher
+7423 Armageddon Knight
+4054 Sangan
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7747 Emergency Teleport
+7747 Emergency Teleport
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5432 Book of Moon
+4910 Giant Trunade
+6511 Pot of Avarice
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7698 Colossal Fighter
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7737 Magical Android
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP040 - Blair Flannigan 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7599 Judgment Dragon
+7599 Judgment Dragon
+7599 Judgment Dragon
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7574 Honest
+7574 Honest
+7178 Necro Gardna
+7178 Necro Gardna
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7248 Trade-In
+7248 Trade-In
+5236 Foolish Burial
+5236 Foolish Burial
+4821 Card Destruction
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

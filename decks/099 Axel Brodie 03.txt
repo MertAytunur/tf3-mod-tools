@@ -1,0 +1,48 @@
+# RCP099 - Axel Brodie 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7578 Volcanic Queen
+7578 Volcanic Queen
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+7487 Royal Firestorm Guards
+6000 Marshmallon
+7086 Blaze Accelerator
+7086 Blaze Accelerator
+7086 Blaze Accelerator
+7088 Tri-Blaze Accelerator
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+5124 Magic Cylinder
+7400 Dimensional Prison
+7400 Dimensional Prison
+4956 Ceasefire
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP442 - Kami 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+7434 Superancient Deepsea King Coelacanth
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7566 Golden Flying Fish
+7336 Abyssal Kingshark
+7336 Abyssal Kingshark
+7336 Abyssal Kingshark
+6120 Unshaven Angler
+6120 Unshaven Angler
+6120 Unshaven Angler
+7663 Oyster Meister
+7663 Oyster Meister
+7663 Oyster Meister
+6603 Treeborn Frog
+4891 Heavy Storm
+6137 Big Wave Small Wave
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5212 United We Stand
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+6511 Pot of Avarice
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+7768 Fish Depth Charge
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP021 - Chazz Princeton 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+6044 King of the Swamp
+6044 King of the Swamp
+6262 Rescue Cat
+6262 Rescue Cat
+6390 Cyber Dragon
+6390 Cyber Dragon
+4054 Sangan
+6470 Ojamagic
+6470 Ojamagic
+6470 Ojamagic
+4837 Polymerization
+4837 Polymerization
+3760 Ojamandala
+5839 Ojama Delta Hurricane!!
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5217 Lightning Vortex
+5738 Ojama Trio
+5114 Torrential Tribute
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+4861 Solemn Judgment
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+
+[extra]  # 12 cards
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+
+[side]  # 0 cards

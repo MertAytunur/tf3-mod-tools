@@ -1,0 +1,63 @@
+# RCP008 - Jaden Yuki 08
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6477 Elemental Hero Bladedge
+6477 Elemental Hero Bladedge
+6312 Elemental Hero Clayman
+6313 Elemental Hero Sparkman
+6313 Elemental Hero Sparkman
+6784 Elemental Hero Stratos
+6733 Elemental Hero Ocean
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4597 Morphing Jar
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+6782 Future Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+5327 The A. Forces
+5114 Torrential Tribute
+4887 Mirror Force
+6356 Hero Signal
+6356 Hero Signal
+6312 Elemental Hero Clayman
+6733 Elemental Hero Ocean
+5327 The A. Forces
+
+[extra]  # 15 cards
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+7252 Elemental Hero Plasma Vice
+7252 Elemental Hero Plasma Vice
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6345 Elemental Hero Thunder Giant
+6345 Elemental Hero Thunder Giant
+7176 Elemental Hero Darkbright
+7176 Elemental Hero Darkbright
+6644 Elemental Hero Necroid Shaman
+
+[side]  # 0 cards

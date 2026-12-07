@@ -1,0 +1,63 @@
+# RCP062 - Bastion Misawa 10
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6095 Skull Dog Marron
+6095 Skull Dog Marron
+6095 Skull Dog Marron
+5336 The Dragon dwelling in the Cave
+5336 The Dragon dwelling in the Cave
+5336 The Dragon dwelling in the Cave
+7815 Watchkeeper of Mist Valley
+7815 Watchkeeper of Mist Valley
+7815 Watchkeeper of Mist Valley
+5655 Breaker the Magical Warrior
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+7807 Genex Controller
+7807 Genex Controller
+7807 Genex Controller
+7684 Tune Warrior
+7684 Tune Warrior
+7684 Tune Warrior
+7535 Guard of Flamvell
+7535 Guard of Flamvell
+7535 Guard of Flamvell
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4343 Raigeki
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+3790 Berserker Soul
+4966 Premature Burial
+4910 Giant Trunade
+6161 Gold Sarcophagus
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7734 Stardust Dragon
+7734 Stardust Dragon
+7371 Dark End Dragon
+7372 Light End Dragon
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7550 Flamvell Urquizas
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

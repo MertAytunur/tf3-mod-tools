@@ -1,0 +1,48 @@
+# RCP083 - Sarina 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+5822 D.D. Scout Plane
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+6190 Thestalos the Firestorm Monarch
+5965 Zaborg the Thunder Monarch
+7659 Kuraz the Light Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5526 Spirit Reaper
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5099 Soul Exchange
+5099 Soul Exchange
+5505 Enemy Controller
+4803 Brain Control
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+6682 Macro Cosmos
+6682 Macro Cosmos
+4861 Solemn Judgment
+4861 Solemn Judgment
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

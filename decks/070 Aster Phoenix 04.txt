@@ -1,0 +1,48 @@
+# RCP070 - Aster Phoenix 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6784 Elemental Hero Stratos
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7095 Destiny Hero - Disk Commander
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+7248 Trade-In
+7248 Trade-In
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+4895 Upstart Goblin
+4895 Upstart Goblin
+7389 Hand Destruction
+7389 Hand Destruction
+4821 Card Destruction
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6444 Magical Explosion
+6444 Magical Explosion
+6444 Magical Explosion
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

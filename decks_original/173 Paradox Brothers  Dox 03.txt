@@ -1,0 +1,50 @@
+# RCP173 - Paradox Brothers • Dox 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4379 Suijin
+4379 Suijin
+4377 Sanga of the Thunder
+4377 Sanga of the Thunder
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+7246 Herald of Creation
+7246 Herald of Creation
+7246 Herald of Creation
+6120 Unshaven Angler
+6120 Unshaven Angler
+6120 Unshaven Angler
+6972 Sage of Stillness
+6972 Sage of Stillness
+5247 Jowgen the Spiritualist
+5247 Jowgen the Spiritualist
+4597 Morphing Jar
+5613 Tribute Doll
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+5387 A Legendary Ocean
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

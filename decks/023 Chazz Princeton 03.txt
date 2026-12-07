@@ -1,0 +1,48 @@
+# RCP023 - Chazz Princeton 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6540 Armed Dragon LV10
+6107 Armed Dragon LV7
+6107 Armed Dragon LV7
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7094 Exploder Dragon
+7094 Exploder Dragon
+7557 Red-Eyes Darkness Metal Dragon
+4054 Sangan
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+5355 Shrink
+5355 Shrink
+5162 Creature Swap
+6511 Pot of Avarice
+5217 Lightning Vortex
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

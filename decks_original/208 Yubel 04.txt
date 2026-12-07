@@ -1,0 +1,48 @@
+# RCP208 - Yubel 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7410 Yubel - Terror Incarnate
+7410 Yubel - Terror Incarnate
+7409 Yubel
+7409 Yubel
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+5236 Foolish Burial
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+7454 Fires of Doomsday
+7454 Fires of Doomsday
+4818 Scapegoat
+4966 Premature Burial
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+6054 Level Limit - Area B
+5560 Interdimensional Matter Transporter
+5134 Gravity Bind
+5134 Gravity Bind
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+7470 Dark Illusion
+7636 Limit Reverse
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

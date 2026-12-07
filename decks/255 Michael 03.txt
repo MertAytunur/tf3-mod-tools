@@ -1,0 +1,48 @@
+# RCP255 - Michael 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+6331 Medusa Worm
+6331 Medusa Worm
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6042 Night Assailant
+5323 Exiled Force
+5323 Exiled Force
+5484 Newdoria
+5484 Newdoria
+5521 Yomi Ship
+5521 Yomi Ship
+4054 Sangan
+5526 Spirit Reaper
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+5905 Smashing Ground
+4835 Fissure
+4842 Monster Reborn
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5432 Book of Moon
+5432 Book of Moon
+5134 Gravity Bind
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

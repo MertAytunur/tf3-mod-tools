@@ -1,0 +1,48 @@
+# RCP354 - Bivin 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4716 Crab Turtle
+4716 Crab Turtle
+6869 Greed Quasar
+6869 Greed Quasar
+5146 Island Turtle
+5146 Island Turtle
+5146 Island Turtle
+4199 Turtle Tiger
+4199 Turtle Tiger
+4199 Turtle Tiger
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4913 Cyber Jar
+7436 The Calculator
+7436 The Calculator
+7436 The Calculator
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4842 Monster Reborn
+5430 Book of Life
+4966 Premature Burial
+4910 Giant Trunade
+5669 Big Bang Shot
+5669 Big Bang Shot
+4960 Imperial Order
+4836 Trap Hole
+4836 Trap Hole
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

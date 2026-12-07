@@ -1,0 +1,48 @@
+# RCP038 - Blair Flannigan 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7598 Gragonith, Lightsworn Dragon
+7598 Gragonith, Lightsworn Dragon
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7597 Celestia, Lightsworn Angel
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7596 Wulf, Lightsworn Beast
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7594 Lumina, Lightsworn Summoner
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7592 Lyla, Lightsworn Sorceress
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7593 Garoth, Lightsworn Warrior
+7591 Jain, Lightsworn Paladin
+7591 Jain, Lightsworn Paladin
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7574 Honest
+7574 Honest
+7626 Realm of Light
+7626 Realm of Light
+5537 Terraforming
+7625 Solar Recharge
+7625 Solar Recharge
+7625 Solar Recharge
+7749 Lightsworn Sabre
+7749 Lightsworn Sabre
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+7644 Glorious Illusion
+7644 Glorious Illusion
+7764 Lightsworn Barrier
+5993 Beckoning Light
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

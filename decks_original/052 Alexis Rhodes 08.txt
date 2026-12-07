@@ -1,0 +1,53 @@
+# RCP052 - Alexis Rhodes 08
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7984 White Night Queen
+7984 White Night Queen
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6928 Cold Enchanter
+6928 Cold Enchanter
+6928 Cold Enchanter
+5660 Tribe-Infecting Virus
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+7812 Ice Blast User Rice
+7812 Ice Blast User Rice
+7812 Ice Blast User Rice
+4597 Morphing Jar
+4481 Sinister Serpent
+6603 Treeborn Frog
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4821 Card Destruction
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5008 Anti-Spell Fragrance
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+
+[side]  # 0 cards

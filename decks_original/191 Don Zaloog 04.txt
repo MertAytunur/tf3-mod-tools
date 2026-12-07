@@ -1,0 +1,50 @@
+# RCP191 - Don Zaloog 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6558 Gorz the Emissary of Darkness
+6558 Gorz the Emissary of Darkness
+4930 Mystic Tomato
+4930 Mystic Tomato
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+6879 Snipe Hunter
+5932 D.D. Assailant
+5932 D.D. Assailant
+5426 Don Zaloog
+5323 Exiled Force
+7150 Plague Wolf
+4054 Sangan
+4913 Cyber Jar
+5526 Spirit Reaper
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4835 Fissure
+5432 Book of Moon
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+7400 Dimensional Prison
+4667 Crush Card Virus
+4667 Crush Card Virus
+4887 Mirror Force
+6284 Deck Devastation Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

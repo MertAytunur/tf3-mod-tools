@@ -1,0 +1,48 @@
+# RCP606 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+4597 Morphing Jar
+6000 Marshmallon
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+6904 Chain Strike
+4353 Tremendous Fire
+4353 Tremendous Fire
+4818 Scapegoat
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+5738 Ojama Trio
+4956 Ceasefire
+5124 Magic Cylinder
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4886 Waboku
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+5448 Reckless Greed
+5448 Reckless Greed
+5134 Gravity Bind
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP334 - Deloge 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5380 Hino-Kagu-Tsuchi
+5380 Hino-Kagu-Tsuchi
+5380 Hino-Kagu-Tsuchi
+5377 Yamata Dragon
+7676 Izanagi
+7676 Izanagi
+7729 Yamato-no-Kami
+7729 Yamato-no-Kami
+5414 Dark Dust Spirit
+5376 Susa Soldier
+5376 Susa Soldier
+5376 Susa Soldier
+5381 Asura Priest
+5381 Asura Priest
+5381 Asura Priest
+6558 Gorz the Emissary of Darkness
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+5537 Terraforming
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+4818 Scapegoat
+4354 Swords of Revealing Light
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

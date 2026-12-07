@@ -1,0 +1,56 @@
+# RCP183 - Camula 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+7359 Mezuki
+7359 Mezuki
+7359 Mezuki
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5561 Goblin Zombie
+5561 Goblin Zombie
+5561 Goblin Zombie
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
+7423 Armageddon Knight
+7423 Armageddon Knight
+5477 Toon Cannon Soldier
+4054 Sangan
+6939 Card Trooper
+7857 Zombie World
+7857 Zombie World
+5537 Terraforming
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+5236 Foolish Burial
+5236 Foolish Burial
+5671 Mass Driver
+5671 Mass Driver
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5688 Magical Stone Excavation
+
+[extra]  # 8 cards
+7848 Doomkaiser Dragon
+7848 Doomkaiser Dragon
+7851 Revived King Ha Des
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

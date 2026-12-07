@@ -1,0 +1,48 @@
+# RCP370 - Rock 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+6330 Guardian Statue
+6330 Guardian Statue
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6331 Medusa Worm
+6331 Medusa Worm
+6331 Medusa Worm
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5831 Gigantes
+5831 Gigantes
+7558 Earth Giant Gaia Plate
+6239 Granmarg the Rock Monarch
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4835 Fissure
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4354 Swords of Revealing Light
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+4988 Dust Tornado
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

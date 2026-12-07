@@ -1,0 +1,48 @@
+# RCP191 - Don Zaloog 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5662 Cliff the Trap Remover
+5662 Cliff the Trap Remover
+5718 Dark Scorpion - Chick the Yellow
+5932 D.D. Assailant
+5932 D.D. Assailant
+5526 Spirit Reaper
+4054 Sangan
+6879 Snipe Hunter
+6558 Gorz the Emissary of Darkness
+5323 Exiled Force
+4108 Mask of Darkness
+4108 Mask of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5355 Shrink
+5355 Shrink
+5162 Creature Swap
+5162 Creature Swap
+5905 Smashing Ground
+4835 Fissure
+4803 Brain Control
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+5446 Trap Dustshoot
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

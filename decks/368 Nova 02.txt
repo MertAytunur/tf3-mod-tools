@@ -1,0 +1,48 @@
+# RCP368 - Nova 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6075 Necroface
+6075 Necroface
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4914 Banisher of the Light
+4914 Banisher of the Light
+4914 Banisher of the Light
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4821 Card Destruction
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6054 Level Limit - Area B
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5134 Gravity Bind
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+4861 Solemn Judgment
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

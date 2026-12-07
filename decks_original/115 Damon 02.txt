@@ -1,0 +1,48 @@
+# RCP115 - Damon 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5952 The Agent of Wisdom - Mercury
+5952 The Agent of Wisdom - Mercury
+5952 The Agent of Wisdom - Mercury
+6417 Cyber Archfiend
+6417 Cyber Archfiend
+6417 Cyber Archfiend
+4918 Flash Assailant
+4918 Flash Assailant
+4918 Flash Assailant
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+3721 Slash Draw
+3721 Slash Draw
+3721 Slash Draw
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5842 Chaos Greed
+4897 Final Destiny
+6904 Chain Strike
+4352 Ookazi
+4352 Ookazi
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5479 Card of Sanctity
+5479 Card of Sanctity
+5479 Card of Sanctity
+6206 Serial Spell
+6206 Serial Spell
+7229 Destructive Draw
+7229 Destructive Draw
+7229 Destructive Draw
+6438 Fire Darts
+6438 Fire Darts
+6438 Fire Darts
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

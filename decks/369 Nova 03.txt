@@ -1,0 +1,48 @@
+# RCP369 - Nova 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+4914 Banisher of the Light
+4914 Banisher of the Light
+6075 Necroface
+6075 Necroface
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+5719 D.D. Warrior Lady
+7413 Cyber Valley
+7413 Cyber Valley
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4821 Card Destruction
+6161 Gold Sarcophagus
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+5236 Foolish Burial
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5134 Gravity Bind
+6278 Threatening Roar
+6278 Threatening Roar
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

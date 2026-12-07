@@ -1,0 +1,50 @@
+# RCP263 - Walter 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7833 Worm King
+7833 Worm King
+7833 Worm King
+7831 Worm Illidan
+7831 Worm Illidan
+7831 Worm Illidan
+7545 Worm Cartaros
+7545 Worm Cartaros
+7545 Worm Cartaros
+7829 Worm Gurus
+7829 Worm Gurus
+7829 Worm Gurus
+7546 Worm Dimikles
+7546 Worm Dimikles
+7546 Worm Dimikles
+7832 Worm Jeetrikups
+7832 Worm Jeetrikups
+7832 Worm Jeetrikups
+4965 The Shallow Grave
+4965 The Shallow Grave
+4965 The Shallow Grave
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+5123 Card of Safe Return
+5123 Card of Safe Return
+4803 Brain Control
+5431 Book of Taiyou
+5431 Book of Taiyou
+5431 Book of Taiyou
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

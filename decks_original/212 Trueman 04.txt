@@ -1,0 +1,50 @@
+# RCP212 - Trueman 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+4054 Sangan
+5044 Rigorous Reaver
+5044 Rigorous Reaver
+5044 Rigorous Reaver
+6975 Gren, Tactician of Dark World
+6974 Kahkki, Guerilla of Dark World
+6974 Kahkki, Guerilla of Dark World
+4597 Morphing Jar
+4597 Morphing Jar
+3785 Cyril, Monk of Dark World
+3785 Cyril, Monk of Dark World
+5433 Mirage of Nightmare
+6512 Dark World Lightning
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+5123 Card of Safe Return
+5123 Card of Safe Return
+5212 United We Stand
+4821 Card Destruction
+4812 Graceful Charity
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

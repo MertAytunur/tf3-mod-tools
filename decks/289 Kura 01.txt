@@ -1,0 +1,48 @@
+# RCP289 - Kura 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4397 Zoa
+4397 Zoa
+4397 Zoa
+4398 Metalzoa
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+4054 Sangan
+6558 Gorz the Emissary of Darkness
+6995 Ancient Rules
+6995 Ancient Rules
+6995 Ancient Rules
+7220 Summoner's Art
+7220 Summoner's Art
+7256 Swing of Memories
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4664 Metalmorph
+4664 Metalmorph
+4664 Metalmorph
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7013 Birthright
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

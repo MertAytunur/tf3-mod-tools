@@ -1,0 +1,57 @@
+# RCP123 - Mindy 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+6340 Des Wombat
+6340 Des Wombat
+6340 Des Wombat
+5661 Des Koala
+5661 Des Koala
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4054 Sangan
+5526 Spirit Reaper
+6380 Green Baboon, Defender of the Forest
+5162 Creature Swap
+5162 Creature Swap
+5162 Creature Swap
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4818 Scapegoat
+5905 Smashing Ground
+4835 Fissure
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP070 - Aster Phoenix 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6784 Elemental Hero Stratos
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+7095 Destiny Hero - Disk Commander
+7493 Arms Hole
+7493 Arms Hole
+5906 Dimension Fusion
+5906 Dimension Fusion
+4842 Monster Reborn
+4842 Monster Reborn
+6458 Divine Sword - Phoenix Blade
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7519 D.D.R. - Different Dimension Reincarnation
+7519 D.D.R. - Different Dimension Reincarnation
+6950 Destiny Draw
+6950 Destiny Draw
+4821 Card Destruction
+7248 Trade-In
+4966 Premature Burial
+4966 Premature Burial
+4910 Giant Trunade
+5354 Spell Reproduction
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+6051 Spell Economics
+6051 Spell Economics
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+6444 Magical Explosion
+6444 Magical Explosion
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

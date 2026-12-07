@@ -1,0 +1,51 @@
+# RCP018 - Syrus Truesdale 08
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6389 Jetroid
+6389 Jetroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6384 Patroid
+6384 Patroid
+5028 Thunder Nyan Nyan
+6383 Cycroid
+6383 Cycroid
+6385 Gyroid
+6385 Gyroid
+6385 Gyroid
+6044 King of the Swamp
+6044 King of the Swamp
+5983 Earthquake
+5983 Earthquake
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4966 Premature Burial
+4354 Swords of Revealing Light
+6431 Fusion Recovery
+4837 Polymerization
+4837 Polymerization
+5129 Limiter Removal
+5114 Torrential Tribute
+6747 Supercharge
+6747 Supercharge
+4887 Mirror Force
+5124 Magic Cylinder
+
+[extra]  # 3 cards
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

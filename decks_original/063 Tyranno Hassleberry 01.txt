@@ -1,0 +1,56 @@
+# RCP063 - Tyranno Hassleberry 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6816 Super Conductor Tyranno
+6816 Super Conductor Tyranno
+7559 Saurobeast Brachion
+6796 Sabersaurus
+6796 Sabersaurus
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+7108 Destroyersaurus
+7108 Destroyersaurus
+5888 Hyper Hammerhead
+6776 Black Stego
+7433 Black Veloci
+7433 Black Veloci
+5142 Mad Sword Beast
+5256 Gilasaurus
+5256 Gilasaurus
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6823 Jurassic World
+6823 Jurassic World
+4803 Brain Control
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+6822 Tail Swipe
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+6811 Fossil Excavation
+6811 Fossil Excavation
+5114 Torrential Tribute
+3737 Jurassic Impact
+6817 Hunting Instinct
+6818 Survival Instinct
+4887 Mirror Force
+6825 Seismic Shockwave
+
+[extra]  # 6 cards
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+4488 Pragtical
+4488 Pragtical
+4488 Pragtical
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP100 - Axel Brodie 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7386 Grinder Golem
+7386 Grinder Golem
+7386 Grinder Golem
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+7578 Volcanic Queen
+7578 Volcanic Queen
+7578 Volcanic Queen
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7426 Shadowpriestess of Ohm
+7426 Shadowpriestess of Ohm
+7426 Shadowpriestess of Ohm
+4597 Morphing Jar
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5168 Mystic Box
+5168 Mystic Box
+6231 Owner's Seal
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7446 Vicious Claw
+6441 Spiritual Fire Art - Kurenai
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5114 Torrential Tribute
+4887 Mirror Force
+5682 Remove Brainwashing
+5682 Remove Brainwashing
+5682 Remove Brainwashing
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5005 Ring of Destruction
+5124 Magic Cylinder
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

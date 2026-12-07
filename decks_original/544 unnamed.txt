@@ -1,0 +1,48 @@
+# RCP544 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4397 Zoa
+4397 Zoa
+4397 Zoa
+4041 Dark Magician
+4041 Dark Magician
+4041 Dark Magician
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+4028 Summoned Skull
+4028 Summoned Skull
+4028 Summoned Skull
+4045 Curse of Dragon
+4045 Curse of Dragon
+4045 Curse of Dragon
+4790 Cyber-Tech Alligator
+4790 Cyber-Tech Alligator
+4790 Cyber-Tech Alligator
+4538 Gemini Elf
+4538 Gemini Elf
+4538 Gemini Elf
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+4763 Beta The Magnet Warrior
+4032 Battle Ox
+4032 Battle Ox
+4032 Battle Ox
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4385 La Jinn the Mystical Genie of the Lamp
+4385 La Jinn the Mystical Genie of the Lamp
+4385 La Jinn the Mystical Genie of the Lamp
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

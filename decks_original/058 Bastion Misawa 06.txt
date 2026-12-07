@@ -1,0 +1,48 @@
+# RCP058 - Bastion Misawa 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7804 Red Ogre
+7804 Red Ogre
+5414 Dark Dust Spirit
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7359 Mezuki
+7359 Mezuki
+7359 Mezuki
+5526 Spirit Reaper
+5427 Des Lacooda
+5427 Des Lacooda
+5427 Des Lacooda
+4597 Morphing Jar
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+4821 Card Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+5114 Torrential Tribute
+4887 Mirror Force
+6439 Spiritual Earth Art - Kurogane
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP074 - Jesse Andersen 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6564 Hamon, Lord of Striking Thunder
+6564 Hamon, Lord of Striking Thunder
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7121 Gravi-Crush Dragon
+7121 Gravi-Crush Dragon
+7120 Magna-Slash Dragon
+7073 Crystal Beacon
+7073 Crystal Beacon
+7073 Crystal Beacon
+7124 Crystal Promise
+7124 Crystal Promise
+7080 Rare Value
+7080 Rare Value
+7080 Rare Value
+7122 Crystal Blessing
+7122 Crystal Blessing
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+7130 Crystal Raigeki
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

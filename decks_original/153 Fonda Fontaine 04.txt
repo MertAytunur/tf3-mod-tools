@@ -1,0 +1,50 @@
+# RCP153 - Fonda Fontaine 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+5204 Cure Mermaid
+5204 Cure Mermaid
+5204 Cure Mermaid
+5031 Injection Fairy Lily
+5526 Spirit Reaper
+6000 Marshmallon
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4966 Premature Burial
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5217 Lightning Vortex
+6054 Level Limit - Area B
+6054 Level Limit - Area B
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+4861 Solemn Judgment
+4861 Solemn Judgment
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+5134 Gravity Bind
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+7349 Dark Bribe
+7349 Dark Bribe
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

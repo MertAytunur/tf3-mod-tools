@@ -1,0 +1,57 @@
+# RCP628 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5967 Mermaid Knight
+5967 Mermaid Knight
+5967 Mermaid Knight
+6412 Mad Lobster
+6412 Mad Lobster
+4926 Mother Grizzly
+4926 Mother Grizzly
+5875 Terrorking Salmon
+5875 Terrorking Salmon
+5871 Giga Gagagigo
+5895 Levia-Dragon - Daedalus
+5895 Levia-Dragon - Daedalus
+4054 Sangan
+4608 Penguin Soldier
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5537 Terraforming
+5908 Salvage
+5908 Salvage
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+
+[extra]  # 9 cards
+7736 Goyo Guardian
+7737 Magical Android
+7549 Mist Wurm
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+
+[side]  # 0 cards

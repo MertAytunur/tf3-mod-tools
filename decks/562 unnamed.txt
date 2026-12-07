@@ -1,0 +1,48 @@
+# RCP562 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+6319 Ultimate Insect LV7
+6319 Ultimate Insect LV7
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6235 Insect Knight
+6235 Insect Knight
+6602 Doom Dozer
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+4891 Heavy Storm
+4910 Giant Trunade
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5432 Book of Moon
+5355 Shrink
+5355 Shrink
+5505 Enemy Controller
+4963 Nobleman of Crossout
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

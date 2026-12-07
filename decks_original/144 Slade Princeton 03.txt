@@ -1,0 +1,54 @@
+# RCP144 - Slade Princeton 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6550 White-Horned Dragon
+7567 Prime Material Dragon
+7567 Prime Material Dragon
+5644 Luster Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6547 Axe Dragonute
+6547 Axe Dragonute
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6545 Rancer Dragonute
+6545 Rancer Dragonute
+4747 Lord of D.
+4747 Lord of D.
+4054 Sangan
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4842 Monster Reborn
+5345 Stamping Destruction
+5345 Stamping Destruction
+5212 United We Stand
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5217 Lightning Vortex
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 6 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+
+[side]  # 0 cards

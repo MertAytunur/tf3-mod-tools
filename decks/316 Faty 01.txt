@@ -1,0 +1,58 @@
+# RCP316 - Faty 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+4042 The Snake Hair
+4042 The Snake Hair
+4042 The Snake Hair
+4010 Baby Dragon
+4010 Baby Dragon
+4054 Sangan
+4597 Morphing Jar
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4264 Beastking of the Swamps
+4264 Beastking of the Swamps
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5526 Spirit Reaper
+6939 Card Trooper
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+4872 Fusion Sage
+6138 Fusion Weapon
+6138 Fusion Weapon
+6431 Fusion Recovery
+6511 Pot of Avarice
+4842 Monster Reborn
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+
+[extra]  # 10 cards
+4570 Great Mammoth of Goldfine
+4570 Great Mammoth of Goldfine
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+4551 Skelgon
+4514 Cyber Saurus
+4075 Thousand Dragon
+4075 Thousand Dragon
+5003 Alligator's Sword Dragon
+6128 Sanwitch
+
+[side]  # 0 cards

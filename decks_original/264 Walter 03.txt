@@ -1,0 +1,48 @@
+# RCP264 - Walter 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+5835 Black Luster Soldier - Envoy of the Beginning
+7514 Gaap the Divine Soldier
+7514 Gaap the Divine Soldier
+7514 Gaap the Divine Soldier
+7547 Worm Erokin
+7547 Worm Erokin
+7547 Worm Erokin
+7831 Worm Illidan
+7831 Worm Illidan
+7831 Worm Illidan
+7829 Worm Gurus
+7829 Worm Gurus
+7829 Worm Gurus
+4054 Sangan
+5526 Spirit Reaper
+4108 Mask of Darkness
+4108 Mask of Darkness
+4965 The Shallow Grave
+4965 The Shallow Grave
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5432 Book of Moon
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+5005 Ring of Destruction
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

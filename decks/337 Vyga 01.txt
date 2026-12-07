@@ -1,0 +1,48 @@
+# RCP337 - Vyga 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5759 Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+5871 Giga Gagagigo
+5316 Freed the Matchless General
+5316 Freed the Matchless General
+5323 Exiled Force
+5323 Exiled Force
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+5719 D.D. Warrior Lady
+5017 Command Knight
+5017 Command Knight
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5932 D.D. Assailant
+5932 D.D. Assailant
+6103 Mystic Swordsman LV2
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4835 Fissure
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5330 The Warrior Returning Alive
+5212 United We Stand
+5213 Mage Power
+5217 Lightning Vortex
+4963 Nobleman of Crossout
+4887 Mirror Force
+5114 Torrential Tribute
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

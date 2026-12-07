@@ -1,0 +1,55 @@
+# RCP336 - Deloge 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5380 Hino-Kagu-Tsuchi
+5380 Hino-Kagu-Tsuchi
+5377 Yamata Dragon
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6197 Gaia Soul the Combustible Collective
+6197 Gaia Soul the Combustible Collective
+6197 Gaia Soul the Combustible Collective
+6595 Tenkabito Shien
+6595 Tenkabito Shien
+6595 Tenkabito Shien
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+4054 Sangan
+5526 Spirit Reaper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+7400 Dimensional Prison
+7819 Flamvell Archer
+7819 Flamvell Archer
+
+[extra]  # 7 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7736 Goyo Guardian
+7697 Gaia Knight, the Force of Earth
+
+[side]  # 0 cards

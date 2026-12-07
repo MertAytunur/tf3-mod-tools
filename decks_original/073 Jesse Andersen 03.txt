@@ -1,0 +1,50 @@
+# RCP073 - Jesse Andersen 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7406 Rainbow Dark Dragon
+7171 Rainbow Dragon
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7077 Crystal Beast Cobalt Eagle
+7077 Crystal Beast Cobalt Eagle
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+4597 Morphing Jar
+3757 Advanced Dark
+3757 Advanced Dark
+3757 Advanced Dark
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7124 Crystal Promise
+7123 Crystal Abundance
+7123 Crystal Abundance
+7073 Crystal Beacon
+7122 Crystal Blessing
+7122 Crystal Blessing
+5213 Mage Power
+5213 Mage Power
+7080 Rare Value
+6281 Beast Soul Swap
+4887 Mirror Force
+7638 Rainbow Gravity
+3758 Crystal Slicer
+3758 Crystal Slicer
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

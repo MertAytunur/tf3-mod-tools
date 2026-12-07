@@ -1,0 +1,63 @@
+# RCP219 - Mimicry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5835 Black Luster Soldier - Envoy of the Beginning
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+6558 Gorz the Emissary of Darkness
+6390 Cyber Dragon
+6390 Cyber Dragon
+6400 Summon Priest
+6400 Summon Priest
+6400 Summon Priest
+7351 Phantom of Chaos
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+4054 Sangan
+6772 Neo-Spacian Dark Panther
+6772 Neo-Spacian Dark Panther
+7595 Ryko, Lightsworn Hunter
+7595 Ryko, Lightsworn Hunter
+7493 Arms Hole
+7493 Arms Hole
+4891 Heavy Storm
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+5432 Book of Moon
+6511 Pot of Avarice
+4678 Harpie's Feather Duster
+4966 Premature Burial
+4910 Giant Trunade
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 15 cards
+7549 Mist Wurm
+7403 Chimeratech Fortress Dragon
+7698 Colossal Fighter
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7551 X-Saber Urbellum
+7898 Black Rose Dragon
+7617 Gladiator Beast Gyzarus
+7736 Goyo Guardian
+7736 Goyo Guardian
+7548 Brionac, Dragon of the Ice Barrier
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

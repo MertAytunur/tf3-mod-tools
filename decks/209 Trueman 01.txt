@@ -1,0 +1,63 @@
+# RCP209 - Trueman 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+7421 Dark Armed Dragon
+7419 The Dark Creator
+7420 Dark Nephthys
+7563 Darknight Parshath
+7563 Darknight Parshath
+7423 Armageddon Knight
+7423 Armageddon Knight
+7423 Armageddon Knight
+7561 Dark Grepher
+7561 Dark Grepher
+7600 Dark Valkyria
+7600 Dark Valkyria
+4930 Mystic Tomato
+4930 Mystic Tomato
+7351 Phantom of Chaos
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+6558 Gorz the Emissary of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+7570 Allure of Darkness
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 15 cards
+6878 Dark Lucius LV8
+6985 Umbral Soul
+6877 Dark Lucius LV6
+4093 Dark Chimera
+4390 Dark Rabbit
+4557 Dark Elf
+6876 Dark Lucius LV4
+4119 Dark Gray
+4187 Dark Shade
+4978 Dark Bat
+4179 Dark Prisoner
+4294 Dark Artist
+4215 Winged Cleaver
+4251 Meda Bat
+4129 Dark Plant

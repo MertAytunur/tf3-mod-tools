@@ -1,0 +1,48 @@
+# RCP045 - Alexis Rhodes 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6847 Cyber Angel - Dakini
+6847 Cyber Angel - Dakini
+6847 Cyber Angel - Dakini
+6845 Cyber Angel - Benten
+6846 Cyber Angel - Idaten
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+7574 Honest
+7574 Honest
+7574 Honest
+5719 D.D. Warrior Lady
+4054 Sangan
+6000 Marshmallon
+6850 Machine Angel Ritual
+6850 Machine Angel Ritual
+6850 Machine Angel Ritual
+6996 Advanced Ritual Art
+6272 Fulfillment of the Contract
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

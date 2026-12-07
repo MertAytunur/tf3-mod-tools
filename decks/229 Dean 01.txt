@@ -1,0 +1,48 @@
+# RCP229 - Dean 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6410 Van'Dalgyon the Dark Dragon Lord
+6410 Van'Dalgyon the Dark Dragon Lord
+6410 Van'Dalgyon the Dark Dragon Lord
+6696 Voltanis the Adjudicator
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7574 Honest
+7574 Honest
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+6000 Marshmallon
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+6217 Divine Wrath
+6217 Divine Wrath
+6918 Black Horn of Heaven
+6918 Black Horn of Heaven
+4804 Negate Attack
+4804 Negate Attack
+5133 Magic Drain
+5133 Magic Drain
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

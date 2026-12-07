@@ -1,0 +1,50 @@
+# RCP163 - Titan 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4028 Summoned Skull
+4028 Summoned Skull
+5185 Archfiend Matador
+5185 Archfiend Matador
+5185 Archfiend Matador
+7149 Mist Archfiend
+7149 Mist Archfiend
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+7871 Mad Archfiend
+7871 Mad Archfiend
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4891 Heavy Storm
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+5187 Dark Arena
+5187 Dark Arena
+5187 Dark Arena
+4310 Axe of Despair
+4310 Axe of Despair
+4966 Premature Burial
+4910 Giant Trunade
+6161 Gold Sarcophagus
+5786 Falling Down
+5786 Falling Down
+5186 Ritual of the Matador
+5186 Ritual of the Matador
+5675 My Body as a Shield
+5675 My Body as a Shield
+5114 Torrential Tribute
+4887 Mirror Force
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP123 - Mindy 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6262 Rescue Cat
+6262 Rescue Cat
+6030 Desertapir
+6030 Desertapir
+6340 Des Wombat
+6340 Des Wombat
+5661 Des Koala
+5661 Des Koala
+5667 Dark Cat with White Tail
+5667 Dark Cat with White Tail
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+6243 Catnipped Kitty
+6243 Catnipped Kitty
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4818 Scapegoat
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5395 Magic Reflector
+6054 Level Limit - Area B
+6281 Beast Soul Swap
+6281 Beast Soul Swap
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

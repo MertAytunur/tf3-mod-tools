@@ -1,0 +1,48 @@
+# RCP066 - Tyranno Hassleberry 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+7433 Black Veloci
+7433 Black Veloci
+7433 Black Veloci
+7108 Destroyersaurus
+7108 Destroyersaurus
+5256 Gilasaurus
+5256 Gilasaurus
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6816 Super Conductor Tyranno
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6823 Jurassic World
+6823 Jurassic World
+5906 Dimension Fusion
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5217 Lightning Vortex
+5432 Book of Moon
+6682 Macro Cosmos
+6682 Macro Cosmos
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

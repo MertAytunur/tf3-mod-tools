@@ -1,0 +1,50 @@
+# RCP165 - Titan 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7370 Imprisoned Queen Archfiend
+5778 Skull Archfiend of Lightning
+5778 Skull Archfiend of Lightning
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5776 Infernalqueen Archfiend
+5776 Infernalqueen Archfiend
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+6400 Summon Priest
+6400 Summon Priest
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4310 Axe of Despair
+4310 Axe of Despair
+5789 Archfiend's Oath
+4966 Premature Burial
+4910 Giant Trunade
+5791 Pandemonium
+5791 Pandemonium
+5791 Pandemonium
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5794 Battle-Scarred
+5794 Battle-Scarred
+5796 Archfiend's Roar
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

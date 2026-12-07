@@ -1,0 +1,48 @@
+# RCP382 - Brown 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7421 Dark Armed Dragon
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+5526 Spirit Reaper
+4108 Mask of Darkness
+6558 Gorz the Emissary of Darkness
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+6603 Treeborn Frog
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5099 Soul Exchange
+5099 Soul Exchange
+5905 Smashing Ground
+7570 Allure of Darkness
+5432 Book of Moon
+5505 Enemy Controller
+4667 Crush Card Virus
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

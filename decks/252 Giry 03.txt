@@ -1,0 +1,48 @@
+# RCP252 - Giry 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+6000 Marshmallon
+5526 Spirit Reaper
+4108 Mask of Darkness
+4108 Mask of Darkness
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4818 Scapegoat
+5134 Gravity Bind
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4886 Waboku
+4886 Waboku
+4886 Waboku
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4804 Negate Attack
+4804 Negate Attack
+5447 Pyro Clock of Destiny
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

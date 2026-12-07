@@ -1,0 +1,54 @@
+# RCP177 - Lyman Banner 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6645 Golden Homunculus
+6645 Golden Homunculus
+6645 Golden Homunculus
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+7837 Chaos-End Master
+7837 Chaos-End Master
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6203 Homunculus the Alchemic Being
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+5323 Exiled Force
+4597 Morphing Jar
+5188 Alchemic Kettle - Chaos Distill
+5188 Alchemic Kettle - Chaos Distill
+5188 Alchemic Kettle - Chaos Distill
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6161 Gold Sarcophagus
+5906 Dimension Fusion
+7519 D.D.R. - Different Dimension Reincarnation
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+5217 Lightning Vortex
+6682 Macro Cosmos
+6682 Macro Cosmos
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 6 cards
+7734 Stardust Dragon
+7736 Goyo Guardian
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7735 Red Dragon Archfiend
+7698 Colossal Fighter
+
+[side]  # 0 cards

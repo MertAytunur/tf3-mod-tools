@@ -1,0 +1,48 @@
+# RCP183 - Camula 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+5880 Dark Magician of Chaos
+7659 Kuraz the Light Monarch
+5477 Toon Cannon Soldier
+7359 Mezuki
+7493 Arms Hole
+7493 Arms Hole
+7493 Arms Hole
+7857 Zombie World
+7857 Zombie World
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+4911 Painful Choice
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7519 D.D.R. - Different Dimension Reincarnation
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4966 Premature Burial
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6161 Gold Sarcophagus
+5671 Mass Driver
+5671 Mass Driver
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

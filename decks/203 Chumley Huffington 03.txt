@@ -1,0 +1,57 @@
+# RCP203 - Chumley Huffington 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6380 Green Baboon, Defender of the Forest
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5815 Des Kangaroo
+5815 Des Kangaroo
+5661 Des Koala
+5661 Des Koala
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+4054 Sangan
+5323 Exiled Force
+6770 Neo-Spacian Grand Mole
+5031 Injection Fairy Lily
+5162 Creature Swap
+5162 Creature Swap
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4818 Scapegoat
+6511 Pot of Avarice
+5432 Book of Moon
+4887 Mirror Force
+5114 Torrential Tribute
+5738 Ojama Trio
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
+4861 Solemn Judgment
+4861 Solemn Judgment
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7737 Magical Android
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

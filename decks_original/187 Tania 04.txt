@@ -1,0 +1,56 @@
+# RCP187 - Tania 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7491 Elemental Hero Prisma
+7491 Elemental Hero Prisma
+7722 Gladiator Beast Equeste
+7722 Gladiator Beast Equeste
+7289 Gladiator Beast Secutor
+7432 Gladiator Beast Darius
+7432 Gladiator Beast Darius
+7285 Gladiator Beast Bestiari
+7285 Gladiator Beast Bestiari
+7287 Gladiator Beast Hoplomus
+7287 Gladiator Beast Hoplomus
+7286 Gladiator Beast Laquari
+7286 Gladiator Beast Laquari
+7284 Gladiator Beast Murmillo
+4054 Sangan
+7482 Test Tiger
+7482 Test Tiger
+7482 Test Tiger
+5526 Spirit Reaper
+6770 Neo-Spacian Grand Mole
+4891 Heavy Storm
+7460 Gladiator Proving Ground
+7460 Gladiator Proving Ground
+7459 Gladiator Beast's Battle Archfiend Shield
+7459 Gladiator Beast's Battle Archfiend Shield
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+7763 Gladiator Beast War Chariot
+5114 Torrential Tribute
+4887 Mirror Force
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 6 cards
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7303 Gladiator Beast Heraklinos
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+7617 Gladiator Beast Gyzarus
+
+[side]  # 0 cards

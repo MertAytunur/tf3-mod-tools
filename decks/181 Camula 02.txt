@@ -1,0 +1,48 @@
+# RCP181 - Camula 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6293 Vampire Genesis
+6293 Vampire Genesis
+5410 Vampire Lord
+5410 Vampire Lord
+5410 Vampire Lord
+6287 Vampire's Curse
+6287 Vampire's Curse
+5958 Vampire Lady
+5958 Vampire Lady
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5561 Goblin Zombie
+5561 Goblin Zombie
+7359 Mezuki
+7359 Mezuki
+5526 Spirit Reaper
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5435 Call of the Mummy
+5435 Call of the Mummy
+5162 Creature Swap
+5162 Creature Swap
+5123 Card of Safe Return
+5236 Foolish Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

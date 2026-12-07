@@ -1,0 +1,50 @@
+# RCP101 - Professor Thelonius Viper 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7184 Vennominaga the Deity of Poisonous Snakes
+7184 Vennominaga the Deity of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7181 Venom Boa
+7181 Venom Boa
+7194 Venom Cobra
+7194 Venom Cobra
+7194 Venom Cobra
+7182 Venom Serpent
+7182 Venom Serpent
+7182 Venom Serpent
+6192 Tactical Espionage Expert
+7180 Venom Snake
+7180 Venom Snake
+7180 Venom Snake
+4597 Morphing Jar
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+7166 Snake Rain
+7166 Snake Rain
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+7189 Venom Shot
+7189 Venom Shot
+7164 Venom Swamp
+7164 Venom Swamp
+5114 Torrential Tribute
+7169 Rise of the Snake Deity
+7169 Rise of the Snake Deity
+7168 Snake Deity's Command
+7168 Snake Deity's Command
+4887 Mirror Force
+7167 Damage = Reptile
+6582 Damage Condenser
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7636 Limit Reverse
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

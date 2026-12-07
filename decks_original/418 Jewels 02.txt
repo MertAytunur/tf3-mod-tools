@@ -1,0 +1,48 @@
+# RCP418 - Jewels 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+5410 Vampire Lord
+5410 Vampire Lord
+5410 Vampire Lord
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+6000 Marshmallon
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
+6603 Treeborn Frog
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+5430 Book of Life
+5430 Book of Life
+5432 Book of Moon
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

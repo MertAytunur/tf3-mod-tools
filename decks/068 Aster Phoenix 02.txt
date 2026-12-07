@@ -1,0 +1,57 @@
+# RCP068 - Aster Phoenix 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6661 Destiny Hero - Dreadmaster
+6661 Destiny Hero - Dreadmaster
+6784 Elemental Hero Stratos
+7577 Destiny Hero - Dread Servant
+7577 Destiny Hero - Dread Servant
+7577 Destiny Hero - Dread Servant
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6755 Destiny Hero - Defender
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+7095 Destiny Hero - Disk Commander
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6658 Destiny Hero - Doom Lord
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+6668 Clock Tower Prison
+5537 Terraforming
+5537 Terraforming
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+6953 Eternal Dread
+6953 Eternal Dread
+6953 Eternal Dread
+5114 Torrential Tribute
+4887 Mirror Force
+4667 Crush Card Virus
+7684 Tune Warrior
+7684 Tune Warrior
+
+[extra]  # 9 cards
+7898 Black Rose Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7737 Magical Android
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7735 Red Dragon Archfiend
+7552 Ally of Justice - Catastor
+
+[side]  # 0 cards

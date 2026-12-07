@@ -1,0 +1,50 @@
+# RCP169 - Paradox Brothers • Para 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4380 Gate Guardian
+4378 Kazejin
+4378 Kazejin
+6558 Gorz the Emissary of Darkness
+5703 Arsenal Summoner
+5703 Arsenal Summoner
+6971 Sage of Silence
+6971 Sage of Silence
+7246 Herald of Creation
+7246 Herald of Creation
+7246 Herald of Creation
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6259 Whirlwind Prodigy
+6259 Whirlwind Prodigy
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+4597 Morphing Jar
+5608 Ante
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+5752 Magical Dimension
+5752 Magical Dimension
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5114 Torrential Tribute
+4887 Mirror Force
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

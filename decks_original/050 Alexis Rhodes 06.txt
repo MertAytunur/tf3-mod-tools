@@ -1,0 +1,50 @@
+# RCP050 - Alexis Rhodes 06
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7025 Ice Master
+7025 Ice Master
+7484 Dragon Ice
+7484 Dragon Ice
+6928 Cold Enchanter
+6928 Cold Enchanter
+6928 Cold Enchanter
+7814 Intoxicated Bug of the Ice Barrier
+7814 Intoxicated Bug of the Ice Barrier
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+7529 Practitioner of the Ice Barrier
+7812 Ice Blast User Rice
+7812 Ice Blast User Rice
+7812 Ice Blast User Rice
+4597 Morphing Jar
+7527 Blizzed, Guard of the Ice Barrier
+7527 Blizzed, Guard of the Ice Barrier
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+4803 Brain Control
+5127 Cold Wave
+5127 Cold Wave
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4887 Mirror Force
+5793 Frozen Soul
+5793 Frozen Soul
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP309 - Khadim 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5580 United Resistance
+5580 United Resistance
+5580 United Resistance
+5578 People Running About
+5578 People Running About
+5578 People Running About
+5579 Oppressed People
+5579 Oppressed People
+5579 Oppressed People
+4054 Sangan
+6000 Marshmallon
+5526 Spirit Reaper
+6055 Enchanting Fitting Room
+6055 Enchanting Fitting Room
+6055 Enchanting Fitting Room
+7219 Double Summon
+7219 Double Summon
+7219 Double Summon
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+4842 Monster Reborn
+4938 Messenger of Peace
+5615 Huge Revolution
+5615 Huge Revolution
+5615 Huge Revolution
+4851 Ultimate Offering
+7013 Birthright
+7013 Birthright
+4953 Backup Soldier
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+6278 Threatening Roar
+6278 Threatening Roar
+4887 Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

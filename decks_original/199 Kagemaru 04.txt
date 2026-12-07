@@ -1,0 +1,50 @@
+# RCP199 - Kagemaru 04
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6565 Raviel, Lord of Phantasms
+6565 Raviel, Lord of Phantasms
+6565 Raviel, Lord of Phantasms
+6558 Gorz the Emissary of Darkness
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+5453 Legendary Fiend
+5453 Legendary Fiend
+3765 Lord of Dark Summons
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6879 Snipe Hunter
+4054 Sangan
+5526 Spirit Reaper
+7565 Metabo Globster
+7565 Metabo Globster
+7565 Metabo Globster
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+4842 Monster Reborn
+3720 Fallen Paradise
+3720 Fallen Paradise
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+7400 Dimensional Prison
+7400 Dimensional Prison
+4887 Mirror Force
+4692 Widespread Ruin
+4692 Widespread Ruin
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,53 @@
+# RCP168 - Paradox Brothers • Para 02
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4418 Giga-Tech Wolf
+4418 Giga-Tech Wolf
+4518 Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4373 Jirai Gumo
+4373 Jirai Gumo
+4054 Sangan
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+6273 Re-Fusion
+6273 Re-Fusion
+4842 Monster Reborn
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+5217 Lightning Vortex
+5217 Lightning Vortex
+5129 Limiter Removal
+5114 Torrential Tribute
+4887 Mirror Force
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 3 cards
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+
+[side]  # 0 cards

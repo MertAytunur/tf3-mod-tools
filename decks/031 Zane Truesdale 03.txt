@@ -1,0 +1,63 @@
+# RCP031 - Zane Truesdale 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4758 Jinzo
+6390 Cyber Dragon
+6390 Cyber Dragon
+7574 Honest
+7574 Honest
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+4054 Sangan
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+6939 Card Trooper
+7413 Cyber Valley
+7413 Cyber Valley
+7413 Cyber Valley
+4803 Brain Control
+6782 Future Fusion
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4842 Monster Reborn
+4909 Mystical Space Typhoon
+6783 Overload Fusion
+4837 Polymerization
+4837 Polymerization
+6398 Power Bond
+6398 Power Bond
+4966 Premature Burial
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5906 Dimension Fusion
+6511 Pot of Avarice
+6256 The Light - Hex-Sealed Fusion
+7840 Ally of Justice - Cyclone Creator
+7840 Ally of Justice - Cyclone Creator
+7840 Ally of Justice - Cyclone Creator
+
+[extra]  # 15 cards
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+6397 Cyber End Dragon
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7371 Dark End Dragon
+7736 Goyo Guardian
+7549 Mist Wurm
+7734 Stardust Dragon
+7738 Thought Ruler Archfiend
+7550 Flamvell Urquizas
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+7735 Red Dragon Archfiend
+
+[side]  # 0 cards

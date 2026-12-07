@@ -1,0 +1,55 @@
+# RCP158 - Yasmin 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5515 Gravekeeper's Chief
+5515 Gravekeeper's Chief
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5510 Gravekeeper's Curse
+5510 Gravekeeper's Curse
+5516 Gravekeeper's Cannonholder
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+5540 Royal Tribute
+5540 Royal Tribute
+5537 Terraforming
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5752 Magical Dimension
+5905 Smashing Ground
+4803 Brain Control
+5114 Torrential Tribute
+4887 Mirror Force
+5548 Rite of Spirit
+5548 Rite of Spirit
+6168 Magician's Circle
+6168 Magician's Circle
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+7534 Flamvell Magical
+7534 Flamvell Magical
+
+[extra]  # 7 cards
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7735 Red Dragon Archfiend
+7898 Black Rose Dragon
+7738 Thought Ruler Archfiend
+7698 Colossal Fighter
+7734 Stardust Dragon
+
+[side]  # 0 cards

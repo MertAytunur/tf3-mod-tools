@@ -1,0 +1,58 @@
+# RCP029 - Zane Truesdale 01
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6390 Cyber Dragon
+6390 Cyber Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+7094 Exploder Dragon
+7094 Exploder Dragon
+5030 Twin-Headed Behemoth
+4054 Sangan
+6939 Card Trooper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+5236 Foolish Burial
+5236 Foolish Burial
+7570 Allure of Darkness
+7570 Allure of Darkness
+6782 Future Fusion
+6783 Overload Fusion
+6398 Power Bond
+7217 Cyberdark Impact!
+5129 Limiter Removal
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+
+[extra]  # 10 cards
+5502 F.G.D.
+5502 F.G.D.
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

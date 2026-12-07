@@ -1,0 +1,48 @@
+# RCP160 - Yasmin 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5515 Gravekeeper's Chief
+5515 Gravekeeper's Chief
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+5540 Royal Tribute
+5540 Royal Tribute
+5540 Royal Tribute
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5432 Book of Moon
+5905 Smashing Ground
+4803 Brain Control
+5355 Shrink
+5355 Shrink
+5114 Torrential Tribute
+4887 Mirror Force
+5548 Rite of Spirit
+5548 Rite of Spirit
+5548 Rite of Spirit
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

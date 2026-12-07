@@ -1,0 +1,8 @@
+# game data and build output - never committed
+*.iso
+extracted/
+build/
+card_art/
+decks_backup_before_optimization/
+__pycache__/
+*.pyc

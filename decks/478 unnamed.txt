@@ -1,0 +1,48 @@
+# RCP478 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5361 Kelbek
+5361 Kelbek
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+6254 Golem Sentry
+6254 Golem Sentry
+5422 Guardian Sphinx
+7117 Raiza the Storm Monarch
+6114 Mobius the Frost Monarch
+5526 Spirit Reaper
+6770 Neo-Spacian Grand Mole
+4054 Sangan
+5908 Salvage
+5908 Salvage
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+4842 Monster Reborn
+4966 Premature Burial
+4909 Mystical Space Typhoon
+4803 Brain Control
+5905 Smashing Ground
+5432 Book of Moon
+5432 Book of Moon
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4887 Mirror Force
+5114 Torrential Tribute
+4861 Solemn Judgment
+4861 Solemn Judgment
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

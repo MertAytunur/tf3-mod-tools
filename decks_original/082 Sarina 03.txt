@@ -1,0 +1,50 @@
+# RCP082 - Sarina 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+3722 Load of Darkness
+3722 Load of Darkness
+3722 Load of Darkness
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7659 Kuraz the Light Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+5675 My Body as a Shield
+5675 My Body as a Shield
+5114 Torrential Tribute
+4887 Mirror Force
+5618 Meteorain
+5618 Meteorain
+7470 Dark Illusion
+7470 Dark Illusion
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

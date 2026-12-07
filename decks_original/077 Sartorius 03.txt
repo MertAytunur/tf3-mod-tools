@@ -1,0 +1,50 @@
+# RCP077 - Sartorius 03
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7344 Arcana Force Ex - The Light Ruler
+7344 Arcana Force Ex - The Light Ruler
+7589 Arcana Force XXI - The World
+7588 Arcana Force XVIII - The Moon
+3724 Arcana Force XII - The Hanged Man
+7587 Arcana Force XIV - Temperance
+3727 Arcana Force VIII - The Strength
+7585 Arcana Force VI - The Lovers
+7585 Arcana Force VI - The Lovers
+7583 Arcana Force III - The Empress
+7583 Arcana Force III - The Empress
+7586 Arcana Force VII - The Chariot
+7586 Arcana Force VII - The Chariot
+7584 Arcana Force IV - The Emperor
+7584 Arcana Force IV - The Emperor
+7582 Arcana Force I - The Magician
+7581 Arcana Force 0 - The Fool
+7581 Arcana Force 0 - The Fool
+7623 Cup of Ace
+7623 Cup of Ace
+4909 Mystical Space Typhoon
+3730 The Sky Lord
+4842 Monster Reborn
+3742 White Veil
+3734 Suit of Sword X
+3734 Suit of Sword X
+4817 Mind Control
+4817 Mind Control
+4803 Brain Control
+4966 Premature Burial
+7624 Light Barrier
+7624 Light Barrier
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+3732 The Spiritual Lord
+3731 The Material Lord
+3731 The Material Lord
+4887 Mirror Force
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+5990 Wall of Revealing Light
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

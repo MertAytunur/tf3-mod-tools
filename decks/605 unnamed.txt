@@ -1,0 +1,50 @@
+# RCP605 - unnamed
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+4538 Gemini Elf
+4538 Gemini Elf
+4538 Gemini Elf
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4028 Summoned Skull
+4028 Summoned Skull
+6390 Cyber Dragon
+6390 Cyber Dragon
+4054 Sangan
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5526 Spirit Reaper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+4966 Premature Burial
+4803 Brain Control
+5905 Smashing Ground
+4835 Fissure
+5432 Book of Moon
+5432 Book of Moon
+5217 Lightning Vortex
+4887 Mirror Force
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
+7400 Dimensional Prison
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 2 cards
+7403 Chimeratech Fortress Dragon
+7403 Chimeratech Fortress Dragon
+
+[side]  # 0 cards

@@ -11,7 +11,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r'D:\PSP\Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).iso'
 TEST = '--test' in sys.argv
 OUT_ISO = os.path.join(ROOT, 'TF3_mod_test.iso' if TEST else 'TF3_mod_stable.iso')
-TEST_FEATURES = {'halfprice'}     # experiments built into the test ISO only (also available: 'maxdeck', 'tournament')
+TEST_FEATURES = {'halfprice', 'maxdeck'}     # experiments built into the test ISO only (also available: 'tournament')
 FEATURE = lambda name: TEST and name in TEST_FEATURES
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
@@ -89,27 +89,31 @@ def main():
     half = FEATURE('halfprice')
     out, added, left = packmod.apply(bytes(boot), 'BOOT.BIN', plan, half); boot = bytearray(out)
     if half: print('packs: all prices halved')
-    if FEATURE('maxdeck'):
-        # BOOT 0x58C80 = recipe(char, deckIndex) -> first + deckIndex. Keep the range check (callers may probe for -1)
-        # but return the character's LAST deck (first + count - 1) for every valid index.
-        o = 0x58ccc + 0x54
-        old = struct.unpack_from('<8I', boot, o)
-        assert old == (0x8c430008, 0x0203182a, 0x54600004, 0x8c420004, 0x2402ffff, 0x10000002, 0x00000000, 0x00501021), [hex(x) for x in old]
-        struct.pack_into('<8I', boot, o, 0x8c430008,    # lw   v1, 8(v0)     deck count
-                                        0x0203202a,    # slt  a0, s0, v1    index in range?
-                                        0x8c450004,    # lw   a1, 4(v0)     first recipe
-                                        0x00a32821,    # addu a1, a1, v1
-                                        0x24a2ffff,    # addiu v0, a1, -1   last recipe of this character
-                                        0x50800002,    # beql a0, zero, +2  out of range ->
-                                        0x2402ffff,    # li   v0, -1          (only when the branch is taken)
-                                        0x00000000)    # nop
-        print('decks: every character always uses their highest-numbered deck')
     print(f'packs: {added} cards added to normal packs; {left} bytes of list space left')
     os.makedirs(os.path.join(ROOT, 'build'), exist_ok=True)
     mods = {}
     for name in ('rel_shop.prx', 'rel_story.prx'):
         src = open(os.path.join(ROOT, 'extracted', 'PSP_GAME', 'USRDIR', 'gmodule', name), 'rb').read()
         mods[name] = packmod.apply(src, name, plan, half)[0]
+        if name == 'rel_story.prx' and FEATURE('maxdeck'):
+            # rel_story 0x3178 = deckLevel(char): the level stored in the character's field record (+36), which the
+            # game then passes to recipe(char, level). Rewritten to return deckCount(char) - 1, the top level.
+            # The two jal slots are kept as jal instructions because the module loader relocates those words.
+            m = bytearray(mods[name]); o = 0x3178 + 0x54
+            old = struct.unpack_from('<11I', m, o)
+            assert old == (0x27bdfff0, 0xafbf000c, 0x0c000ae5, 0xafb00008, 0x0c0029f9, 0x00408021, 0x50400008, 0x8e020024, 0x96020042, 0x3403fde8, 0x10430003), [hex(x) for x in old]
+            struct.pack_into('<11I', m, o, 0x27bdfff0,     # addiu sp, sp, -16
+                                          0xafbf000c,     # sw   ra, 12(sp)
+                                          0x0c0059bf,     # jal  deckCount(char)      (import stub 0x166FC)
+                                          0xafb00008,     # sw   s0, 8(sp)
+                                          0x0c0029f9,     # jal  0xA7E4               (kept; result unused)
+                                          0x00408021,     # move s0, v0               s0 = deck count
+                                          0x2602ffff,     # addiu v0, s0, -1          top deck level
+                                          0x8fbf000c,     # lw   ra, 12(sp)
+                                          0x8fb00008,     # lw   s0, 8(sp)
+                                          0x03e00008,     # jr   ra
+                                          0x27bd0010)     # addiu sp, sp, 16
+            mods[name] = bytes(m); print('decks: every duelist is at their top deck level')
         assert len(mods[name]) == len(src)
         open(os.path.join(ROOT, 'build', name), 'wb').write(mods[name])
     open(os.path.join(ROOT, 'build', 'BOOT.BIN'), 'wb').write(boot)

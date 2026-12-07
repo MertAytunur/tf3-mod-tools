@@ -13,6 +13,23 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### Test ISO: duelist deck level forced to maximum (`maxdeck`, new implementation)
+- Owner clarified: the value shown as "Lv. x" on duelists, which follows the player's Duelist Level.
+- Found it: each field character has a runtime record (140 records x 92 bytes in `rel_story.prx`, looked up by
+  0x2B94); **+36 is the deck level** (0-based), set by the big field-setup function 0x3940 from the player's progress.
+  `rel_story.prx` 0x3178 `deckLevel(char)` returns it (or a script override at +66 when an event forces one), and
+  every duel start passes it to BOOT's `recipe(char, level)`.
+- `maxdeck` now patches 0x3178 (11 instructions) to return `deckCount(char) - 1`, i.e. every duelist is always at
+  their own top level (Jaden/Syrus/Bastion 10 decks, most named characters 4-5, students 3). The two `jal` slots in
+  the function are kept as `jal` because the module loader relocates those words. The earlier BOOT-side patch of
+  `recipe()` was removed.
+- Consequences to check in play: scripted story duels that force a particular deck level now also use the top
+  deck; the "Lv. x" label may still show the game's own number if it is drawn from the record rather than through
+  this function.
+- New tool `tools/prxlink.py`: resolves a module's import stubs to the BOOT.BIN functions they call (via the PSP
+  export/import tables), which is how the callers of the deck functions were traced.
+- Test ISO boots; not checked in play. Stable ISO unchanged.
+
 ### `maxdeck` switched off again in the test ISO
 - Owner: "no i was talking about deck level" - the top-deck patch was not what they meant. `maxdeck` is removed from
   `TEST_FEATURES` (code kept in `build.py`); the test ISO now differs from stable only by half-price packs.

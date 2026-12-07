@@ -41,7 +41,7 @@
 7807 Genex Controller
 6783 Overload Fusion
 7807 Genex Controller
-7400 Dimensional Prison
+5005 Ring of Destruction
 
 [extra]  # 14 cards
 6835 Super Vehicroid - Stealth Union

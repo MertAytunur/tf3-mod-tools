@@ -33,7 +33,7 @@
 5134 Gravity Bind
 4887 Mirror Force
 5114 Torrential Tribute
-5124 Magic Cylinder
+5005 Ring of Destruction
 4956 Ceasefire
 6448 Dimension Wall
 6448 Dimension Wall

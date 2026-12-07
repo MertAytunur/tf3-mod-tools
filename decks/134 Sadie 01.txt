@@ -41,7 +41,7 @@
 4865 Just Desserts
 4887 Mirror Force
 4861 Solemn Judgment
-4861 Solemn Judgment
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

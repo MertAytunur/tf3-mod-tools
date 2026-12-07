@@ -41,7 +41,7 @@
 4887 Mirror Force
 4667 Crush Card Virus
 4861 Solemn Judgment
-4861 Solemn Judgment
+4898 Snatch Steal
 
 [extra]  # 6 cards
 6833 Cyberdark Dragon

@@ -24,7 +24,7 @@
 5236 Foolish Burial
 6511 Pot of Avarice
 5162 Creature Swap
-5162 Creature Swap
+4678 Harpie's Feather Duster
 4909 Mystical Space Typhoon
 5905 Smashing Ground
 4842 Monster Reborn

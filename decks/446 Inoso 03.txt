@@ -39,7 +39,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4343 Raigeki
 5124 Magic Cylinder
 4988 Dust Tornado
 

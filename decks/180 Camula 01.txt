@@ -28,7 +28,7 @@
 5123 Card of Safe Return
 5123 Card of Safe Return
 5162 Creature Swap
-5162 Creature Swap
+4989 Call of the Haunted
 5236 Foolish Burial
 5236 Foolish Burial
 4891 Heavy Storm

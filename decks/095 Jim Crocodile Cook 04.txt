@@ -39,7 +39,7 @@
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-7400 Dimensional Prison
+4343 Raigeki
 5400 Bottomless Trap Hole
 6331 Medusa Worm
 

@@ -36,7 +36,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5355 Shrink
-5355 Shrink
+4343 Raigeki
 5505 Enemy Controller
 5505 Enemy Controller
 5330 The Warrior Returning Alive

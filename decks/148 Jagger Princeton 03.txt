@@ -38,7 +38,7 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4343 Raigeki
 4861 Solemn Judgment
 7689 Magna Drago
 7689 Magna Drago

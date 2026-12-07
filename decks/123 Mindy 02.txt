@@ -24,7 +24,7 @@
 6380 Green Baboon, Defender of the Forest
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+4343 Raigeki
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

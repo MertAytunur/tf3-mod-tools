@@ -40,7 +40,7 @@
 5298 Nightmare Wheel
 5298 Nightmare Wheel
 6278 Threatening Roar
-6278 Threatening Roar
+4844 Pot of Greed
 4887 Mirror Force
 
 [extra]  # 0 cards

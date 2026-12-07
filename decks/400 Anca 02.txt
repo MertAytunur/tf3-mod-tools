@@ -39,7 +39,7 @@
 5432 Book of Moon
 5217 Lightning Vortex
 5505 Enemy Controller
-5505 Enemy Controller
+4678 Harpie's Feather Duster
 4866 Royal Decree
 4866 Royal Decree
 

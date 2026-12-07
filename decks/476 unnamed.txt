@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4989 Call of the Haunted
 7400 Dimensional Prison
 
 [extra]  # 0 cards

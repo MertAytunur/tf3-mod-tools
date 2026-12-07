@@ -41,7 +41,7 @@
 5114 Torrential Tribute
 5990 Wall of Revealing Light
 6278 Threatening Roar
-6278 Threatening Roar
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

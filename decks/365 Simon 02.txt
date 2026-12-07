@@ -40,7 +40,7 @@
 4887 Mirror Force
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-5799 Sakuretsu Armor
+4860 Change of Heart
 4861 Solemn Judgment
 
 [extra]  # 1 cards

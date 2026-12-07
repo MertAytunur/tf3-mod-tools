@@ -40,7 +40,7 @@
 4887 Mirror Force
 5548 Rite of Spirit
 7400 Dimensional Prison
-7400 Dimensional Prison
+4844 Pot of Greed
 5400 Bottomless Trap Hole
 
 [extra]  # 0 cards

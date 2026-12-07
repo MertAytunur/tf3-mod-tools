@@ -39,7 +39,7 @@
 5298 Nightmare Wheel
 5134 Gravity Bind
 6278 Threatening Roar
-6278 Threatening Roar
+4812 Graceful Charity
 4953 Backup Soldier
 5124 Magic Cylinder
 

@@ -39,7 +39,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4898 Snatch Steal
 7684 Tune Warrior
 7684 Tune Warrior
 

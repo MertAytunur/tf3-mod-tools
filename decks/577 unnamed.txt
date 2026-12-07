@@ -37,7 +37,7 @@
 5448 Reckless Greed
 5448 Reckless Greed
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
 4887 Mirror Force
 5114 Torrential Tribute
 4667 Crush Card Virus

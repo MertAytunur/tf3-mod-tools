@@ -30,7 +30,7 @@
 5430 Book of Life
 5430 Book of Life
 5162 Creature Swap
-5162 Creature Swap
+4898 Snatch Steal
 5236 Foolish Burial
 5236 Foolish Burial
 5123 Card of Safe Return

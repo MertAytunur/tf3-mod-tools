@@ -31,7 +31,7 @@
 5719 D.D. Warrior Lady
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+4989 Call of the Haunted
 5099 Soul Exchange
 4842 Monster Reborn
 4966 Premature Burial

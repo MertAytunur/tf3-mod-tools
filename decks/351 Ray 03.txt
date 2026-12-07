@@ -32,7 +32,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5432 Book of Moon
-5432 Book of Moon
+4844 Pot of Greed
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device

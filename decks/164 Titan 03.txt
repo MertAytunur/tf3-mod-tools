@@ -38,7 +38,7 @@
 4887 Mirror Force
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
-4861 Solemn Judgment
+4580 Witch of the Black Forest
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator

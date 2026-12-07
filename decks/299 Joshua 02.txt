@@ -36,7 +36,7 @@
 5905 Smashing Ground
 4861 Solemn Judgment
 4861 Solemn Judgment
-4861 Solemn Judgment
+4844 Pot of Greed
 4887 Mirror Force
 5114 Torrential Tribute
 6279 Phoenix Wing Wind Blast

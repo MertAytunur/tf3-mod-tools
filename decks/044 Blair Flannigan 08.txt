@@ -29,7 +29,7 @@
 4817 Mind Control
 4803 Brain Control
 5162 Creature Swap
-5162 Creature Swap
+4900 Confiscation
 5180 Happy Marriage
 4891 Heavy Storm
 4909 Mystical Space Typhoon

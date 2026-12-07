@@ -40,7 +40,7 @@
 5994 Draining Shield
 4887 Mirror Force
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 5124 Magic Cylinder
 
 [extra]  # 0 cards

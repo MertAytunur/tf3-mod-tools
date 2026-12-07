@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4898 Snatch Steal
 5400 Bottomless Trap Hole
 
 [extra]  # 0 cards

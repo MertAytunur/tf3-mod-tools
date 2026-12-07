@@ -32,7 +32,7 @@
 6448 Dimension Wall
 6278 Threatening Roar
 6278 Threatening Roar
-6278 Threatening Roar
+4844 Pot of Greed
 4886 Waboku
 5210 Jar of Greed
 5210 Jar of Greed

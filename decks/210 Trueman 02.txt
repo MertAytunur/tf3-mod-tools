@@ -41,7 +41,7 @@
 7471 Escape from the Dark Dimension
 7471 Escape from the Dark Dimension
 4861 Solemn Judgment
-4861 Solemn Judgment
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

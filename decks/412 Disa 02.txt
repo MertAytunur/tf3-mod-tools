@@ -34,7 +34,7 @@
 5432 Book of Moon
 5905 Smashing Ground
 5505 Enemy Controller
-5505 Enemy Controller
+5833 Chaos Sorcerer
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment

@@ -35,7 +35,7 @@
 5905 Smashing Ground
 4835 Fissure
 5217 Lightning Vortex
-5217 Lightning Vortex
+5860 Chaos Emperor Dragon - Envoy of the End
 5432 Book of Moon
 5432 Book of Moon
 4866 Royal Decree

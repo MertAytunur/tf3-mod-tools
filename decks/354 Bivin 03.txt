@@ -41,7 +41,7 @@
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 7400 Dimensional Prison
-7400 Dimensional Prison
+4860 Change of Heart
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

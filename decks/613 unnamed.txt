@@ -36,7 +36,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4898 Snatch Steal
 4887 Mirror Force
 5114 Torrential Tribute
 6619 Karma Cut

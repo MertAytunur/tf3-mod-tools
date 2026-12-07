@@ -41,7 +41,7 @@
 6812 Brainwashing Beam
 7325 Cell Explosion Virus
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

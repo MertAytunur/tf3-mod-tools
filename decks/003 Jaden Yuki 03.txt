@@ -33,7 +33,6 @@
 4966 Premature Burial
 5217 Lightning Vortex
 7553 Wrath of Neos
-7553 Wrath of Neos
 5327 The A. Forces
 5327 The A. Forces
 7013 Birthright
@@ -42,6 +41,7 @@
 5799 Sakuretsu Armor
 5799 Sakuretsu Armor
 5799 Sakuretsu Armor
+4901 Delinquent Duo
 
 [extra]  # 3 cards
 6990 Elemental Hero Grand Neos

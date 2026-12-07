@@ -19,7 +19,6 @@
 7351 Phantom of Chaos
 7351 Phantom of Chaos
 7351 Phantom of Chaos
-6770 Neo-Spacian Grand Mole
 4597 Morphing Jar
 6673 R - Righteous Justice
 6673 R - Righteous Justice
@@ -42,6 +41,7 @@
 7636 Limit Reverse
 7636 Limit Reverse
 6432 Miracle Fusion
+4898 Snatch Steal
 
 [extra]  # 3 cards
 7443 Rainbow Neos

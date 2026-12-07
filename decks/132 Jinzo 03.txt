@@ -36,7 +36,7 @@
 4835 Fissure
 5217 Lightning Vortex
 5432 Book of Moon
-5432 Book of Moon
+4812 Graceful Charity
 4910 Giant Trunade
 6782 Future Fusion
 6783 Overload Fusion

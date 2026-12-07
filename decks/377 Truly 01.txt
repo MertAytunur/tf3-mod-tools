@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4860 Change of Heart
 6440 Spiritual Water Art - Aoi
 
 [extra]  # 0 cards

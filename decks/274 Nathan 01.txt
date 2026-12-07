@@ -32,7 +32,7 @@
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 5505 Enemy Controller
-5505 Enemy Controller
+4860 Change of Heart
 5905 Smashing Ground
 4887 Mirror Force
 5114 Torrential Tribute

@@ -38,7 +38,7 @@
 5544 Raigeki Break
 5544 Raigeki Break
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4989 Call of the Haunted
 4861 Solemn Judgment
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie

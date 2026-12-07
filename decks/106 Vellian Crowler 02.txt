@@ -41,7 +41,7 @@
 4887 Mirror Force
 5114 Torrential Tribute
 4988 Dust Tornado
-4988 Dust Tornado
+4898 Snatch Steal
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

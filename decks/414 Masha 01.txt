@@ -35,7 +35,7 @@
 4835 Fissure
 5217 Lightning Vortex
 5432 Book of Moon
-5432 Book of Moon
+4860 Change of Heart
 4910 Giant Trunade
 4934 Molten Destruction
 4866 Royal Decree

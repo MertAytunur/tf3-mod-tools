@@ -26,7 +26,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5505 Enemy Controller
-5505 Enemy Controller
+5005 Ring of Destruction
 5977 Opti-Camouflage Armor
 5432 Book of Moon
 5432 Book of Moon

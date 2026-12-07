@@ -31,7 +31,7 @@
 5432 Book of Moon
 5217 Lightning Vortex
 5505 Enemy Controller
-5505 Enemy Controller
+4844 Pot of Greed
 6682 Macro Cosmos
 6682 Macro Cosmos
 6682 Macro Cosmos

@@ -33,7 +33,7 @@
 5125 Solemn Wishes
 5134 Gravity Bind
 4861 Solemn Judgment
-4861 Solemn Judgment
+5005 Ring of Destruction
 7349 Dark Bribe
 7349 Dark Bribe
 5994 Draining Shield

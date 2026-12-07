@@ -39,7 +39,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4860 Change of Heart
 7640 Reversal of Fate
 4861 Solemn Judgment
 

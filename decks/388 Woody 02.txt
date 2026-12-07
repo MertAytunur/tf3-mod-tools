@@ -40,7 +40,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4898 Snatch Steal
 5544 Raigeki Break
 
 [extra]  # 0 cards

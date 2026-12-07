@@ -40,7 +40,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4343 Raigeki
 4861 Solemn Judgment
 
 [extra]  # 0 cards

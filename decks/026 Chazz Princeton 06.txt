@@ -29,7 +29,7 @@
 5906 Dimension Fusion
 5602 Frontline Base
 5162 Creature Swap
-5162 Creature Swap
+4844 Pot of Greed
 5905 Smashing Ground
 5432 Book of Moon
 6078 Return from the Different Dimension

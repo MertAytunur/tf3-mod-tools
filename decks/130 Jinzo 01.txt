@@ -38,7 +38,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5505 Enemy Controller
-5505 Enemy Controller
+4898 Snatch Steal
 4910 Giant Trunade
 4963 Nobleman of Crossout
 5355 Shrink

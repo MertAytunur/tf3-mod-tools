@@ -35,7 +35,7 @@
 5432 Book of Moon
 5217 Lightning Vortex
 5355 Shrink
-5355 Shrink
+4580 Witch of the Black Forest
 5505 Enemy Controller
 5505 Enemy Controller
 5099 Soul Exchange

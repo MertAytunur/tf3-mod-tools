@@ -34,7 +34,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5355 Shrink
-5355 Shrink
+4860 Change of Heart
 5505 Enemy Controller
 5505 Enemy Controller
 5217 Lightning Vortex

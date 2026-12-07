@@ -28,7 +28,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5505 Enemy Controller
-5505 Enemy Controller
+4580 Witch of the Black Forest
 6070 Labyrinth of Nightmare
 6070 Labyrinth of Nightmare
 6070 Labyrinth of Nightmare

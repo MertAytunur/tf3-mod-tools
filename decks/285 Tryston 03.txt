@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4343 Raigeki
 6078 Return from the Different Dimension
 
 [extra]  # 0 cards

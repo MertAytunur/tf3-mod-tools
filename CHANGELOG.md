@@ -3,6 +3,33 @@
 All changes to the mod (tools, decks, game files) are recorded here, newest first.
 Original ISO is never modified; output is `TF3_mod.iso`.
 
+## 2026-12-08
+
+### Cyber-Stein removed from NPC decks
+- Owner: "cyberstein is tough lets not use it". Rule dropped from `tools/add_forbidden.py`; the four decks that had it got another forbidden card instead: 012 Syrus Truesdale 02 -> Raigeki, 029 Zane Truesdale 01 -> Change of Heart, 156 The Gambler 03 -> Pot of Greed, 168 Paradox Brothers  Para 02 -> Harpie's Feather Duster. Both ISOs rebuilt.
+
+### One forbidden card in every NPC deck
+- New `tools/add_forbidden.py` (dry run by default, `--apply` writes): gives each NPC deck 012-660 exactly one forbidden card chosen
+  to suit the deck, replacing one generic flex card (mostly a spare Dimensional Prison / Bottomless Trap Hole / Sakuretsu Armor).
+  Decks 000-011 (owner's) are not touched; decks that already hold a forbidden card are skipped. The banlist only binds the player.
+- Choice rules: stall/burn/alt-win decks get draw (Pot of Greed, Graceful Charity) or Ring of Destruction; LIGHT+DARK decks get
+  Black Luster Soldier - Envoy of the Beginning / Chaos Sorcerer; Spellcaster decks Breaker; DARK/Fiend decks may get Witch of the
+  Black Forest; graveyard decks lean to Graceful Charity / Painful Choice; tribute-heavy decks to Snatch Steal / Change of Heart /
+  Call of the Haunted; Machine decks with a 4000+ ATK Fusion get Cyber-Stein; no traps in Jinzo/Royal Decree decks; no graveyard
+  cards in Macro Cosmos decks. A character's decks avoid repeating the same card.
+- 649 decks changed: 99 Graceful Charity, 99 Pot of Greed, 84 Snatch Steal, 79 Change of Heart, 63 Call of the Haunted, 63 Raigeki,
+  46 Harpie's Feather Duster, 38 Ring of Destruction, 20 Witch of the Black Forest, 14 Chaos Sorcerer, 14 BLS Envoy, 8 Breaker,
+  7 Painful Choice, 4 Cyber-Stein, 4 Chaos Emperor Dragon, 3 Magician of Faith, 2 Confiscation, 1 Forceful Sentry, 1 Delinquent Duo.
+  Per-deck list: `changes/2026-12-08_forbidden_pass.md`.
+- Both ISOs rebuilt (deck archive still fits its slot). Not yet play-tested.
+
+- 00:24 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
+
+### Deck edits (deck editor)
+- 00:23 deck 003 Jaden Yuki 03 (40/3/0) — main: -1 Wrath of Neos, +1 Delinquent Duo
+- 00:23 deck 002 Jaden Yuki 02 (40/3/0) — main: -1 Neo-Spacian Grand Mole, +1 Snatch Steal
+- 00:22 deck 001 Jaden Yuki 01 (40/15/0) — main: -1 Miracle Fusion, +1 Raigeki
+
 ## 2026-12-07
 
 - 16:40 rebuilt `TF3_mod.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes

@@ -39,7 +39,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-7400 Dimensional Prison
+5833 Chaos Sorcerer
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie
 

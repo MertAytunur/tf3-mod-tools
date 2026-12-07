@@ -23,7 +23,7 @@
 6770 Neo-Spacian Grand Mole
 5031 Injection Fairy Lily
 5162 Creature Swap
-5162 Creature Swap
+4898 Snatch Steal
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

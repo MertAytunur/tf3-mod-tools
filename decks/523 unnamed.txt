@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4898 Snatch Steal
 6440 Spiritual Water Art - Aoi
 
 [extra]  # 0 cards

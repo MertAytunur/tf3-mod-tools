@@ -30,7 +30,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5432 Book of Moon
-5432 Book of Moon
+4898 Snatch Steal
 5217 Lightning Vortex
 4861 Solemn Judgment
 4861 Solemn Judgment

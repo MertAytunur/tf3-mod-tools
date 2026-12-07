@@ -37,7 +37,7 @@
 6682 Macro Cosmos
 5134 Gravity Bind
 6278 Threatening Roar
-6278 Threatening Roar
+4844 Pot of Greed
 6078 Return from the Different Dimension
 6078 Return from the Different Dimension
 4861 Solemn Judgment

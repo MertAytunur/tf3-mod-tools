@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4988 Dust Tornado
-4988 Dust Tornado
+4860 Change of Heart
 7400 Dimensional Prison
 
 [extra]  # 0 cards

@@ -28,7 +28,7 @@
 5435 Call of the Mummy
 5435 Call of the Mummy
 5162 Creature Swap
-5162 Creature Swap
+4580 Witch of the Black Forest
 5123 Card of Safe Return
 5236 Foolish Burial
 4891 Heavy Storm

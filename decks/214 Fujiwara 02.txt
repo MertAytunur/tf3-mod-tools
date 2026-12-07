@@ -40,7 +40,7 @@
 7471 Escape from the Dark Dimension
 7471 Escape from the Dark Dimension
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4812 Graceful Charity
 4861 Solemn Judgment
 
 [extra]  # 1 cards

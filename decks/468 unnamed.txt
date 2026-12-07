@@ -29,7 +29,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5162 Creature Swap
-5162 Creature Swap
+4678 Harpie's Feather Duster
 4818 Scapegoat
 5432 Book of Moon
 5432 Book of Moon

@@ -41,7 +41,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4844 Pot of Greed
 
 [extra]  # 15 cards
 7551 X-Saber Urbellum

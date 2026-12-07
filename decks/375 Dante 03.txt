@@ -39,7 +39,7 @@
 6448 Dimension Wall
 6448 Dimension Wall
 4861 Solemn Judgment
-4861 Solemn Judgment
+5005 Ring of Destruction
 6441 Spiritual Fire Art - Kurenai
 6441 Spiritual Fire Art - Kurenai
 

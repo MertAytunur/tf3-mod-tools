@@ -38,7 +38,7 @@
 5114 Torrential Tribute
 5446 Trap Dustshoot
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5005 Ring of Destruction
 7400 Dimensional Prison
 7684 Tune Warrior
 7684 Tune Warrior

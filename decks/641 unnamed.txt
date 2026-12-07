@@ -40,7 +40,7 @@
 5544 Raigeki Break
 5544 Raigeki Break
 4861 Solemn Judgment
-4861 Solemn Judgment
+4989 Call of the Haunted
 5400 Bottomless Trap Hole
 
 [extra]  # 0 cards

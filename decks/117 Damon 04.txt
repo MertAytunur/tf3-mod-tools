@@ -38,7 +38,7 @@
 4953 Backup Soldier
 4953 Backup Soldier
 6278 Threatening Roar
-6278 Threatening Roar
+4844 Pot of Greed
 5210 Jar of Greed
 5210 Jar of Greed
 5210 Jar of Greed

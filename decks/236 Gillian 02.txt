@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+5005 Ring of Destruction
 
 [extra]  # 15 cards
 7736 Goyo Guardian

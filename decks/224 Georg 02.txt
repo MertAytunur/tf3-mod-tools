@@ -35,7 +35,7 @@
 5345 Stamping Destruction
 5345 Stamping Destruction
 5432 Book of Moon
-5432 Book of Moon
+4844 Pot of Greed
 5217 Lightning Vortex
 6433 Dragon's Mirror
 4866 Royal Decree

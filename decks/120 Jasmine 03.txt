@@ -40,7 +40,7 @@
 6722 Hysteric Party
 6722 Hysteric Party
 7400 Dimensional Prison
-7400 Dimensional Prison
+4678 Harpie's Feather Duster
 5400 Bottomless Trap Hole
 
 [extra]  # 0 cards

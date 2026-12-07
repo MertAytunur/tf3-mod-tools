@@ -38,7 +38,7 @@
 4887 Mirror Force
 6278 Threatening Roar
 6278 Threatening Roar
-6278 Threatening Roar
+4812 Graceful Charity
 7349 Dark Bribe
 7349 Dark Bribe
 5232 Judgment of Anubis

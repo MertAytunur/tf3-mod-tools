@@ -40,7 +40,7 @@
 6168 Magician's Circle
 6168 Magician's Circle
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4434 Magician of Faith
 4861 Solemn Judgment
 
 [extra]  # 0 cards

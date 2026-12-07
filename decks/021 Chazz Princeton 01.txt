@@ -33,7 +33,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-5217 Lightning Vortex
+5005 Ring of Destruction
 5738 Ojama Trio
 5114 Torrential Tribute
 4887 Mirror Force

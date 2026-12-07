@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4860 Change of Heart
 
 [extra]  # 12 cards
 7848 Doomkaiser Dragon

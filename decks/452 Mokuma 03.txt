@@ -38,7 +38,7 @@
 5544 Raigeki Break
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
-4861 Solemn Judgment
+4844 Pot of Greed
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator

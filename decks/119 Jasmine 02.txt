@@ -41,7 +41,7 @@
 4887 Mirror Force
 5114 Torrential Tribute
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

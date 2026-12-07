@@ -33,7 +33,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4803 Brain Control
-5905 Smashing Ground
+4989 Call of the Haunted
 4664 Metalmorph
 4664 Metalmorph
 6912 Justi-Break

@@ -40,7 +40,7 @@
 7349 Dark Bribe
 7349 Dark Bribe
 6278 Threatening Roar
-6278 Threatening Roar
+5005 Ring of Destruction
 4887 Mirror Force
 
 [extra]  # 0 cards

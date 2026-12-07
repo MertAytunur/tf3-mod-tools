@@ -39,7 +39,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 7819 Flamvell Archer
 7819 Flamvell Archer
 

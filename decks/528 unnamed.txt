@@ -33,7 +33,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5432 Book of Moon
-5432 Book of Moon
+4434 Magician of Faith
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole

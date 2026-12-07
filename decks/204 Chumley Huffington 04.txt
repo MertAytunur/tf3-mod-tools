@@ -38,7 +38,7 @@
 5432 Book of Moon
 5217 Lightning Vortex
 5162 Creature Swap
-5162 Creature Swap
+4343 Raigeki
 5236 Foolish Burial
 4866 Royal Decree
 4866 Royal Decree

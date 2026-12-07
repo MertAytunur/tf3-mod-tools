@@ -35,7 +35,7 @@
 7124 Crystal Promise
 4821 Card Destruction
 5217 Lightning Vortex
-5217 Lightning Vortex
+4343 Raigeki
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial

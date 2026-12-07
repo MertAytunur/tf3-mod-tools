@@ -33,7 +33,7 @@
 5905 Smashing Ground
 5213 Mage Power
 5432 Book of Moon
-5432 Book of Moon
+5655 Breaker the Magical Warrior
 6168 Magician's Circle
 6168 Magician's Circle
 4887 Mirror Force

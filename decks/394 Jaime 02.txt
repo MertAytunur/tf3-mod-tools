@@ -26,7 +26,7 @@
 7128 "A" Cell Breeding Device
 6994 "A" Cell Scatter Burst
 5505 Enemy Controller
-5505 Enemy Controller
+4844 Pot of Greed
 5162 Creature Swap
 5162 Creature Swap
 5162 Creature Swap

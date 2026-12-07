@@ -38,7 +38,7 @@
 5345 Stamping Destruction
 4803 Brain Control
 5905 Smashing Ground
-5217 Lightning Vortex
+4898 Snatch Steal
 5432 Book of Moon
 4866 Royal Decree
 4866 Royal Decree

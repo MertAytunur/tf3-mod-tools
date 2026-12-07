@@ -25,7 +25,7 @@
 5162 Creature Swap
 5162 Creature Swap
 5505 Enemy Controller
-5505 Enemy Controller
+4812 Graceful Charity
 6231 Owner's Seal
 4803 Brain Control
 4909 Mystical Space Typhoon

@@ -27,7 +27,7 @@
 6117 Howling Insect
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+5835 Black Luster Soldier - Envoy of the Beginning
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4842 Monster Reborn

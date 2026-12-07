@@ -39,7 +39,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4812 Graceful Charity
 4667 Crush Card Virus
 7400 Dimensional Prison
 

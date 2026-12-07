@@ -27,7 +27,7 @@
 4608 Penguin Soldier
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+5005 Ring of Destruction
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4842 Monster Reborn

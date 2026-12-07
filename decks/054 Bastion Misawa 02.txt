@@ -38,7 +38,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5835 Black Luster Soldier - Envoy of the Beginning
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison

@@ -41,7 +41,7 @@
 4694 Bad Reaction to Simochi
 4887 Mirror Force
 5114 Torrential Tribute
-5124 Magic Cylinder
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

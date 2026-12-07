@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

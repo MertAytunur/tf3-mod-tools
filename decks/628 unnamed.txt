@@ -38,7 +38,7 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
-4861 Solemn Judgment
+4844 Pot of Greed
 7400 Dimensional Prison
 7529 Practitioner of the Ice Barrier
 7529 Practitioner of the Ice Barrier

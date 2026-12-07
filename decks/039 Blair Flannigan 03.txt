@@ -34,7 +34,7 @@
 5127 Cold Wave
 5236 Foolish Burial
 5236 Foolish Burial
-5217 Lightning Vortex
+4812 Graceful Charity
 6213 Monster Reincarnation
 4891 Heavy Storm
 4909 Mystical Space Typhoon

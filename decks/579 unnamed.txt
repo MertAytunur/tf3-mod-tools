@@ -36,7 +36,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5505 Enemy Controller
-5505 Enemy Controller
+5833 Chaos Sorcerer
 4818 Scapegoat
 5355 Shrink
 4963 Nobleman of Crossout

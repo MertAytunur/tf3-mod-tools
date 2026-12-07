@@ -40,7 +40,7 @@
 5114 Torrential Tribute
 7400 Dimensional Prison
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 5134 Gravity Bind
 
 [extra]  # 0 cards

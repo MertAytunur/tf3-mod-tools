@@ -39,7 +39,7 @@
 6168 Magician's Circle
 6168 Magician's Circle
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
 

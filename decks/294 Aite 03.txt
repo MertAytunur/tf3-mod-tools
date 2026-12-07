@@ -38,7 +38,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+5005 Ring of Destruction
 4861 Solemn Judgment
 4861 Solemn Judgment
 4988 Dust Tornado

@@ -38,7 +38,7 @@
 5905 Smashing Ground
 4835 Fissure
 5217 Lightning Vortex
-4354 Swords of Revealing Light
+4678 Harpie's Feather Duster
 5432 Book of Moon
 4866 Royal Decree
 4866 Royal Decree

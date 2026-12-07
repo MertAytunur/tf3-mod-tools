@@ -28,7 +28,7 @@
 5099 Soul Exchange
 4803 Brain Control
 5505 Enemy Controller
-5505 Enemy Controller
+4898 Snatch Steal
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

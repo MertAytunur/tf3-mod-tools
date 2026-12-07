@@ -37,7 +37,7 @@
 5432 Book of Moon
 5432 Book of Moon
 5355 Shrink
-5355 Shrink
+4678 Harpie's Feather Duster
 5505 Enemy Controller
 4963 Nobleman of Crossout
 4866 Royal Decree

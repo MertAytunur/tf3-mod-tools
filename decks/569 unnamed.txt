@@ -36,7 +36,7 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison

@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4898 Snatch Steal
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

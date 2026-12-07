@@ -38,7 +38,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4989 Call of the Haunted
 4887 Mirror Force
 5114 Torrential Tribute
 4667 Crush Card Virus

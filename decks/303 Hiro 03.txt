@@ -39,7 +39,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+5005 Ring of Destruction
 4667 Crush Card Virus
 4988 Dust Tornado
 

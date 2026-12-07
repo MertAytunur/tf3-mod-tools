@@ -38,7 +38,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4860 Change of Heart
 6256 The Light - Hex-Sealed Fusion
 6256 The Light - Hex-Sealed Fusion
 5498 Machine Duplication

@@ -37,7 +37,7 @@
 7349 Dark Bribe
 4861 Solemn Judgment
 4861 Solemn Judgment
-4861 Solemn Judgment
+4911 Painful Choice
 6217 Divine Wrath
 6217 Divine Wrath
 4887 Mirror Force

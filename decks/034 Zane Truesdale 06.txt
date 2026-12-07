@@ -41,7 +41,7 @@
 4054 Sangan
 6654 Dandylion
 7400 Dimensional Prison
-7400 Dimensional Prison
+4844 Pot of Greed
 
 [extra]  # 15 cards
 6396 Cyber Twin Dragon

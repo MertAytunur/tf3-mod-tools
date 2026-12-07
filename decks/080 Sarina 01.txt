@@ -28,7 +28,7 @@
 5099 Soul Exchange
 5099 Soul Exchange
 5505 Enemy Controller
-5505 Enemy Controller
+4678 Harpie's Feather Duster
 4803 Brain Control
 4909 Mystical Space Typhoon
 4891 Heavy Storm

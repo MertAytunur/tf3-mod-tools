@@ -33,7 +33,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5355 Shrink
-5355 Shrink
+5005 Ring of Destruction
 6521 Roll Out!
 6521 Roll Out!
 5623 Formation Union

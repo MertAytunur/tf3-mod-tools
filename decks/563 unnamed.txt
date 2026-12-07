@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4989 Call of the Haunted
 
 [extra]  # 0 cards
 

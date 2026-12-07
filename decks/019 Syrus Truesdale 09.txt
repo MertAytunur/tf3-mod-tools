@@ -35,7 +35,7 @@
 5505 Enemy Controller
 5505 Enemy Controller
 5355 Shrink
-5355 Shrink
+4989 Call of the Haunted
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment

@@ -37,7 +37,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5655 Breaker the Magical Warrior
 4861 Solemn Judgment
 7400 Dimensional Prison
 7534 Flamvell Magical

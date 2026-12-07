@@ -29,7 +29,7 @@
 5099 Soul Exchange
 5099 Soul Exchange
 5505 Enemy Controller
-5505 Enemy Controller
+5833 Chaos Sorcerer
 5432 Book of Moon
 5432 Book of Moon
 6161 Gold Sarcophagus

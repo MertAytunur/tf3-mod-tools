@@ -27,7 +27,7 @@
 5537 Terraforming
 4909 Mystical Space Typhoon
 5432 Book of Moon
-5432 Book of Moon
+5655 Breaker the Magical Warrior
 5752 Magical Dimension
 5905 Smashing Ground
 4803 Brain Control

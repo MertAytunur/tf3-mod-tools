@@ -38,7 +38,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4678 Harpie's Feather Duster
 4861 Solemn Judgment
 4861 Solemn Judgment
 7789 Psychic Overload

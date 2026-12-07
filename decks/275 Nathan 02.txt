@@ -31,7 +31,7 @@
 5129 Limiter Removal
 4909 Mystical Space Typhoon
 5505 Enemy Controller
-5505 Enemy Controller
+5833 Chaos Sorcerer
 5905 Smashing Ground
 4835 Fissure
 4887 Mirror Force

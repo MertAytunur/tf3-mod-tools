@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4898 Snatch Steal
 4667 Crush Card Virus
 
 [extra]  # 10 cards

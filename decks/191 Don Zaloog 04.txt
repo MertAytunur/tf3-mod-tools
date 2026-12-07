@@ -27,7 +27,7 @@
 4842 Monster Reborn
 4966 Premature Burial
 5355 Shrink
-5355 Shrink
+4580 Witch of the Black Forest
 5162 Creature Swap
 5162 Creature Swap
 5905 Smashing Ground

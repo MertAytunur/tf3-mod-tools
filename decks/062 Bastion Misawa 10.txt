@@ -39,7 +39,7 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4844 Pot of Greed
 4861 Solemn Judgment
 4851 Ultimate Offering
 

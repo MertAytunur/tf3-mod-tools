@@ -38,7 +38,7 @@
 7763 Gladiator Beast War Chariot
 7763 Gladiator Beast War Chariot
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4844 Pot of Greed
 4887 Mirror Force
 5114 Torrential Tribute
 5446 Trap Dustshoot

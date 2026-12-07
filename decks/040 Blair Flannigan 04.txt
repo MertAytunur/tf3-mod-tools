@@ -35,7 +35,7 @@
 7248 Trade-In
 5236 Foolish Burial
 5236 Foolish Burial
-4821 Card Destruction
+4343 Raigeki
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

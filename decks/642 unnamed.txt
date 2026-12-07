@@ -41,7 +41,7 @@
 5114 Torrential Tribute
 5544 Raigeki Break
 5544 Raigeki Break
-4861 Solemn Judgment
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

@@ -31,7 +31,7 @@
 5905 Smashing Ground
 4803 Brain Control
 5355 Shrink
-5355 Shrink
+4343 Raigeki
 5114 Torrential Tribute
 4887 Mirror Force
 5548 Rite of Spirit

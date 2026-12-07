@@ -39,7 +39,7 @@
 4861 Solemn Judgment
 5232 Judgment of Anubis
 6278 Threatening Roar
-6278 Threatening Roar
+4812 Graceful Charity
 4886 Waboku
 4886 Waboku
 

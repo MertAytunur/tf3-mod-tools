@@ -32,7 +32,7 @@
 5905 Smashing Ground
 5217 Lightning Vortex
 5355 Shrink
-5355 Shrink
+4343 Raigeki
 5432 Book of Moon
 5432 Book of Moon
 5114 Torrential Tribute

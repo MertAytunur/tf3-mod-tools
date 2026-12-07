@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 5799 Sakuretsu Armor
 
 [extra]  # 0 cards

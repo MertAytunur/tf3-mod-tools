@@ -37,7 +37,7 @@
 7234 Gift Card
 5134 Gravity Bind
 4861 Solemn Judgment
-4861 Solemn Judgment
+4844 Pot of Greed
 7349 Dark Bribe
 7349 Dark Bribe
 4887 Mirror Force

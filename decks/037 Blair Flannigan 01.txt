@@ -39,7 +39,7 @@
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial
-5993 Beckoning Light
+4898 Snatch Steal
 4887 Mirror Force
 5114 Torrential Tribute
 

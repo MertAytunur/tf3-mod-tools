@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+4678 Harpie's Feather Duster
 
 [extra]  # 11 cards
 6856 Cyber Ogre 2

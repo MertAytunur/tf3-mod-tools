@@ -39,7 +39,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4803 Brain Control
-4910 Giant Trunade
+4898 Snatch Steal
 4887 Mirror Force
 5114 Torrential Tribute
 

@@ -41,7 +41,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4434 Magician of Faith
 
 [extra]  # 0 cards
 

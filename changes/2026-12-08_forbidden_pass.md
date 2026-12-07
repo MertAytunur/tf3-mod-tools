@@ -1,0 +1,655 @@
+# One forbidden card per NPC deck
+
+99 Graceful Charity, 99 Pot of Greed, 84 Snatch Steal, 79 Change of Heart, 63 Call of the Haunted, 63 Raigeki, 46 Harpie's Feather Duster, 38 Ring of Destruction, 20 Witch of the Black Forest, 14 Chaos Sorcerer, 14 Black Luster Soldier - Envoy of the Beginning, 8 Breaker the Magical Warrior, 7 Painful Choice, 4 Chaos Emperor Dragon - Envoy of the End, 3 Magician of Faith, 2 Confiscation, 1 The Forceful Sentry, 1 Delinquent Duo
+
+- 012 Syrus Truesdale 02: +Raigeki, -Dimensional Prison
+- 013 Syrus Truesdale 03: +Snatch Steal, -Solemn Judgment
+- 014 Syrus Truesdale 04: +Change of Heart, -Dimensional Prison
+- 015 Syrus Truesdale 05: +Graceful Charity, -Sakuretsu Armor
+- 016 Syrus Truesdale 06: +Ring of Destruction, -Dimensional Prison
+- 017 Syrus Truesdale 07: +Harpie's Feather Duster, -Creature Swap
+- 018 Syrus Truesdale 08: +Pot of Greed, -Dimensional Prison
+- 019 Syrus Truesdale 09: +Call of the Haunted, -Shrink
+- 020 Syrus Truesdale 10: +Pot of Greed, -Dimensional Prison
+- 021 Chazz Princeton 01: +Ring of Destruction, -Lightning Vortex
+- 022 Chazz Princeton 02: +Call of the Haunted, -Dimensional Prison
+- 023 Chazz Princeton 03: +Snatch Steal, -Shrink
+- 024 Chazz Princeton 04: +Breaker the Magical Warrior, -Bottomless Trap Hole
+- 025 Chazz Princeton 05: +Graceful Charity, -Bottomless Trap Hole
+- 026 Chazz Princeton 06: +Pot of Greed, -Creature Swap
+- 027 Chazz Princeton 07: +Chaos Sorcerer, -Enemy Controller
+- 028 Chazz Princeton 08: +Black Luster Soldier - Envoy of the Beginning, -Creature Swap
+- 029 Zane Truesdale 01: +Change of Heart, -Solemn Judgment
+- 030 Zane Truesdale 02: +Witch of the Black Forest, -Bottomless Trap Hole
+- 031 Zane Truesdale 03: +Chaos Sorcerer, -Bottomless Trap Hole
+- 032 Zane Truesdale 04: +Raigeki, -Bottomless Trap Hole
+- 033 Zane Truesdale 05: +Harpie's Feather Duster, -Dimensional Prison
+- 034 Zane Truesdale 06: +Pot of Greed, -Dimensional Prison
+- 035 Zane Truesdale 07: +Graceful Charity, -Dimensional Prison
+- 036 Zane Truesdale 08: +Pot of Greed, -Threatening Roar
+- 037 Blair Flannigan 01: +Snatch Steal, -Beckoning Light
+- 038 Blair Flannigan 02: +Change of Heart, -Beckoning Light
+- 039 Blair Flannigan 03: +Graceful Charity, -Lightning Vortex
+- 040 Blair Flannigan 04: +Raigeki, -Card Destruction
+- 041 Blair Flannigan 05: +Breaker the Magical Warrior, -Creature Swap
+- 042 Blair Flannigan 06: +Harpie's Feather Duster, -Creature Swap
+- 043 Blair Flannigan 07: +Pot of Greed, -Creature Swap
+- 044 Blair Flannigan 08: +Confiscation, -Creature Swap
+- 045 Alexis Rhodes 01: +Snatch Steal, -Dimensional Prison
+- 046 Alexis Rhodes 02: +Change of Heart, -Creature Swap
+- 047 Alexis Rhodes 03: +Harpie's Feather Duster, -Swords of Revealing Light
+- 048 Alexis Rhodes 04: +Graceful Charity, -Dimensional Prison
+- 049 Alexis Rhodes 05: +Raigeki, -Dimensional Prison
+- 050 Alexis Rhodes 06: +Pot of Greed, -Dimensional Prison
+- 051 Alexis Rhodes 07: +Call of the Haunted, -Dimensional Prison
+- 052 Alexis Rhodes 08: +Ring of Destruction, -Dimensional Prison
+- 053 Bastion Misawa 01: +Pot of Greed, -Bottomless Trap Hole
+- 054 Bastion Misawa 02: +Black Luster Soldier - Envoy of the Beginning, -Bottomless Trap Hole
+- 055 Bastion Misawa 03: +Snatch Steal, -Bottomless Trap Hole
+- 056 Bastion Misawa 04: +Raigeki, -Shrink
+- 057 Bastion Misawa 05: +Graceful Charity, -Creature Swap
+- 058 Bastion Misawa 06: +Change of Heart, -Bottomless Trap Hole
+- 059 Bastion Misawa 07: +Call of the Haunted, -Bottomless Trap Hole
+- 060 Bastion Misawa 08: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 061 Bastion Misawa 09: +Painful Choice, -Bottomless Trap Hole
+- 062 Bastion Misawa 10: +Pot of Greed, -Bottomless Trap Hole
+- 063 Tyranno Hassleberry 01: +Change of Heart, -Bottomless Trap Hole
+- 064 Tyranno Hassleberry 02: +Call of the Haunted, -Bottomless Trap Hole
+- 065 Tyranno Hassleberry 03: +Snatch Steal, -Bottomless Trap Hole
+- 066 Tyranno Hassleberry 04: +Raigeki, -Bottomless Trap Hole
+- 067 Aster Phoenix 01: +Snatch Steal, -Bottomless Trap Hole
+- 068 Aster Phoenix 02: +Change of Heart, -Terraforming
+- 069 Aster Phoenix 03: +Call of the Haunted, -Scapegoat
+- 070 Aster Phoenix 04: +Graceful Charity, -Upstart Goblin
+- 071 Jesse Andersen 01: +Harpie's Feather Duster, -Crystal Abundance
+- 072 Jesse Andersen 02: +Change of Heart, -Crystal Abundance
+- 073 Jesse Andersen 03: +Raigeki, -Lightning Vortex
+- 074 Jesse Andersen 04: +Graceful Charity, -Wave-Motion Cannon
+- 075 Sartorius 01: +Snatch Steal, -Dimensional Prison
+- 076 Sartorius 02: +Change of Heart, -Dimensional Prison
+- 077 Sartorius 03: +Pot of Greed, -Dimensional Prison
+- 078 Sartorius 04: +Graceful Charity, -Dimensional Prison
+- 079 Sartorius 05: +Black Luster Soldier - Envoy of the Beginning, -Lightning Vortex
+- 080 Sarina 01: +Harpie's Feather Duster, -Enemy Controller
+- 081 Sarina 02: +Snatch Steal, -Dimensional Prison
+- 082 Sarina 03: +Call of the Haunted, -Dimensional Prison
+- 083 Sarina 04: +Change of Heart, -Bottomless Trap Hole
+- 084 Vice Chancellor Bonaparte 01: +Snatch Steal, -Shrink
+- 085 Vice Chancellor Bonaparte 02: +Call of the Haunted, -Shrink
+- 086 Vice Chancellor Bonaparte 03: +Graceful Charity, -Dimensional Prison
+- 087 Vice Chancellor Bonaparte 04: +Change of Heart, -Bottomless Trap Hole
+- 088 Adrian Gecko 01: +Pot of Greed, -Rain Storm
+- 089 Adrian Gecko 02: +Graceful Charity, -Swords of Revealing Light
+- 090 Adrian Gecko 03: +Graceful Charity, -Dimensional Prison
+- 091 Adrian Gecko 04: +Graceful Charity, -Dimensional Prison
+- 092 Jim Crocodile Cook 01: +Change of Heart, -Dimensional Prison
+- 093 Jim Crocodile Cook 02: +Harpie's Feather Duster, -Dimensional Prison
+- 094 Jim Crocodile Cook 03: +Ring of Destruction, -Shrink
+- 095 Jim Crocodile Cook 04: +Raigeki, -Dimensional Prison
+- 096 Jim Crocodile Cook 05: +Snatch Steal, -Shrink
+- 097 Axel Brodie 01: +Graceful Charity, -Bottomless Trap Hole
+- 098 Axel Brodie 02: +Pot of Greed, -Dimensional Prison
+- 099 Axel Brodie 03: +Painful Choice, -Dimensional Prison
+- 100 Axel Brodie 04: +Ring of Destruction, -Creature Swap
+- 101 Professor Thelonius Viper 01: +Snatch Steal, -Swords of Revealing Light
+- 102 Professor Thelonius Viper 02: +Change of Heart, -Swords of Revealing Light
+- 103 Professor Thelonius Viper 03: +Graceful Charity, -Threatening Roar
+- 104 Professor Thelonius Viper 04: +Raigeki, -Shrink
+- 105 Vellian Crowler 01: +Change of Heart, -Bottomless Trap Hole
+- 106 Vellian Crowler 02: +Snatch Steal, -Dust Tornado
+- 107 Vellian Crowler 03: +Call of the Haunted, -Dimensional Prison
+- 108 Vellian Crowler 04: +Harpie's Feather Duster, -Shrink
+- 109 Atticus Rhodes 01: +Snatch Steal, -Shrink
+- 110 Atticus Rhodes 02: +Change of Heart, -Shrink
+- 111 Atticus Rhodes 03: +Ring of Destruction, -Bottomless Trap Hole
+- 112 Atticus Rhodes 04: +Pot of Greed, -Bottomless Trap Hole
+- 113 Atticus Rhodes 05: +Chaos Emperor Dragon - Envoy of the End, -Dimensional Prison
+- 114 Damon 01: +Raigeki, -Shrink
+- 115 Damon 02: +Pot of Greed, -Magic Cylinder
+- 116 Damon 03: +Graceful Charity, -Swords of Revealing Light
+- 117 Damon 04: +Pot of Greed, -Threatening Roar
+- 118 Jasmine 01: +Pot of Greed, -Dimensional Prison
+- 119 Jasmine 02: +Graceful Charity, -Dimensional Prison
+- 120 Jasmine 03: +Harpie's Feather Duster, -Dimensional Prison
+- 121 Jasmine 04: +Change of Heart, -Dimensional Prison
+- 122 Mindy 01: +Ring of Destruction, -Magic Cylinder
+- 123 Mindy 02: +Raigeki, -Creature Swap
+- 124 Mindy 03: +Graceful Charity, -Threatening Roar
+- 125 Mindy 04: +Harpie's Feather Duster, -Creature Swap
+- 126 Dark Magician Girl 01: +Change of Heart, -Bottomless Trap Hole
+- 127 Dark Magician Girl 02: +Breaker the Magical Warrior, -Book of Moon
+- 128 Dark Magician Girl 03: +Magician of Faith, -Bottomless Trap Hole
+- 129 Dark Magician Girl 04: +Raigeki, -Bottomless Trap Hole
+- 130 Jinzo 01: +Snatch Steal, -Enemy Controller
+- 131 Jinzo 02: +Change of Heart, -Shrink
+- 132 Jinzo 03: +Graceful Charity, -Book of Moon
+- 133 Jinzo 04: +Harpie's Feather Duster, -Dimensional Prison
+- 134 Sadie 01: +Graceful Charity, -Solemn Judgment
+- 135 Sadie 02: +Ring of Destruction, -Threatening Roar
+- 136 Sadie 03: +Pot of Greed, -Book of Moon
+- 137 Sadie 04: +Painful Choice, -Solemn Judgment
+- 138 Dorothy 01: +Graceful Charity, -Dimensional Prison
+- 139 Dorothy 02: +Call of the Haunted, -Sakuretsu Armor
+- 140 Dorothy 03: +Pot of Greed, -Enemy Controller
+- 141 Dorothy 04: +Snatch Steal, -Dimensional Prison
+- 142 Slade Princeton 01: +Raigeki, -Bottomless Trap Hole
+- 143 Slade Princeton 02: +Pot of Greed, -Bottomless Trap Hole
+- 144 Slade Princeton 03: +Chaos Emperor Dragon - Envoy of the End, -Lightning Vortex
+- 145 Slade Princeton 04: +Snatch Steal, -Lightning Vortex
+- 146 Jagger Princeton 01: +Snatch Steal, -Bottomless Trap Hole
+- 147 Jagger Princeton 02: +Call of the Haunted, -Bottomless Trap Hole
+- 148 Jagger Princeton 03: +Raigeki, -Bottomless Trap Hole
+- 149 Jagger Princeton 04: +Ring of Destruction, -Bottomless Trap Hole
+- 150 Fonda Fontaine 01: +Pot of Greed, -Solemn Judgment
+- 151 Fonda Fontaine 02: +Ring of Destruction, -Magic Cylinder
+- 152 Fonda Fontaine 03: +Graceful Charity, -Dimensional Prison
+- 153 Fonda Fontaine 04: +Ring of Destruction, -Solemn Judgment
+- 154 The Gambler 01: +Snatch Steal, -Dimensional Prison
+- 155 The Gambler 02: +Call of the Haunted, -Dimensional Prison
+- 156 The Gambler 03: +Pot of Greed, -Bottomless Trap Hole
+- 157 The Gambler 04: +Graceful Charity, -Dimensional Prison
+- 158 Yasmin 01: +Breaker the Magical Warrior, -Book of Moon
+- 159 Yasmin 02: +Graceful Charity, -Book of Moon
+- 160 Yasmin 03: +Raigeki, -Shrink
+- 161 Yasmin 04: +Pot of Greed, -Dimensional Prison
+- 162 Titan 01: +Snatch Steal, -Dimensional Prison
+- 163 Titan 02: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 164 Titan 03: +Witch of the Black Forest, -Solemn Judgment
+- 165 Titan 04: +Call of the Haunted, -Dimensional Prison
+- 166 Titan 05: +Harpie's Feather Duster, -Dimensional Prison
+- 167 Paradox Brothers  Para 01: +Change of Heart, -Shrink
+- 168 Paradox Brothers  Para 02: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 169 Paradox Brothers  Para 03: +Raigeki, -Shrink
+- 170 Paradox Brothers  Para 04: +Snatch Steal, -Giant Trunade
+- 171 Paradox Brothers  Dox 01: +Harpie's Feather Duster, -Shrink
+- 172 Paradox Brothers  Dox 02: +Call of the Haunted, -Creature Swap
+- 173 Paradox Brothers  Dox 03: +Change of Heart, -Shrink
+- 174 Paradox Brothers  Dox 04: +Ring of Destruction, -Magic Cylinder
+- 175 Lyman Banner 01: +Ring of Destruction, -Enemy Controller
+- 176 Lyman Banner 02: +Graceful Charity, -Dimensional Prison
+- 177 Lyman Banner 03: +Change of Heart, -Bottomless Trap Hole
+- 178 Lyman Banner 04: +Raigeki, -Bottomless Trap Hole
+- 179 Lyman Banner 05: +Pot of Greed, -Threatening Roar
+- 180 Camula 01: +Call of the Haunted, -Creature Swap
+- 181 Camula 02: +Witch of the Black Forest, -Creature Swap
+- 182 Camula 03: +Chaos Sorcerer, -Dimensional Prison
+- 183 Camula 04: +Graceful Charity, -Mass Driver
+- 184 Tania 01: +Harpie's Feather Duster, -Shrink
+- 185 Tania 02: +Change of Heart, -Sakuretsu Armor
+- 186 Tania 03: +Graceful Charity, -Shrink
+- 187 Tania 04: +Pot of Greed, -Bottomless Trap Hole
+- 188 Don Zaloog 01: +Snatch Steal, -Shrink
+- 189 Don Zaloog 02: +Raigeki, -Sakuretsu Armor
+- 190 Don Zaloog 03: +Ring of Destruction, -Bottomless Trap Hole
+- 191 Don Zaloog 04: +Witch of the Black Forest, -Shrink
+- 192 Abidos the Third 01: +Graceful Charity, -Solemn Judgment
+- 193 Abidos the Third 02: +Pot of Greed, -Swords of Revealing Light
+- 194 Abidos the Third 03: +Ring of Destruction, -Bottomless Trap Hole
+- 195 Abidos the Third 04: +Painful Choice, -Solemn Judgment
+- 196 Kagemaru 01: +Pot of Greed, -Smashing Ground
+- 197 Kagemaru 02: +Raigeki, -Bottomless Trap Hole
+- 198 Kagemaru 03: +Graceful Charity, -Book of Moon
+- 199 Kagemaru 04: +Witch of the Black Forest, -Dimensional Prison
+- 200 Kagemaru 05: +Painful Choice, -Solemn Judgment
+- 201 Chumley Huffington 01: +Pot of Greed, -Dimensional Prison
+- 202 Chumley Huffington 02: +Call of the Haunted, -Dimensional Prison
+- 203 Chumley Huffington 03: +Snatch Steal, -Creature Swap
+- 204 Chumley Huffington 04: +Raigeki, -Creature Swap
+- 205 Yubel 01: +Call of the Haunted, -Solemn Judgment
+- 206 Yubel 02: +Change of Heart, -Staunch Defender
+- 207 Yubel 03: +Snatch Steal, -Bottomless Trap Hole
+- 208 Yubel 04: +Graceful Charity, -Threatening Roar
+- 209 Trueman 01: +Witch of the Black Forest, -Bottomless Trap Hole
+- 210 Trueman 02: +Harpie's Feather Duster, -Solemn Judgment
+- 211 Trueman 03: +Change of Heart, -Solemn Judgment
+- 212 Trueman 04: +Call of the Haunted, -Solemn Judgment
+- 213 Fujiwara 01: +Pot of Greed, -Bottomless Trap Hole
+- 214 Fujiwara 02: +Graceful Charity, -Bottomless Trap Hole
+- 215 Fujiwara 03: +Pot of Greed, -Dimensional Prison
+- 216 Fujiwara 04: +Graceful Charity, -Dimensional Prison
+- 217 Mimicry 01: +Graceful Charity, -Shrink
+- 218 Mimicry 02: +Call of the Haunted, -Bottomless Trap Hole
+- 219 Mimicry 03: +Pot of Greed, -Bottomless Trap Hole
+- 220 Wade 01: +Ring of Destruction, -Magic Cylinder
+- 221 Wade 02: +Black Luster Soldier - Envoy of the Beginning, -Bottomless Trap Hole
+- 222 Wade 03: +Chaos Sorcerer, -Dimensional Prison
+- 223 Georg 01: +Snatch Steal, -Dimensional Prison
+- 224 Georg 02: +Pot of Greed, -Book of Moon
+- 225 Georg 03: +Raigeki, -Bottomless Trap Hole
+- 226 Hose 01: +Pot of Greed, -Solemn Judgment
+- 227 Hose 02: +Change of Heart, -Enemy Controller
+- 228 Hose 03: +Snatch Steal, -Enemy Controller
+- 229 Dean 01: +Change of Heart, -Book of Moon
+- 230 Dean 02: +Raigeki, -Solemn Judgment
+- 231 Dean 03: +Snatch Steal, -Book of Moon
+- 232 Lioside 01: +Snatch Steal, -Dimensional Prison
+- 233 Lioside 02: +Chaos Sorcerer, -Bottomless Trap Hole
+- 234 Lioside 03: +Change of Heart, -Bottomless Trap Hole
+- 235 Gillian 01: +Graceful Charity, -Sakuretsu Armor
+- 236 Gillian 02: +Ring of Destruction, -Dimensional Prison
+- 237 Gillian 03: +Raigeki, -Dimensional Prison
+- 238 KENYoU 01: +Raigeki, -Creature Swap
+- 239 KENYoU 02: +Snatch Steal, -Creature Swap
+- 240 KENYoU 03: +Change of Heart, -Creature Swap
+- 241 Moses 01: +Graceful Charity, -Dimensional Prison
+- 242 Moses 02: +Raigeki, -Dimensional Prison
+- 243 Moses 03: +Pot of Greed, -Shrink
+- 244 Terence 01: +Pot of Greed, -Bottomless Trap Hole
+- 245 Terence 02: +Graceful Charity, -Smashing Ground
+- 246 Terence 03: +Graceful Charity, -Shrink
+- 247 Ivan 01: +Raigeki, -Dimensional Prison
+- 248 Ivan 02: +Ring of Destruction, -Dimensional Prison
+- 249 Ivan 03: +Graceful Charity, -Bottomless Trap Hole
+- 250 Giry 01: +Snatch Steal, -Bottomless Trap Hole
+- 251 Giry 02: +Call of the Haunted, -Dimensional Prison
+- 252 Giry 03: +Graceful Charity, -Threatening Roar
+- 253 Michael 01: +Snatch Steal, -Sakuretsu Armor
+- 254 Michael 02: +Call of the Haunted, -Sakuretsu Armor
+- 255 Michael 03: +Pot of Greed, -Bottomless Trap Hole
+- 256 Taku 01: +Raigeki, -Smashing Ground
+- 257 Taku 02: +Change of Heart, -Smashing Ground
+- 258 Taku 03: +Harpie's Feather Duster, -Book of Moon
+- 259 Bawnji 01: +Witch of the Black Forest, -Bottomless Trap Hole
+- 260 Bawnji 02: +Graceful Charity, -Bottomless Trap Hole
+- 261 Bawnji 03: +Snatch Steal, -Bottomless Trap Hole
+- 262 Walter 01: +Harpie's Feather Duster, -Dimensional Prison
+- 263 Walter 02: +Pot of Greed, -Sakuretsu Armor
+- 264 Walter 03: +Raigeki, -Dimensional Prison
+- 265 Hayden 01: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 266 Hayden 02: +Change of Heart, -Bottomless Trap Hole
+- 267 Hayden 03: +Pot of Greed, -Bottomless Trap Hole
+- 268 Rei 01: +Pot of Greed, -Enemy Controller
+- 269 Rei 02: +Chaos Sorcerer, -Dimensional Prison
+- 270 Rei 03: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 271 Zanny 01: +Change of Heart, -Dust Tornado
+- 272 Zanny 02: +Graceful Charity, -Sakuretsu Armor
+- 273 Zanny 03: +Call of the Haunted, -Sakuretsu Armor
+- 274 Nathan 01: +Change of Heart, -Enemy Controller
+- 275 Nathan 02: +Chaos Sorcerer, -Enemy Controller
+- 276 Nathan 03: +Snatch Steal, -Dimensional Prison
+- 277 Alvaro 01: +Graceful Charity, -Dimensional Prison
+- 278 Alvaro 02: +Ring of Destruction, -Dimensional Prison
+- 279 Alvaro 03: +Chaos Sorcerer, -Dimensional Prison
+- 280 Rio 01: +Graceful Charity, -Bottomless Trap Hole
+- 281 Rio 02: +Pot of Greed, -Compulsory Evacuation Device
+- 282 Rio 03: +Call of the Haunted, -Dimensional Prison
+- 283 Tryston 01: +Witch of the Black Forest, -Enemy Controller
+- 284 Tryston 02: +Ring of Destruction, -Solemn Judgment
+- 285 Tryston 03: +Raigeki, -Dimensional Prison
+- 286 Loggy 01: +Chaos Sorcerer, -Dimensional Prison
+- 287 Loggy 02: +Graceful Charity, -Book of Moon
+- 288 Loggy 03: +Change of Heart, -Dust Tornado
+- 289 Kura 01: +Pot of Greed, -Bottomless Trap Hole
+- 290 Kura 02: +Call of the Haunted, -Smashing Ground
+- 291 Kura 03: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 292 Aite 01: +Graceful Charity, -Dimensional Prison
+- 293 Aite 02: +Pot of Greed, -Dimensional Prison
+- 294 Aite 03: +Ring of Destruction, -Dimensional Prison
+- 295 Sigthor 01: +Ring of Destruction, -Shrink
+- 296 Sigthor 02: +Graceful Charity, -Dimensional Prison
+- 297 Sigthor 03: +Change of Heart, -Dimensional Prison
+- 298 Joshua 01: +Raigeki, -Dimensional Prison
+- 299 Joshua 02: +Pot of Greed, -Solemn Judgment
+- 300 Joshua 03: +Harpie's Feather Duster, -Dimensional Prison
+- 301 Hiro 01: +Graceful Charity, -Bottomless Trap Hole
+- 302 Hiro 02: +Snatch Steal, -Dimensional Prison
+- 303 Hiro 03: +Ring of Destruction, -Dimensional Prison
+- 304 Laurence 01: +Call of the Haunted, -Dimensional Prison
+- 305 Laurence 02: +Change of Heart, -Shrink
+- 306 Laurence 03: +Snatch Steal, -Dimensional Prison
+- 307 Khadim 01: +Pot of Greed, -Dimensional Prison
+- 308 Khadim 02: +Graceful Charity, -Threatening Roar
+- 309 Khadim 03: +Pot of Greed, -Threatening Roar
+- 310 Shannon 01: +Change of Heart, -Dimensional Prison
+- 311 Shannon 02: +Snatch Steal, -Bottomless Trap Hole
+- 312 Shannon 03: +Call of the Haunted, -Dimensional Prison
+- 313 Yan 01: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 314 Yan 02: +Call of the Haunted, -Solemn Judgment
+- 315 Yan 03: +Raigeki, -Book of Moon
+- 316 Faty 01: +Change of Heart, -Bottomless Trap Hole
+- 317 Faty 02: +Pot of Greed, -Bottomless Trap Hole
+- 318 Faty 03: +Snatch Steal, -Bottomless Trap Hole
+- 319 Craig 01: +Raigeki, -Bottomless Trap Hole
+- 320 Craig 02: +Ring of Destruction, -Sakuretsu Armor
+- 321 Craig 03: +Graceful Charity, -Sakuretsu Armor
+- 322 Pipin 01: +Raigeki, -Shrink
+- 323 Pipin 02: +Change of Heart, -Shrink
+- 324 Pipin 03: +Call of the Haunted, -Dimensional Prison
+- 325 Deron 01: +Breaker the Magical Warrior, -Book of Moon
+- 326 Deron 02: +Ring of Destruction, -Dimensional Prison
+- 327 Deron 03: +Magician of Faith, -Dimensional Prison
+- 328 Enzo 01: +Graceful Charity, -Dimensional Prison
+- 329 Enzo 02: +Pot of Greed, -Solemn Judgment
+- 330 Enzo 03: +Ring of Destruction, -Dimensional Prison
+- 331 Swin 01: +Pot of Greed, -Dimensional Prison
+- 332 Swin 02: +Change of Heart, -Dimensional Prison
+- 333 Swin 03: +Snatch Steal, -Shrink
+- 334 Deloge 01: +Pot of Greed, -Sakuretsu Armor
+- 335 Deloge 02: +Raigeki, -Dimensional Prison
+- 336 Deloge 03: +Graceful Charity, -Dimensional Prison
+- 337 Vyga 01: +Graceful Charity, -Sakuretsu Armor
+- 338 Vyga 02: +Raigeki, -Bottomless Trap Hole
+- 339 Vyga 03: +Pot of Greed, -Shrink
+- 340 Colin 01: +Breaker the Magical Warrior, -Dimensional Prison
+- 341 Colin 02: +Ring of Destruction, -Sakuretsu Armor
+- 342 Colin 03: +Pot of Greed, -Bottomless Trap Hole
+- 343 Rune 01: +Raigeki, -Sakuretsu Armor
+- 344 Rune 02: +Snatch Steal, -Lightning Vortex
+- 345 Rune 03: +Call of the Haunted, -Creature Swap
+- 346 Marcel 01: +Pot of Greed, -Dust Tornado
+- 347 Marcel 02: +Snatch Steal, -Dimensional Prison
+- 348 Marcel 03: +Harpie's Feather Duster, -Dimensional Prison
+- 349 Ray 01: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 350 Ray 02: +Graceful Charity, -Compulsory Evacuation Device
+- 351 Ray 03: +Pot of Greed, -Book of Moon
+- 352 Bivin 01: +Graceful Charity, -Bottomless Trap Hole
+- 353 Bivin 02: +Pot of Greed, -Dimensional Prison
+- 354 Bivin 03: +Change of Heart, -Dimensional Prison
+- 355 Pablo 01: +Black Luster Soldier - Envoy of the Beginning, -Creature Swap
+- 356 Pablo 02: +Call of the Haunted, -Creature Swap
+- 357 Pablo 03: +Graceful Charity, -Enemy Controller
+- 358 Mathew 01: +Harpie's Feather Duster, -Shrink
+- 359 Mathew 02: +Raigeki, -Dimensional Prison
+- 360 Mathew 03: +Change of Heart, -Shrink
+- 361 Corey 01: +Pot of Greed, -Threatening Roar
+- 362 Corey 02: +Graceful Charity, -Threatening Roar
+- 363 Corey 03: +Graceful Charity, -Threatening Roar
+- 364 Simon 01: +Harpie's Feather Duster, -Nobleman of Crossout
+- 365 Simon 02: +Change of Heart, -Sakuretsu Armor
+- 366 Simon 03: +Raigeki, -Nobleman of Crossout
+- 367 Nova 01: +Ring of Destruction, -Dimensional Prison
+- 368 Nova 02: +Graceful Charity, -Book of Moon
+- 369 Nova 03: +Pot of Greed, -Threatening Roar
+- 370 Rock 01: +Pot of Greed, -Dimensional Prison
+- 371 Rock 02: +Snatch Steal, -Dimensional Prison
+- 372 Rock 03: +Raigeki, -Dimensional Prison
+- 373 Dante 01: +Graceful Charity, -Dimensional Prison
+- 374 Dante 02: +Painful Choice, -Dimensional Prison
+- 375 Dante 03: +Ring of Destruction, -Solemn Judgment
+- 376 Dante 04: +Pot of Greed, -Dimensional Prison
+- 377 Truly 01: +Change of Heart, -Dimensional Prison
+- 378 Truly 02: +Snatch Steal, -Solemn Judgment
+- 379 Truly 03: +Call of the Haunted, -Book of Moon
+- 380 Brown 01: +Graceful Charity, -Dimensional Prison
+- 381 Brown 02: +Change of Heart, -Book of Moon
+- 382 Brown 03: +Raigeki, -Dimensional Prison
+- 383 Brown 04: +Witch of the Black Forest, -Shrink
+- 384 Seydina 01: +Call of the Haunted, -Dimensional Prison
+- 385 Seydina 02: +Pot of Greed, -Bottomless Trap Hole
+- 386 Seydina 03: +Snatch Steal, -Shrink
+- 387 Woody 01: +Graceful Charity, -Sakuretsu Armor
+- 388 Woody 02: +Snatch Steal, -Dimensional Prison
+- 389 Woody 03: +Call of the Haunted, -Sakuretsu Armor
+- 390 Hide 01: +Pot of Greed, -Dimensional Prison
+- 391 Hide 02: +Snatch Steal, -Bottomless Trap Hole
+- 392 Hide 03: +Harpie's Feather Duster, -Sakuretsu Armor
+- 393 Jaime 01: +Graceful Charity, -Bottomless Trap Hole
+- 394 Jaime 02: +Pot of Greed, -Enemy Controller
+- 395 Jaime 03: +Call of the Haunted, -Bottomless Trap Hole
+- 396 Syun 01: +Harpie's Feather Duster, -Book of Moon
+- 397 Syun 02: +Snatch Steal, -Dust Tornado
+- 398 Syun 03: +Change of Heart, -Bottomless Trap Hole
+- 399 Anca 01: +Raigeki, -Book of Moon
+- 400 Anca 02: +Harpie's Feather Duster, -Enemy Controller
+- 401 Anca 03: +Graceful Charity, -Shrink
+- 402 Rie 01: +Change of Heart, -Dimensional Prison
+- 403 Rie 02: +Harpie's Feather Duster, -Shrink
+- 404 Rie 03: +Call of the Haunted, -Dimensional Prison
+- 405 Maki 01: +Change of Heart, -Creature Swap
+- 406 Maki 02: +Snatch Steal, -Bottomless Trap Hole
+- 407 Maki 03: +Graceful Charity, -Bottomless Trap Hole
+- 408 Celia 01: +Graceful Charity, -Dimensional Prison
+- 409 Celia 02: +Ring of Destruction, -Dimensional Prison
+- 410 Celia 03: +Change of Heart, -Dust Tornado
+- 411 Disa 01: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 412 Disa 02: +Chaos Sorcerer, -Enemy Controller
+- 413 Disa 03: +Change of Heart, -Bottomless Trap Hole
+- 414 Masha 01: +Change of Heart, -Book of Moon
+- 415 Masha 02: +Raigeki, -Shrink
+- 416 Masha 03: +Graceful Charity, -Shrink
+- 417 Jewels 01: +Call of the Haunted, -Bottomless Trap Hole
+- 418 Jewels 02: +Graceful Charity, -Creature Swap
+- 419 Jewels 03: +Snatch Steal, -Creature Swap
+- 420 Andrea 01: +Call of the Haunted, -Dimensional Prison
+- 421 Andrea 02: +Raigeki, -Shrink
+- 422 Andrea 03: +Pot of Greed, -Dimensional Prison
+- 423 Lily 01: +Pot of Greed, -Threatening Roar
+- 424 Lily 02: +Graceful Charity, -Threatening Roar
+- 425 Lily 03: +Pot of Greed, -Threatening Roar
+- 426 Yumi 01: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 427 Yumi 02: +Witch of the Black Forest, -Shrink
+- 428 Yumi 03: +Change of Heart, -Bottomless Trap Hole
+- 429 Bright 01: +Pot of Greed, -Threatening Roar
+- 430 Bright 02: +Graceful Charity, -Book of Moon
+- 431 Bright 03: +Ring of Destruction, -Magic Cylinder
+- 432 Yuma 01: +Snatch Steal, -Bottomless Trap Hole
+- 433 Yuma 02: +Pot of Greed, -Dimensional Prison
+- 434 Yuma 03: +Call of the Haunted, -Dimensional Prison
+- 435 Cherry 01: +Snatch Steal, -Bottomless Trap Hole
+- 436 Cherry 02: +Raigeki, -Bottomless Trap Hole
+- 437 Cherry 03: +Pot of Greed, -Dimensional Prison
+- 438 Wisteria 01: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 439 Wisteria 02: +Snatch Steal, -Dimensional Prison
+- 440 Wisteria 03: +Change of Heart, -Enemy Controller
+- 441 Kami 01: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 442 Kami 02: +Graceful Charity, -Bottomless Trap Hole
+- 443 Kami 03: +Raigeki, -Dimensional Prison
+- 444 Inoso 01: +Pot of Greed, -Dimensional Prison
+- 445 Inoso 02: +Harpie's Feather Duster, -Dimensional Prison
+- 446 Inoso 03: +Raigeki, -Dimensional Prison
+- 447 Emperor.Umiuma 01: +Harpie's Feather Duster, -Dimensional Prison
+- 448 Emperor.Umiuma 02: +Change of Heart, -Bottomless Trap Hole
+- 449 Emperor.Umiuma 03: +Witch of the Black Forest, -Book of Moon
+- 450 Mokuma 01: +Snatch Steal, -Solemn Judgment
+- 451 Mokuma 02: +Graceful Charity, -Solemn Judgment
+- 452 Mokuma 03: +Pot of Greed, -Solemn Judgment
+- 453 Sanzyudai Yuki 01: +Graceful Charity, -Chaos Necromancer
+- 454 Sanzyudai Yuki 02: +Witch of the Black Forest, -Chaos Necromancer
+- 455 Sanzyudai Yuki 03: +Chaos Sorcerer, -Chaos Necromancer
+- 456 Senjome 01: +Call of the Haunted, -Dimensional Prison
+- 457 Senjome 02: +Pot of Greed, -Bottomless Trap Hole
+- 458 Senjome 03: +Change of Heart, -Creature Swap
+- 459 Sironos 01: +Raigeki, -Bottomless Trap Hole
+- 460 Sironos 02: +Change of Heart, -Dimensional Prison
+- 461 Sironos 03: +Snatch Steal, -Dimensional Prison
+- 462 unnamed: +Breaker the Magical Warrior, -Dimensional Prison
+- 463 unnamed: +Ring of Destruction, -Dimensional Prison
+- 464 unnamed: +Change of Heart, -Sakuretsu Armor
+- 465 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 466 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 467 unnamed: +Raigeki, -Lightning Vortex
+- 468 unnamed: +Harpie's Feather Duster, -Creature Swap
+- 469 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 470 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 471 unnamed: +Confiscation, -Dust Tornado
+- 472 unnamed: +The Forceful Sentry, -Dimensional Prison
+- 473 unnamed: +Delinquent Duo, -Dimensional Prison
+- 474 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 475 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 476 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 477 unnamed: +Snatch Steal, -Compulsory Evacuation Device
+- 478 unnamed: +Raigeki, -Book of Moon
+- 479 unnamed: +Raigeki, -Sakuretsu Armor
+- 480 unnamed: +Change of Heart, -Sakuretsu Armor
+- 481 unnamed: +Painful Choice, -Bottomless Trap Hole
+- 482 unnamed: +Pot of Greed, -Dimensional Prison
+- 483 unnamed: +Chaos Sorcerer, -Dimensional Prison
+- 484 unnamed: +Raigeki, -Sakuretsu Armor
+- 485 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 486 unnamed: +Ring of Destruction, -Creature Swap
+- 487 unnamed: +Graceful Charity, -Creature Swap
+- 488 unnamed: +Black Luster Soldier - Envoy of the Beginning, -Creature Swap
+- 489 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 490 unnamed: +Change of Heart, -Sakuretsu Armor
+- 491 unnamed: +Snatch Steal, -Shrink
+- 492 unnamed: +Pot of Greed, -Dimensional Prison
+- 493 unnamed: +Pot of Greed, -Shrink
+- 494 unnamed: +Pot of Greed, -Dimensional Prison
+- 495 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 496 unnamed: +Graceful Charity, -Threatening Roar
+- 497 unnamed: +Pot of Greed, -Threatening Roar
+- 498 unnamed: +Pot of Greed, -Threatening Roar
+- 499 unnamed: +Harpie's Feather Duster, -Sakuretsu Armor
+- 500 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 501 unnamed: +Raigeki, -Nobleman of Crossout
+- 502 unnamed: +Snatch Steal, -Nobleman of Crossout
+- 503 unnamed: +Harpie's Feather Duster, -Nobleman of Crossout
+- 504 unnamed: +Harpie's Feather Duster, -Sakuretsu Armor
+- 505 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 506 unnamed: +Pot of Greed, -Dimensional Prison
+- 507 unnamed: +Pot of Greed, -Threatening Roar
+- 508 unnamed: +Pot of Greed, -Threatening Roar
+- 509 unnamed: +Raigeki, -Sakuretsu Armor
+- 510 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 511 unnamed: +Change of Heart, -Dimensional Prison
+- 512 unnamed: +Raigeki, -Dimensional Prison
+- 513 unnamed: +Snatch Steal, -Dimensional Prison
+- 514 unnamed: +Raigeki, -Sakuretsu Armor
+- 515 unnamed: +Ring of Destruction, -Sakuretsu Armor
+- 516 unnamed: +Graceful Charity, -Dimensional Prison
+- 517 unnamed: +Graceful Charity, -Dimensional Prison
+- 518 unnamed: +Graceful Charity, -Solemn Judgment
+- 519 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 520 unnamed: +Change of Heart, -Sakuretsu Armor
+- 521 unnamed: +Call of the Haunted, -Dimensional Prison
+- 522 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 523 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 524 unnamed: +Change of Heart, -Sakuretsu Armor
+- 525 unnamed: +Ring of Destruction, -Sakuretsu Armor
+- 526 unnamed: +Witch of the Black Forest, -Dimensional Prison
+- 527 unnamed: +Graceful Charity, -Book of Moon
+- 528 unnamed: +Magician of Faith, -Book of Moon
+- 529 unnamed: +Raigeki, -Sakuretsu Armor
+- 530 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 531 unnamed: +Call of the Haunted, -Dimensional Prison
+- 532 unnamed: +Call of the Haunted, -Shrink
+- 533 unnamed: +Snatch Steal, -Shrink
+- 534 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 535 unnamed: +Harpie's Feather Duster, -Sakuretsu Armor
+- 536 unnamed: +Raigeki, -Sakuretsu Armor
+- 537 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 538 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 539 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 540 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 541 unnamed: +Call of the Haunted, -Dimensional Prison
+- 542 unnamed: +Change of Heart, -Sakuretsu Armor
+- 543 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 544 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 545 unnamed: +Change of Heart, -Sakuretsu Armor
+- 546 unnamed: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 547 unnamed: +Pot of Greed, -Bottomless Trap Hole
+- 548 unnamed: +Graceful Charity, -Bottomless Trap Hole
+- 549 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 550 unnamed: +Ring of Destruction, -Sakuretsu Armor
+- 551 unnamed: +Harpie's Feather Duster, -Book of Moon
+- 552 unnamed: +Pot of Greed, -Dust Tornado
+- 553 unnamed: +Snatch Steal, -Dust Tornado
+- 554 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 555 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 556 unnamed: +Pot of Greed, -Book of Moon
+- 557 unnamed: +Harpie's Feather Duster, -Enemy Controller
+- 558 unnamed: +Raigeki, -Shrink
+- 559 unnamed: +Harpie's Feather Duster, -Sakuretsu Armor
+- 560 unnamed: +Change of Heart, -Sakuretsu Armor
+- 561 unnamed: +Call of the Haunted, -Dimensional Prison
+- 562 unnamed: +Raigeki, -Shrink
+- 563 unnamed: +Call of the Haunted, -Dimensional Prison
+- 564 unnamed: +Call of the Haunted, -Dimensional Prison
+- 565 unnamed: +Raigeki, -Sakuretsu Armor
+- 566 unnamed: +Change of Heart, -Creature Swap
+- 567 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 568 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 569 unnamed: +Change of Heart, -Bottomless Trap Hole
+- 570 unnamed: +Change of Heart, -Sakuretsu Armor
+- 571 unnamed: +Graceful Charity, -Dimensional Prison
+- 572 unnamed: +Graceful Charity, -Dimensional Prison
+- 573 unnamed: +Snatch Steal, -Dimensional Prison
+- 574 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 575 unnamed: +Raigeki, -Sakuretsu Armor
+- 576 unnamed: +Change of Heart, -Dimensional Prison
+- 577 unnamed: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 578 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 579 unnamed: +Chaos Sorcerer, -Enemy Controller
+- 580 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 581 unnamed: +Change of Heart, -Book of Moon
+- 582 unnamed: +Pot of Greed, -Shrink
+- 583 unnamed: +Graceful Charity, -Shrink
+- 584 unnamed: +Graceful Charity, -Shrink
+- 585 unnamed: +Call of the Haunted, -Sakuretsu Armor
+- 586 unnamed: +Breaker the Magical Warrior, -Bottomless Trap Hole
+- 587 unnamed: +Snatch Steal, -Creature Swap
+- 588 unnamed: +Call of the Haunted, -Creature Swap
+- 589 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 590 unnamed: +Harpie's Feather Duster, -Sakuretsu Armor
+- 591 unnamed: +Pot of Greed, -Dimensional Prison
+- 592 unnamed: +Snatch Steal, -Shrink
+- 593 unnamed: +Snatch Steal, -Shrink
+- 594 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 595 unnamed: +Pot of Greed, -Bottomless Trap Hole
+- 596 unnamed: +Graceful Charity, -Threatening Roar
+- 597 unnamed: +Pot of Greed, -Threatening Roar
+- 598 unnamed: +Graceful Charity, -Threatening Roar
+- 599 unnamed: +Raigeki, -Sakuretsu Armor
+- 600 unnamed: +Change of Heart, -Sakuretsu Armor
+- 601 unnamed: +Change of Heart, -Bottomless Trap Hole
+- 602 unnamed: +Raigeki, -Shrink
+- 603 unnamed: +Raigeki, -Shrink
+- 604 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 605 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 606 unnamed: +Pot of Greed, -Threatening Roar
+- 607 unnamed: +Pot of Greed, -Book of Moon
+- 608 unnamed: +Pot of Greed, -Magic Cylinder
+- 609 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 610 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 611 unnamed: +Call of the Haunted, -Bottomless Trap Hole
+- 612 unnamed: +Change of Heart, -Dimensional Prison
+- 613 unnamed: +Snatch Steal, -Dimensional Prison
+- 614 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 615 unnamed: +Ring of Destruction, -Sakuretsu Armor
+- 616 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 617 unnamed: +Snatch Steal, -Bottomless Trap Hole
+- 618 unnamed: +Harpie's Feather Duster, -Bottomless Trap Hole
+- 619 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 620 unnamed: +Pot of Greed, -Sakuretsu Armor
+- 621 unnamed: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 622 unnamed: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 623 unnamed: +Black Luster Soldier - Envoy of the Beginning, -Dimensional Prison
+- 624 unnamed: +Ring of Destruction, -Sakuretsu Armor
+- 625 unnamed: +Snatch Steal, -Sakuretsu Armor
+- 626 unnamed: +Pot of Greed, -Bottomless Trap Hole
+- 627 unnamed: +Pot of Greed, -Compulsory Evacuation Device
+- 628 unnamed: +Pot of Greed, -Solemn Judgment
+- 629 unnamed: +Change of Heart, -Sakuretsu Armor
+- 630 unnamed: +Graceful Charity, -Sakuretsu Armor
+- 631 unnamed: +Snatch Steal, -Dimensional Prison
+- 632 unnamed: +Harpie's Feather Duster, -Dimensional Prison
+- 633 unnamed: +Change of Heart, -Dimensional Prison
+- 634 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 635 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 636 unnamed: +Call of the Haunted, -Book of Moon
+- 637 unnamed: +Change of Heart, -Bottomless Trap Hole
+- 638 unnamed: +Snatch Steal, -Book of Moon
+- 639 unnamed: +Graceful Charity, -Bottomless Trap Hole
+- 640 unnamed: +Graceful Charity, -Bottomless Trap Hole
+- 641 unnamed: +Call of the Haunted, -Solemn Judgment
+- 642 unnamed: +Graceful Charity, -Solemn Judgment
+- 643 unnamed: +Change of Heart, -Solemn Judgment
+- 644 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 645 unnamed: +Graceful Charity, -Bottomless Trap Hole
+- 646 unnamed: +Chaos Sorcerer, -Chaos Necromancer
+- 647 unnamed: +Change of Heart, -Chaos Necromancer
+- 648 unnamed: +Change of Heart, -Chaos Necromancer
+- 649 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 650 unnamed: +Graceful Charity, -Bottomless Trap Hole
+- 651 unnamed: +Change of Heart, -Dimensional Prison
+- 652 unnamed: +Chaos Emperor Dragon - Envoy of the End, -Creature Swap
+- 653 unnamed: +Chaos Emperor Dragon - Envoy of the End, -Creature Swap
+- 654 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 655 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 656 unnamed: +Change of Heart, -Bottomless Trap Hole
+- 657 unnamed: +Snatch Steal, -Dimensional Prison
+- 658 unnamed: +Pot of Greed, -Dimensional Prison
+- 659 unnamed: +Witch of the Black Forest, -Bottomless Trap Hole
+- 660 unnamed: +Graceful Charity, -Bottomless Trap Hole
+
+Cyber-Stein was removed afterwards at the owner's request (AI pays 5000 LP badly); the four decks got: 012 Raigeki, 029 Change of Heart, 156 Pot of Greed, 168 Harpie's Feather Duster

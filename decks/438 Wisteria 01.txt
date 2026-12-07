@@ -40,7 +40,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+5835 Black Luster Soldier - Envoy of the Beginning
 4988 Dust Tornado
 
 [extra]  # 2 cards

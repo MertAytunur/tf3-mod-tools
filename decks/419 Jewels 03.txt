@@ -29,7 +29,7 @@
 4966 Premature Burial
 4803 Brain Control
 5162 Creature Swap
-5162 Creature Swap
+4898 Snatch Steal
 5430 Book of Life
 7248 Trade-In
 7248 Trade-In

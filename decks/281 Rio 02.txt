@@ -34,7 +34,7 @@
 5134 Gravity Bind
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
+4844 Pot of Greed
 4861 Solemn Judgment
 4861 Solemn Judgment
 7349 Dark Bribe

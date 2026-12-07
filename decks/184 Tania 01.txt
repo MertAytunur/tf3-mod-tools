@@ -31,7 +31,7 @@
 4842 Monster Reborn
 4966 Premature Burial
 5355 Shrink
-5355 Shrink
+4678 Harpie's Feather Duster
 5905 Smashing Ground
 4835 Fissure
 4803 Brain Control

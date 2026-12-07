@@ -24,7 +24,7 @@
 5663 Magical Merchant
 5663 Magical Merchant
 5827 Chaos Necromancer
-5827 Chaos Necromancer
+5833 Chaos Sorcerer
 4507 Man-Eater Bug
 4507 Man-Eater Bug
 4054 Sangan

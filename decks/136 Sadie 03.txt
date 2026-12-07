@@ -30,7 +30,7 @@
 5614 Wave-Motion Cannon
 4909 Mystical Space Typhoon
 5432 Book of Moon
-5432 Book of Moon
+4844 Pot of Greed
 5134 Gravity Bind
 5298 Nightmare Wheel
 5298 Nightmare Wheel

@@ -34,7 +34,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5162 Creature Swap
-5162 Creature Swap
+4860 Change of Heart
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole

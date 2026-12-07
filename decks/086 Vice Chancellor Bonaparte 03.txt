@@ -39,7 +39,7 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 5446 Trap Dustshoot
 5505 Enemy Controller
 

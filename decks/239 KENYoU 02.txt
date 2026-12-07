@@ -23,7 +23,7 @@
 6939 Card Trooper
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+4898 Snatch Steal
 6437 Shien's Spy
 6437 Shien's Spy
 5168 Mystic Box

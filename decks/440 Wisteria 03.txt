@@ -23,7 +23,7 @@
 5526 Spirit Reaper
 4054 Sangan
 5505 Enemy Controller
-5505 Enemy Controller
+4860 Change of Heart
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

@@ -31,7 +31,7 @@
 6398 Power Bond
 4966 Premature Burial
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5833 Chaos Sorcerer
 4887 Mirror Force
 4861 Solemn Judgment
 4861 Solemn Judgment

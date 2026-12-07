@@ -28,7 +28,7 @@
 5212 United We Stand
 5180 Happy Marriage
 5162 Creature Swap
-5162 Creature Swap
+4678 Harpie's Feather Duster
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial

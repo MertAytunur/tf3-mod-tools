@@ -30,7 +30,7 @@
 5905 Smashing Ground
 4835 Fissure
 5432 Book of Moon
-5432 Book of Moon
+4812 Graceful Charity
 7570 Allure of Darkness
 4667 Crush Card Virus
 4887 Mirror Force

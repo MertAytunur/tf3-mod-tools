@@ -39,7 +39,7 @@
 5544 Raigeki Break
 5544 Raigeki Break
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+5655 Breaker the Magical Warrior
 7534 Flamvell Magical
 7534 Flamvell Magical
 

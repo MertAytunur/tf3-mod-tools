@@ -30,7 +30,7 @@
 6231 Owner's Seal
 4354 Swords of Revealing Light
 5162 Creature Swap
-5162 Creature Swap
+5005 Ring of Destruction
 6054 Level Limit - Area B
 5905 Smashing Ground
 5682 Remove Brainwashing

@@ -36,7 +36,7 @@
 5620 Secret Barrel
 5620 Secret Barrel
 4956 Ceasefire
-5124 Magic Cylinder
+5005 Ring of Destruction
 5134 Gravity Bind
 4887 Mirror Force
 6448 Dimension Wall

@@ -23,7 +23,7 @@
 6130 Hammer Shot
 4909 Mystical Space Typhoon
 5355 Shrink
-5355 Shrink
+4812 Graceful Charity
 5432 Book of Moon
 5432 Book of Moon
 4963 Nobleman of Crossout

@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

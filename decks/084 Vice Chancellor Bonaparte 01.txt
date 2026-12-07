@@ -31,7 +31,7 @@
 4803 Brain Control
 5905 Smashing Ground
 5355 Shrink
-5355 Shrink
+4898 Snatch Steal
 5129 Limiter Removal
 5432 Book of Moon
 4887 Mirror Force

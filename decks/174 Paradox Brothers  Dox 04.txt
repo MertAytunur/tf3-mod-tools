@@ -37,7 +37,7 @@
 4354 Swords of Revealing Light
 5134 Gravity Bind
 4956 Ceasefire
-5124 Magic Cylinder
+5005 Ring of Destruction
 6448 Dimension Wall
 6448 Dimension Wall
 4865 Just Desserts

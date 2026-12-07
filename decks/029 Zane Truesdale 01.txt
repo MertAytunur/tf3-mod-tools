@@ -40,7 +40,7 @@
 5114 Torrential Tribute
 4667 Crush Card Virus
 4861 Solemn Judgment
-4861 Solemn Judgment
+4860 Change of Heart
 5400 Bottomless Trap Hole
 
 [extra]  # 10 cards

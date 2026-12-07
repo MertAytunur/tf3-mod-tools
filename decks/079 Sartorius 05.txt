@@ -39,7 +39,7 @@
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
-5217 Lightning Vortex
+5835 Black Luster Soldier - Envoy of the Beginning
 5114 Torrential Tribute
 4887 Mirror Force
 

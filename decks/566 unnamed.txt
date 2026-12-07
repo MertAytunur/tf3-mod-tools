@@ -24,7 +24,7 @@
 5526 Spirit Reaper
 5162 Creature Swap
 5162 Creature Swap
-5162 Creature Swap
+4860 Change of Heart
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn

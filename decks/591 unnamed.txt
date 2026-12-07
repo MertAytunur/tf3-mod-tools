@@ -40,7 +40,7 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4844 Pot of Greed
 4861 Solemn Judgment
 
 [extra]  # 3 cards

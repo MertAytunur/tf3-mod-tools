@@ -41,7 +41,7 @@
 5994 Draining Shield
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-7400 Dimensional Prison
+4812 Graceful Charity
 
 [extra]  # 3 cards
 5208 St. Joan

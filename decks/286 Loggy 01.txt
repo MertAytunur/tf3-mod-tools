@@ -41,7 +41,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
+5833 Chaos Sorcerer
 
 [extra]  # 0 cards
 

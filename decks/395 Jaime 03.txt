@@ -37,7 +37,7 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4989 Call of the Haunted
 7325 Cell Explosion Virus
 7325 Cell Explosion Virus
 4861 Solemn Judgment

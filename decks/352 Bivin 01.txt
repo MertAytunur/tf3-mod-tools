@@ -37,7 +37,7 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4812 Graceful Charity
 7400 Dimensional Prison
 5446 Trap Dustshoot
 7849 Plaguespreader Zombie

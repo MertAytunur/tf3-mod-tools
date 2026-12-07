@@ -93,7 +93,7 @@ def log_build(out):
         k = txt.find('\n## '); k = len(txt) if k < 0 else k + 1
         txt = txt[:k] + f'{day}\n\n' + txt[k:]
     e = txt.index('\n', txt.index(day)) + 1
-    txt = txt[:e] + f'\n- {datetime.datetime.now():%H:%M} rebuilt `TF3_mod.iso` from deck editor: {first}\n' + txt[e:]
+    txt = txt[:e] + f'\n- {datetime.datetime.now():%H:%M} rebuilt `TF3_mod_stable.iso` from deck editor: {first}\n' + txt[e:]
     open(p, 'w', encoding='utf-8').write(txt)
 
 class H(BaseHTTPRequestHandler):

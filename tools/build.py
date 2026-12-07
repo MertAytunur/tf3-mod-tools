@@ -1,17 +1,21 @@
 """Rebuild decks from ../decks/*.txt into BOOT.BIN and write a patched ISO copy.
-usage: python build.py [--no-iso]
-The original ISO is never modified; output is ../TF3_mod.iso"""
+usage: python build.py [--test] [--no-iso]
+  (default)  -> ../TF3_mod_stable.iso   black-and-white game icon; only changes confirmed working in play
+  --test     -> ../TF3_mod_test.iso     purple/amber game icon; stable changes + the experiments in TEST_FEATURES
+The original ISO is never modified. Both builds have the same game ID, so PPSSPP shares save data between them."""
 import sys, os, re, struct, shutil, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import cards, ehp, tfdeck, export_decks, packmod, tournament, isopatch
+import cards, ehp, tfdeck, export_decks, packmod, tournament, isopatch, isoicon
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r'D:\PSP\Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).iso'
-OUT_ISO = os.path.join(ROOT, 'TF3_mod.iso')
+TEST = '--test' in sys.argv
+OUT_ISO = os.path.join(ROOT, 'TF3_mod_test.iso' if TEST else 'TF3_mod_stable.iso')
+TEST_FEATURES = set()          # experiments built into the test ISO only, e.g. {'tournament'}
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
 EHP_OFF = export_decks.EHP_OFF
-ENABLE_TOURNAMENT = False      # story-script edits crashed in play (2026-12-07); off until the cause is found
+ENABLE_TOURNAMENT = TEST and 'tournament' in TEST_FEATURES      # story-script edits crashed in play (2026-12-07): never in the stable ISO
 
 def parse_txt(path, C, byname):
     secs = {'main': [], 'extra': [], 'side': []}
@@ -99,7 +103,7 @@ def main():
         print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
     if '--no-iso' in sys.argv: return
     if not os.path.exists(OUT_ISO):
-        print('copying original ISO (one time, ~1.7 GB)...')
+        print(f'copying original ISO to {os.path.basename(OUT_ISO)} (one time, ~1.7 GB)...')
         shutil.copyfile(ORIG_ISO, OUT_ISO)
     with open(OUT_ISO, 'r+b') as f:
         # the game boots EBOOT.BIN; replace the encrypted one with the (plain, modded) BOOT.BIN ELF, zero padded
@@ -112,6 +116,12 @@ def main():
                 if nm in mods and '/gmodule/' in parts[2]:
                     assert int(parts[1]) == len(mods[nm])
                     f.seek(int(parts[0]) * 2048); f.write(mods[nm]); print('patched', nm, 'in ISO')
+        # game icon / background recoloured so the two builds are easy to tell apart in PPSSPP
+        with open(ORIG_ISO, 'rb') as o:
+            for path in ('/PSP_GAME/ICON0.PNG', '/PSP_GAME/PIC1.PNG'):
+                _, lba, size = isopatch.find_record(o, path); o.seek(lba * 2048); png = o.read(size)
+                isopatch.replace_in_place(f, path, isoicon.duotone(png) if TEST else isoicon.black_and_white(png))
+        print('icon:', 'purple/amber (test build)' if TEST else 'black and white (stable build)')
         end_of_original = os.path.getsize(ORIG_ISO) // 2048
         if story is not None:
             old = isopatch.relocate(f, '/PSP_GAME/USRDIR/script/story_scr_b.ehp', story, end_of_original)

@@ -35,3 +35,11 @@ def restore(f, orig, path, orig_sectors):
     orig.seek(rec + 2); f.seek(rec + 2); f.write(orig.read(16))
     orig.seek(16 * SECT + 80); f.seek(16 * SECT + 80); f.write(orig.read(8))
     f.truncate(orig_sectors * SECT)
+
+def replace_in_place(f, path, data):
+    """Overwrite a file with data that fits in the sectors it already occupies; updates the size in its directory record."""
+    rec, lba, size = find_record(f, path)
+    room = (size + SECT - 1) // SECT * SECT
+    if len(data) > room: raise SystemExit(f'ISO: new {path} ({len(data)} bytes) does not fit in {room} bytes')
+    f.seek(lba * SECT); f.write(data + bytes(room - len(data)))
+    f.seek(rec + 10); f.write(struct.pack('<I', len(data)) + struct.pack('>I', len(data)))

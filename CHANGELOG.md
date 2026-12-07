@@ -13,6 +13,18 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### Two ISOs: stable (black-and-white icon) and test (purple/amber icon)
+- Owner asked for two ISOs that are easy to tell apart by their picture.
+- `python tools/build.py` -> `TF3_mod_stable.iso` (the former `TF3_mod.iso`, renamed): only changes confirmed working
+  in play. `python tools/build.py --test` -> `TF3_mod_test.iso`: the stable changes plus whatever experiments are
+  listed in `TEST_FEATURES` in `build.py` (currently none - the tournament script edits stay off until the crash is
+  understood, so today both ISOs have identical game content).
+- Game icon `ICON0.PNG` and background `PIC1.PNG` are recoloured inside each ISO by the new `tools/isoicon.py`
+  (pure-Python PNG codec): greyscale for stable, a deep-purple-to-amber duotone for test. The new files are smaller
+  than the originals and written in place (`isopatch.replace_in_place`, directory record size updated).
+- Both ISOs keep game ID ULES01183, so PPSSPP shares save data and save states between them.
+- The deck editor's "Build ISO" button builds the stable ISO. Both ISOs boot in PPSSPP.
+
 ### All tournament / story-script edits removed (ISO rebuilt)
 - Owner reported that the first rotation version crashed in play as well, and asked to go back to the state before
   any event editing.

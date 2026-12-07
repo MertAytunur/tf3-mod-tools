@@ -115,7 +115,7 @@
         <button id="btnImport" disabled>Import list</button>
         <button id="btnExport" disabled>Copy list</button>
         <button id="btnView" title="Switch between list and picture view">Gallery view</button>
-        <button id="btnBuild" title="Pack all saved decks into TF3_mod.iso">Build ISO</button>
+        <button id="btnBuild" title="Pack all saved decks into TF3_mod_stable.iso">Build ISO</button>
       </div>
       <div id="problems"></div>
     </div>
@@ -374,10 +374,10 @@ function doImport() {
 }
 $('btnBuild').onclick = async () => {
   if (dirty() && !confirm('You have unsaved changes that will NOT be included. Build anyway?')) return;
-  modal('<h1>Building TF3_mod.iso…</h1><div class="sub">Packing saved decks into the game.</div>');
+  modal('<h1>Building TF3_mod_stable.iso…</h1><div class="sub">Packing saved decks into the game.</div>');
   try { const j = await api('/api/build', {});
     modal(`<h1>${j.ok ? '✓ Build finished' : '✗ Build failed'}</h1><pre>${esc(j.output)}</pre>
-      <div class="sub">${j.ok ? 'Load D:\\PSP\\TF3_mod\\TF3_mod.iso in PPSSPP. Close the game in PPSSPP before building, or the file may be locked.' : 'Fix the problem above (decks marked with a red dot) and build again.'}</div>
+      <div class="sub">${j.ok ? 'Load D:\\PSP\\TF3_mod\\TF3_mod_stable.iso in PPSSPP. Close the game in PPSSPP before building, or the file may be locked.' : 'Fix the problem above (decks marked with a red dot) and build again.'}</div>
       <div class="toolbar"><span style="flex:1"></span><button onclick="closeModal()">Close</button></div>`);
   } catch (e) { modal(`<h1>✗ Build failed</h1><pre>${esc(e.message)}</pre><div class="toolbar"><span style="flex:1"></span><button onclick="closeModal()">Close</button></div>`); }
 };

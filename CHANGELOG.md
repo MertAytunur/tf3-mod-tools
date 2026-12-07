@@ -13,6 +13,12 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### `maxdeck` removed from the test ISO (owner changed their mind)
+- Owner: "do not make them go with only one deck please revert all of those changes". `maxdeck` is out of
+  `TEST_FEATURES`; the test ISO was rebuilt and both deck functions (rel_story 0x3178, BOOT 0x58C80) were verified
+  byte-identical to the original game. Duelists use the game's normal deck levels again in both ISOs.
+- The patch code stays in `build.py`, switched off. `halfprice` is still in the test ISO.
+
 ### Test ISO: duelist deck level forced to maximum (`maxdeck`, new implementation)
 - Owner clarified: the value shown as "Lv. x" on duelists, which follows the player's Duelist Level.
 - Found it: each field character has a runtime record (140 records x 92 bytes in `rel_story.prx`, looked up by

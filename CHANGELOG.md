@@ -13,7 +13,24 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
-### Tournament rotation, version 3 (test ISO only, not yet played)
+### Tournament rotation promoted to stable; test ISO gets 8 line-ups per tournament
+- Owner played version 3 in the test ISO: "yes it worked", and asked for both next steps.
+- **Stable ISO** now includes the rotation (`ENABLE_TOURNAMENT = True`): Slifer / Ra / Obelisk cycle through 3
+  line-ups, the Championship through 4. List: `changes/2026-12-07_tournament_lineups.md`. The story script in the
+  stable ISO is therefore now the rebuilt one (441,952 bytes, relocated to sector 875488).
+- **Test ISO** (`TEST_FEATURES = {'tournament_extra'}`): every tournament has 8 line-ups. The 5 extra dorm line-ups
+  (4 for the Championship) are generated from a fixed seed - 6 home-dorm students + 6 guests from any dorm for the
+  dorm tournaments, 3 story pairs + 3 side-character/professor pairs for the Championship, no two line-ups sharing
+  more than one pair - and are placed **first** in the rotation so they come up on the next visits.
+  List: `changes/2026-12-07_tournament_lineups_test.md`.
+- What the extras test: their duel events live in 301.4.40-99 and 301.5.40-99 (talk ids 4xx / 5xx), an area the
+  original game never uses for talk references; the proven line-ups stay in 301.3.43-99. Extra rotation flags
+  172, 173, 176-192. `story_scr_b.ehp` in the test ISO: 486,480 bytes, 224 events added.
+- `tools/tournament.py`: `build(test=False|True)`; `python tools/tournament.py [--test]` prints the line-ups.
+- Both ISOs boot. The extras have not been played. Shared-save note: the test ISO sets flags the stable ISO never
+  reads, which is harmless.
+
+### Tournament rotation, version 3 (first tested in the test ISO; confirmed working by the owner)
 - **Why versions 1 and 2 crashed.** Not the file size. An event that contains `c3ee` (load map) is executed twice: a
   "map setup" pass in which only opcodes 0xC3EE-0xC3FC run (it stops at the first other opcode), then the event is
   queued again and run normally with the setup flag already set. Both old versions put flag changes and a `c3da`

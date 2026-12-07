@@ -11,12 +11,12 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r'D:\PSP\Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).iso'
 TEST = '--test' in sys.argv
 OUT_ISO = os.path.join(ROOT, 'TF3_mod_test.iso' if TEST else 'TF3_mod_stable.iso')
-TEST_FEATURES = {'tournament'}     # experiments built into the test ISO only (also available: 'maxdeck')
+TEST_FEATURES = {'tournament_extra'}     # experiments built into the test ISO only (also available: 'maxdeck')
 FEATURE = lambda name: TEST and name in TEST_FEATURES
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
 EHP_OFF = export_decks.EHP_OFF
-ENABLE_TOURNAMENT = TEST and 'tournament' in TEST_FEATURES      # story-script edits crashed in play (2026-12-07): never in the stable ISO
+ENABLE_TOURNAMENT = True       # rotation v3 confirmed in play by the owner; the test ISO adds generated extra line-ups
 
 def parse_txt(path, C, byname):
     secs = {'main': [], 'extra': [], 'side': []}
@@ -120,7 +120,7 @@ def main():
     # Sunday tournament rotation: rebuilt story script (bigger than the original, relocated inside the ISO below)
     story = None
     if ENABLE_TOURNAMENT:
-        story, trep, tinfo = tournament.build()
+        story, trep, tinfo = tournament.build(test=FEATURE('tournament_extra'))
         open(os.path.join(ROOT, 'build', 'story_scr_b.ehp'), 'wb').write(story)
         print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
     if '--no-iso' in sys.argv: return

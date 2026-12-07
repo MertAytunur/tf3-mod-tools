@@ -1,25 +1,43 @@
-"""Sunday tournament rotation (version 1 - the build the owner confirmed working):
-Slifer Red / Ra Yellow / Obelisk Blue each cycle through three line-ups (A = original, B, C).
+"""Sunday tournament rotation, version 3.
 
-The story script has no random or calendar test, so the rotation is a counter kept in two unused script flags per
-tournament; it advances every time the tournament is entered. New pairs get their own duel events, 'beaten' flags and
-entries in the win handler, exactly like the original pairs. Returns rebuilt story_scr_b.ehp bytes (file grows).
-The 8-line-up / mixed-dorm / Championship attempt is kept in tournament_v2_wip.py (Slifer Red gave a black screen)."""
-import struct, os, sys, collections
+Why versions 1 and 2 crashed (see CHANGELOG): an event that contains c3ee (load map) is executed twice - a "map setup"
+pass that only runs opcodes 0xC3EE-0xC3FC, then a normal pass - and the event that is re-run is the one that was
+*queued*. Both old versions put flag logic and a jump inside the tournament event itself, so the second pass jumped to
+another line-up whose placement commands were then never executed; removing characters that were never placed crashed.
+
+Version 3 therefore leaves the tournament events (301.3.2-7) and the win handler (301.3.41) completely untouched and
+only edits the tournament MENU (301.3.1, no map load, runs once):
+
+    if flag[k] set:  clear flag[k]; set flag[k+1]; jump to line-up event k      (for each new line-up k)
+    set flag[1]; original jump to the original tournament event                 (state 0)
+
+c3da ends the current event at once, so exactly one branch runs. Every new line-up is a stand-alone event with the
+same structure as the original (so it gets its own setup pass), six duel events and its own win handler.
+State is "one-hot": at most one rotation flag per tournament is set."""
+import struct, os, sys, collections, json
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import ehp
 SRC = os.path.join(HERE, '..', 'extracted', 'PSP_GAME', 'USRDIR', 'script', 'story_scr_b.ehp')
-G, SUB = 301, 3
-TOURN = {   # tournament event n: (name, rotation flags, line-ups B and C as six pairs each)
-    2: ('Slifer Red', (9, 10), [[(63, 77), (67, 71), (69, 70), (61, 62), (64, 65), (66, 68)],
-                                [(72, 73), (74, 75), (76, 78), (63, 70), (67, 69), (71, 77)]]),
-    3: ('Ra Yellow', (11, 12), [[(79, 80), (81, 82), (83, 85), (84, 86), (87, 88), (89, 90)],
-                                [(79, 85), (80, 86), (81, 87), (82, 88), (83, 89), (84, 90)]]),
-    4: ('Obelisk Blue', (13, 14), [[(93, 96), (97, 98), (99, 100), (101, 102), (103, 107), (108, 109)],
-                                   [(112, 91), (92, 94), (95, 104), (105, 106), (110, 113), (111, 114)]]),
-}
-FIRST_PAIR_FLAG = 136          # script flags 136.. are unused by every script; 36 are needed
-FIRST_NEW_EVENT = 43           # 301.3.43..48 line-up events, 301.3.49..84 duel events
+G = 301
+# tournament event n: name, rotation flags (one per new line-up), new line-ups (six pairs each, field character ids)
+TOURN = collections.OrderedDict([
+    (2, ('Slifer Red', [55, 56], [
+        [(63, 77), (67, 71), (69, 70), (79, 80), (93, 96), (54, 55)],
+        [(61, 62), (64, 65), (72, 73), (85, 86), (97, 98), (116, 117)]])),
+    (3, ('Ra Yellow', [57, 58], [
+        [(79, 85), (80, 86), (81, 87), (66, 68), (99, 100), (56, 57)],
+        [(82, 88), (83, 89), (84, 90), (74, 75), (101, 102), (118, 119)]])),
+    (4, ('Obelisk Blue', [59, 61], [
+        [(93, 103), (96, 107), (108, 109), (112, 91), (76, 78), (81, 82)],
+        [(92, 94), (95, 104), (105, 106), (110, 113), (87, 88), (58, 59)]])),
+    (5, ('Championship', [62, 174, 175], [
+        [(5, 10), (8, 9), (12, 13), (34, 35), (22, 23), (37, 38)],
+        [(15, 18), (20, 7), (21, 31), (32, 33), (25, 36), (39, 42)],
+        [(2, 11), (4, 3), (16, 17), (41, 43), (44, 45), (30, 6)]])),
+])
+PAIR_FLAGS = [136, 137, 138, 139, 140, 141]     # 'beaten' flags shared by all new line-ups (only one is active at a time)
+DUEL_SLOTS = [(3, n) for n in range(43, 100)]   # talk ids are sub*100+n; sub 3 is what the original tournaments use
+MISC_SLOTS = [(6, n) for n in range(10, 100)]   # line-up and win-handler events, reached by explicit jumps
 CHAR_OPS = {0xc3f8, 0xc3f9, 0xc3fa, 0xc3fb, 0xc3f6, 0xc375, 0xc3c3}
 
 def load():
@@ -31,64 +49,88 @@ def load():
     events = [recs[idx[i]:(idx[i + 1] if i + 1 < len(idx) else len(recs))] for i in range(len(idx))]
     return files, events
 
+def names():
+    try: return {int(k): v['name'] for k, v in json.load(open(os.path.join(HERE, 'char_ids.json'), encoding='utf-8')).items()}
+    except Exception: return {}
+
 def build():
-    files, events = load()
+    files, events = load(); NM = names(); nm = lambda c: NM.get(c, str(c))
     pos = {tuple(e[0][1:4]): i for i, e in enumerate(events) if e[0][0] == 1}
-    ev = lambda n: events[pos[(G, SUB, n)]]
-    new_events = []; next_ev = FIRST_NEW_EVENT; next_flag = FIRST_PAIR_FLAG; handler_add = []; clear_add = []; report = []
-    lineup_ev = {}
-    for n in TOURN: lineup_ev[n] = [next_ev, next_ev + 1]; next_ev += 2
-    for n, (name, (r1, r2), lineups) in TOURN.items():
-        orig = [list(r) for r in ev(n)]
+    ev = lambda sub, n: [list(r) for r in events[pos[(G, sub, n)]]]
+    duel_slots = [s for s in DUEL_SLOTS if (G,) + s not in pos]; misc_slots = [s for s in MISC_SLOTS if (G,) + s not in pos]
+    header = lambda slot: [1, G, slot[0], slot[1], 0]
+    goto = lambda slot: [0xc3da, G, slot[0], slot[1], 0]
+    handler = ev(3, 41); k0 = next(i for i, r in enumerate(handler) if r[0] == 0xc367)
+    h_head, h_tail = handler[1:k0], handler[-3:]
+    assert [r[0] for r in h_tail] == [0xc3c0, 0xc3e4, 0]
+    new_events = []; report = []; chains = {}
+    for n, (name, flags, lineups) in TOURN.items():
+        assert len(flags) == len(lineups)
+        orig = ev(3, n)
+        assert orig[1][0] == 0xc3ee, 'tournament event must start with the map load'
         talk = collections.OrderedDict()
         for r in orig:
             if r[0] == 0xc3fb and r[1] != 19: talk.setdefault(r[3], []).append(r[1])
         assert len(talk) == 6 and all(len(v) == 2 for v in talk.values()), (n, talk)
-        duel_tpl = ev(list(talk)[0] - 300)                      # e.g. talk 309 -> duel event 301.3.9
+        duel_tpl = ev(3, list(talk)[0] - 300)
         assert [r[0] for r in duel_tpl] == [1, 0xc3aa, 0xc358, 0xc3c8, 0xc3c9, 0xc3ca, 0xc3d1, 0xc3d2, 0xc3d3, 0xc3d4, 0xc3d5, 0]
-        report.append(f'{name}: A (original) ' + ', '.join(f'{a}+{b}' for a, b in talk.values()))
-        for li, pairs in enumerate(lineups):
-            assert len({c for p in pairs for c in p}) == 12
-            cmap = {}; tmap = {}
-            for (t, (oa, ob)), (na, nb) in zip(talk.items(), pairs):
+        report.append(f'\n### {name}\n- 1 (original): ' + ', '.join(f'{nm(a)} + {nm(b)}' for a, b in talk.values()))
+        chain = []
+        for k, pairs in enumerate(lineups):
+            chars = [c for p in pairs for c in p]; assert len(set(chars)) == 12 and 19 not in chars, (name, k)
+            lslot, hslot = misc_slots.pop(0), misc_slots.pop(0); cmap = {}; tmap = {}; hblocks = []
+            for (t, (oa, ob)), (na, nb), flag in zip(talk.items(), pairs, PAIR_FLAGS):
                 cmap[oa] = na; cmap[ob] = nb
+                dslot = duel_slots.pop(0)
                 d = [list(r) for r in duel_tpl]
-                d[0][3] = next_ev; d[1][1] = next_flag; d[3][1] = na; d[4][1] = nb
-                new_events.append(d); tmap[t] = 300 + next_ev
-                handler_add += [[0xc367, next_flag, 1, 0, 0], [0xc3aa, next_flag, 2, 0, 0], [0xc3c3, na, 0, 0, 0], [0xc3c3, nb, 0, 0, 0], [0xc388, 0, 0, 0, 0]]
-                clear_add.append([0xc3aa, next_flag, 2, 0, 0])
-                next_ev += 1; next_flag += 1
-            e = [list(r) for r in orig]
-            e[0][3] = lineup_ev[n][li]
+                d[0] = header(dslot); d[1][1] = flag; d[3][1] = na; d[4][1] = nb
+                d[8] = [0xc3d3, G, hslot[0], hslot[1], 0]                 # win -> this line-up's own handler
+                new_events.append(d); tmap[t] = dslot[0] * 100 + dslot[1]
+                hblocks += [[0xc367, flag, 1, 0, 0], [0xc3aa, flag, 2, 0, 0], [0xc3c3, na, 0, 0, 0], [0xc3c3, nb, 0, 0, 0], [0xc388, 0, 0, 0, 0]]
+            new_events.append([header(hslot)] + [list(r) for r in h_head] + hblocks + [list(r) for r in h_tail])
+            e = [list(r) for r in orig]; e[0] = header(lslot)             # same structure as the original: header, c3ee, ...
             for r in e:
                 if r[0] in CHAR_OPS and r[1] in cmap: r[1] = cmap[r[1]]
                 if r[0] in (0xc3fb, 0xc3f6) and r[3] in tmap: r[3] = tmap[r[3]]
             new_events.append(e)
-            report.append(f'{name}: {"BC"[li]} ' + ', '.join(f'{a}+{b}' for a, b in pairs))
-        disp = [[0xc367, r1, 1, 0, 0], [0xc3aa, r1, 2, 0, 0], [0xc3aa, r2, 1, 0, 0], [0xc3da, G, SUB, lineup_ev[n][0], 0], [0xc388, 0, 0, 0, 0],
-                [0xc367, r2, 1, 0, 0], [0xc3aa, r2, 2, 0, 0], [0xc3da, G, SUB, lineup_ev[n][1], 0], [0xc388, 0, 0, 0, 0],
-                [0xc3aa, r1, 1, 0, 0]]
-        events[pos[(G, SUB, n)]] = [orig[0]] + disp + orig[1:]
-    assert next_ev - 1 <= 99 and next_flag - 1 <= 192
-    h = ev(41); assert [r[0] for r in h[-3:]] == [0xc3c0, 0xc3e4, 0]
-    events[pos[(G, SUB, 41)]] = h[:-3] + handler_add + h[-3:]
-    m = ev(1); k = max(i for i, r in enumerate(m) if r[0] == 0xc3aa and r[2] == 2 and r[1] == 53)
-    events[pos[(G, SUB, 1)]] = m[:k + 1] + clear_add + m[k + 1:]
-    at = pos[(G, SUB, 42)] + 1
-    new_events.sort(key=lambda e: e[0][3])
+            chain += [[0xc367, flags[k], 1, 0, 0], [0xc3aa, flags[k], 2, 0, 0]] + \
+                     ([[0xc3aa, flags[k + 1], 1, 0, 0]] if k + 1 < len(flags) else []) + [goto(lslot), [0xc388, 0, 0, 0, 0]]
+            report.append(f'- {k + 2}: ' + ', '.join(f'{nm(a)} + {nm(b)}' for a, b in pairs))
+        chains[n] = chain + [[0xc3aa, flags[0], 1, 0, 0]]                 # state 0: next visit shows the first new line-up
+    # menu: put each tournament's chain in front of its original jump(s)
+    m = ev(3, 1); out = []; done = collections.Counter()
+    for r in m:
+        if r[0] == 0xc3da and r[1] == G and r[2] == 3 and r[3] in (2, 3, 4): out += [list(x) for x in chains[r[3]]]; done[r[3]] += 1
+        if r[0] == 0xc375 and r[1] == 7 and r[2] == 1: out += [list(x) for x in chains[5]]; done[5] += 1     # Championship block starts here
+        out.append(r)
+    assert all(done[n] >= 1 for n in TOURN), done
+    k = max(i for i, r in enumerate(out) if r[0] == 0xc3aa and r[2] == 2 and r[1] == 53)
+    events[pos[(G, 3, 1)]] = out[:k + 1] + [[0xc3aa, f, 2, 0, 0] for f in PAIR_FLAGS] + out[k + 1:]
+    at = pos[(G, 3, 42)] + 1
+    new_events.sort(key=lambda e: (e[0][2], e[0][3]))
     events[at:at] = new_events
-    assert len({tuple(e[0][1:4]) for e in events}) == len(events)
-    out_B = bytearray(); idx = []; n = 0
+    keys = [tuple(e[0][1:4]) for e in events]; kset = set(keys); assert len(kset) == len(keys)
+    for e in new_events + [events[keys.index((G, 3, 1))]]:
+        for r in e:
+            if r[0] in (0xc3da, 0xc3d3, 0xc3d4, 0xc3d5): assert (r[1], r[2], r[3]) in kset, r
+            if r[0] in (0xc3fb, 0xc3f6): assert (r[2], r[3] // 100, r[3] % 100) in kset, r
+        assert e[-1][0] == 0
+    for n in (2, 3, 4, 5, 6, 7, 41, 42):                                  # originals must be untouched
+        assert events[keys.index((G, 3, n))] == load()[1][pos[(G, 3, n)]], n
+    out_B = bytearray(); idx = []; cnt = 0
     for e in events:
-        idx.append(n)
+        idx.append(cnt)
         for r in e: out_B += struct.pack('<5H', *r)
-        n += len(e)
+        cnt += len(e)
     new = {'EveB.bin': bytes(out_B), 'EveBI.bin': struct.pack(f'<{len(idx)}I', *idx)}
-    packed = ehp.pack([(nm, new.get(nm, data)) for nm, data in files])
-    return packed, report, dict(events=len(events), added_events=len(new_events), records=n, last_event=next_ev - 1, last_flag=next_flag - 1)
+    packed = ehp.pack([(fn, new.get(fn, data)) for fn, data in files])
+    return packed, report, dict(events=len(events), added_events=len(new_events), records=cnt, menu_patches=dict(done), duel_slots_left=len(duel_slots))
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     packed, report, info = build()
     print(info, '| file', os.path.getsize(SRC), '->', len(packed), 'bytes')
     print('\n'.join(report))
+    open(os.path.join(HERE, '..', 'changes', '2026-12-07_tournament_lineups.md'), 'w', encoding='utf-8').write(
+        '# Sunday tournament line-ups (test build)\n\nEach tournament shows its line-ups in order, advancing every time it is '
+        'entered, then starts again from the original.\n' + '\n'.join(report) + '\n')

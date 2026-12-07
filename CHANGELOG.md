@@ -13,6 +13,33 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### Tournament rotation, version 3 (test ISO only, not yet played)
+- **Why versions 1 and 2 crashed.** Not the file size. An event that contains `c3ee` (load map) is executed twice: a
+  "map setup" pass in which only opcodes 0xC3EE-0xC3FC run (it stops at the first other opcode), then the event is
+  queued again and run normally with the setup flag already set. Both old versions put flag changes and a `c3da`
+  jump inside the tournament event (301.3.2...). In version 1 the first pass set the rotation flag and built the
+  original line-up; the second pass then saw the flag, jumped to the next line-up's event, whose placement commands
+  were skipped because setup was already done, and its `c3c3` (remove character) commands hit characters that were
+  never placed -> memory fault. Version 2 failed the same way through its dispatcher chain (black screen).
+  The enlarged, relocated script itself loaded and ran fine in both (the menu was reached), so growth is not a problem.
+- **Version 3** (`tools/tournament.py`, rewritten; `tournament_v2_wip.py` deleted, history is in git):
+  tournament events 301.3.2-7 and the win handler 301.3.41 are left byte-identical. Only the tournament **menu**
+  (301.3.1, no map load, runs once) is edited: before each tournament's original jump there is a chain
+  `if flag[k]: clear flag[k]; set flag[k+1]; jump to line-up k` and finally `set flag[1]` + the original jump.
+  `c3da` ends the event immediately, so exactly one branch runs. Each new line-up is a stand-alone event with the
+  original's structure (header, `c3ee`, placements, partner exclusions), six duel events and its own win-handler event.
+- Line-ups this round (names from `tools/char_ids.json`; list in `changes/2026-12-07_tournament_lineups.md`):
+  Slifer, Ra and Obelisk get 2 new line-ups each (3 in rotation) mixing in students from the other dorms; the
+  Championship gets 3 new ones (4 in rotation) with story and side characters. Kept small on purpose so every duel
+  event fits in 301.3.43-99, the only event range whose talk references are proven; more can be added once this works.
+- Flags: rotation (one-hot) 55, 56 / 57, 58 / 59, 61 / 62, 174, 175; shared 'beaten' flags 136-141, cleared in the menu.
+  72 events added; `story_scr_b.ehp` 441,952 bytes, relocated to sector 875488 in the test ISO only.
+- Correction to an earlier note: character ids 47-53 (Wade, Georg, Hose, Dean, Lioside, Gillian, KENYoU) are the
+  **professors** - their script lines say so - not students. The original Championship pairs Bonaparte with Wade
+  and Dean with Georg.
+- Enabled through `TEST_FEATURES = {'tournament'}`: in `TF3_mod_test.iso` only. Stable ISO unchanged (original
+  script). Test ISO boots; a tournament has not been entered yet.
+
 ### Half-price packs promoted to the stable ISO
 - Owner: "keep half price and move it to stable". The halving is now unconditional in `build.py` (no longer a test
   feature); `TEST_FEATURES` is empty again, so the stable and test ISOs currently have identical game content.

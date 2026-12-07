@@ -1,43 +1,24 @@
-# Sunday tournament line-ups
+# Sunday tournament line-ups (test build)
 
-Each tournament cycles through these eight line-ups, advancing every time it is entered. Numbers are field character ids (61–78 Slifer, 79–90 Ra, 91–115 Obelisk students; 54–60 and 116–120 other students; 2–20 story characters; 21–53 side characters and professors).
+Each tournament shows its line-ups in order, advancing every time it is entered, then starts again from the original.
 
 ### Slifer Red
-- 1 (original): 61+78, 76+62, 75+64, 65+74, 73+66, 72+68
-- 2: 55+98, 71+120, 64+118, 65+63, 84+78, 66+80
-- 3: 78+77, 110+56, 95+67, 70+109, 120+74, 68+58
-- 4: 79+71, 64+117, 66+62, 57+103, 68+61, 60+111
-- 5: 117+75, 88+95, 76+73, 84+71, 70+54, 74+82
-- 6: 61+116, 90+73, 68+56, 75+114, 99+119, 65+64
-- 7: 76+70, 96+69, 102+56, 72+67, 80+101, 71+105
-- 8: 118+72, 69+70, 110+104, 67+103, 78+116, 68+89
+- 1 (original): Walter + Yan, Khadim + Hayden, Laurence + Zanny, Nathan + Hiro, Joshua + Alvaro, Sigthor + Tryston
+- 2: Rei + Shannon, Rio + Aite, Loggy + Kura, Faty + Craig, Mathew + Nova, Moses + Terence
+- 3: Walter + Hayden, Zanny + Nathan, Sigthor + Joshua, Deloge + Vyga, Rock + Dante, Bright + Yuma
 
 ### Ra Yellow
-- 1 (original): 79+90, 80+89, 81+88, 82+87, 83+84, 85+86
-- 2: 84+85, 79+67, 93+72, 87+63, 106+82, 81+94
-- 3: 85+86, 120+80, 67+89, 81+65, 101+57, 114+79
-- 4: 89+71, 55+90, 84+114, 69+120, 79+96, 80+83
-- 5: 76+86, 79+83, 90+80, 68+73, 117+93, 87+75
-- 6: 90+89, 83+79, 94+100, 57+95, 99+82, 103+85
-- 7: 108+58, 109+81, 84+100, 111+61, 87+79, 83+80
-- 8: 96+55, 90+79, 84+89, 98+82, 63+119, 86+113
+- 1 (original): Faty + Ray, Craig + Marcel, Pipin + Rune, Deron + Colin, Enzo + Swin, Deloge + Vyga
+- 2: Faty + Deloge, Craig + Vyga, Pipin + Colin, Alvaro + Tryston, Truly + Brown, Ivan + Giry
+- 3: Deron + Rune, Enzo + Marcel, Swin + Ray, Hiro + Laurence, Seydina + Woody, Cherry + Wisteria
 
 ### Obelisk Blue
-- 1 (original): 94+95, 92+104, 91+105, 110+111, 113+115, 106+114
-- 2: 97+93, 74+118, 70+114, 112+120, 110+84, 99+117
-- 3: 57+107, 113+110, 103+70, 91+83, 90+105, 80+79
-- 4: 100+75, 79+93, 102+82, 76+97, 98+66, 120+115
-- 5: 84+96, 58+80, 70+108, 93+103, 112+69, 114+79
-- 6: 73+63, 62+89, 93+115, 90+94, 102+104, 84+113
-- 7: 68+109, 96+88, 95+103, 54+66, 97+71, 114+86
-- 8: 108+69, 116+104, 95+67, 100+115, 73+79, 60+91
+- 1 (original): Corey + Simon, Pablo + Jaime, Bivin + Syun, Disa + Masha, Andrea + Yumi, Anca + Lily
+- 2: Mathew + Hide, Nova + Rie, Maki + Celia, Jewels + Bivin, Khadim + Yan, Pipin + Deron
+- 3: Pablo + Corey, Simon + Jaime, Syun + Anca, Disa + Andrea, Colin + Rune, Michael + Taku
 
 ### Championship
-- 1 (original): 2+17, 16+7, 11+4, 3+6, 14+47, 50+48
-- 2: 18+12, 20+15, 48+37, 34+35, 17+3, 39+41
-- 3: 38+47, 30+43, 34+35, 17+2, 6+14, 20+13
-- 4: 22+23, 25+43, 4+18, 17+6, 12+11, 21+47
-- 5: 39+50, 20+3, 14+4, 34+35, 16+18, 22+23
-- 6: 22+23, 7+6, 15+5, 38+34, 4+13, 25+53
-- 7: 14+15, 17+11, 47+44, 35+38, 25+39, 13+6
-- 8: 34+35, 32+50, 12+17, 45+43, 7+16, 9+8
+- 1 (original): Jaden Yuki + Axel Brodie, Jim Crocodile Cook + Alexis Rhodes, Jesse Andersen + Chazz Princeton, Syrus Truesdale + Blair Flannigan, Vice Chancellor Bonaparte + Wade, Dean + Georg
+- 2: Zane Truesdale + Aster Phoenix, Bastion Misawa + Tyranno Hassleberry, Sartorius + Sarina, Paradox Brothers • Para + Paradox Brothers • Dox, Jasmine + Mindy, Camula + Tania
+- 3: Adrian Gecko + Professor Thelonius Viper, Atticus Rhodes + Alexis Rhodes, Damon + The Gambler, Yasmin + Titan, Jinzo + Lyman Banner, Don Zaloog + Chumley Huffington
+- 4: Jaden Yuki + Jesse Andersen, Chazz Princeton + Syrus Truesdale, Jim Crocodile Cook + Axel Brodie, Kagemaru + Yubel, Trueman + Fujiwara, Fonda Fontaine + Blair Flannigan

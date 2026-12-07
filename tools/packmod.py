@@ -34,7 +34,7 @@ def code_refs(b, lo, hi, code_end):
                     break                                   # only the first use of the register is the address
     return hits
 
-def apply(buf, name, plan):
+def apply(buf, name, plan, half_price=False):
     b = bytearray(buf); master = MASTER[name]
     P0 = parse(b, master)
     # 1. merge Checkered Flag 1 into Checkered Flag 2
@@ -80,6 +80,10 @@ def apply(buf, name, plan):
         for o in (0xbda8 + OFF, 0xbdc4 + OFF):
             assert struct.unpack_from('<I', b, o)[0] == 0x10400004, hex(struct.unpack_from('<I', b, o)[0])
             struct.pack_into('<I', b, o, 0)
+    if half_price:                      # pack prices are a u16 at +4 of each 12-byte entry (all three copies)
+        for i in range(NPACK):
+            price = struct.unpack_from('<H', b, master + i * 12 + 4)[0]
+            struct.pack_into('<H', b, master + i * 12 + 4, price // 2)
     # verify
     P1 = parse(b, master); seen = collections.Counter()
     for i in range(NPACK):

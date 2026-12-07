@@ -13,6 +13,26 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### Test ISO only: everyone uses their top deck; pack prices halved
+- Owner asked for every character's deck level set to the maximum and all pack DP costs halved. Both are new and
+  unplayed, so they are `TEST_FEATURES` (`maxdeck`, `halfprice`) and only in `TF3_mod_test.iso`; the stable ISO is
+  unchanged. Move them out of `TEST_FEATURES` in `build.py` to promote them once confirmed.
+- `halfprice`: the `u16` price of all 48 packs is halved (rounded down) in all three copies of the pack table
+  (50 -> 25, 100 -> 50, 125 -> 62, 150 -> 75, 200 -> 100, 250 -> 125, 300 -> 150, 573 -> 286).
+- `maxdeck`: found the character deck table in `BOOT.BIN` at file 0x111F7C - 126 entries of
+  `u32 character id, first recipe, deck count, 0`, sorted by id - and its two accessors: 0x58C3C (deck count) and
+  0x58C80 `recipe(char, index)` = first + index, or -1 when the index is out of range. 0x58C80 is patched (8
+  instructions at 0x58CCC) to return first + count - 1 for every valid index, so whichever deck the game asks for,
+  it gets that character's last deck. The out-of-range -1 is kept in case callers probe for it.
+  This also covers the story-partner deck choice (0x58D2C, a 67-entry character/stage table) since it goes through
+  the same function. Assumption: "deck level" means a character's deck number (Jaden 01-10, most characters 01-04,
+  students 01-03) and the last one is the top level.
+- Side result: the deck table gives the **character id -> name mapping** that was missing for the tournament work
+  (2 Jaden, 3 Syrus, 4 Chazz, 5 Zane, 6 Blair, 7 Alexis, 8 Bastion, 9 Hassleberry, 10 Aster, 11 Jesse, ... 19 Crowler,
+  ... 46 Mimicry, 47 Wade ... 126 Sironos). Saved as `tools/char_ids.json`. Note that ids 47-53, which the earlier
+  tournament notes took for professors, are students (Wade, Georg, Hose, Dean, Lioside, Gillian, KENYoU).
+- Test ISO boots in PPSSPP; neither change has been checked in play.
+
 ### Two ISOs: stable (black-and-white icon) and test (purple/amber icon)
 - Owner asked for two ISOs that are easy to tell apart by their picture.
 - `python tools/build.py` -> `TF3_mod_stable.iso` (the former `TF3_mod.iso`, renamed): only changes confirmed working

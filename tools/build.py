@@ -11,7 +11,8 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r'D:\PSP\Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).iso'
 TEST = '--test' in sys.argv
 OUT_ISO = os.path.join(ROOT, 'TF3_mod_test.iso' if TEST else 'TF3_mod_stable.iso')
-TEST_FEATURES = set()          # experiments built into the test ISO only, e.g. {'tournament'}
+TEST_FEATURES = {'maxdeck', 'halfprice'}     # experiments built into the test ISO only (also available: 'tournament')
+FEATURE = lambda name: TEST and name in TEST_FEATURES
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
 EHP_OFF = export_decks.EHP_OFF
@@ -85,13 +86,30 @@ def main():
     for c in changed: print('  ', c)
     # pack contents (same edit in BOOT.BIN, rel_shop.prx, rel_story.prx) + shop "always on sale" patch
     plan = packmod.load_plan()
-    out, added, left = packmod.apply(bytes(boot), 'BOOT.BIN', plan); boot = bytearray(out)
+    half = FEATURE('halfprice')
+    out, added, left = packmod.apply(bytes(boot), 'BOOT.BIN', plan, half); boot = bytearray(out)
+    if half: print('packs: all prices halved')
+    if FEATURE('maxdeck'):
+        # BOOT 0x58C80 = recipe(char, deckIndex) -> first + deckIndex. Keep the range check (callers may probe for -1)
+        # but return the character's LAST deck (first + count - 1) for every valid index.
+        o = 0x58ccc + 0x54
+        old = struct.unpack_from('<8I', boot, o)
+        assert old == (0x8c430008, 0x0203182a, 0x54600004, 0x8c420004, 0x2402ffff, 0x10000002, 0x00000000, 0x00501021), [hex(x) for x in old]
+        struct.pack_into('<8I', boot, o, 0x8c430008,    # lw   v1, 8(v0)     deck count
+                                        0x0203202a,    # slt  a0, s0, v1    index in range?
+                                        0x8c450004,    # lw   a1, 4(v0)     first recipe
+                                        0x00a32821,    # addu a1, a1, v1
+                                        0x24a2ffff,    # addiu v0, a1, -1   last recipe of this character
+                                        0x50800002,    # beql a0, zero, +2  out of range ->
+                                        0x2402ffff,    # li   v0, -1          (only when the branch is taken)
+                                        0x00000000)    # nop
+        print('decks: every character always uses their highest-numbered deck')
     print(f'packs: {added} cards added to normal packs; {left} bytes of list space left')
     os.makedirs(os.path.join(ROOT, 'build'), exist_ok=True)
     mods = {}
     for name in ('rel_shop.prx', 'rel_story.prx'):
         src = open(os.path.join(ROOT, 'extracted', 'PSP_GAME', 'USRDIR', 'gmodule', name), 'rb').read()
-        mods[name] = packmod.apply(src, name, plan)[0]
+        mods[name] = packmod.apply(src, name, plan, half)[0]
         assert len(mods[name]) == len(src)
         open(os.path.join(ROOT, 'build', name), 'wb').write(mods[name])
     open(os.path.join(ROOT, 'build', 'BOOT.BIN'), 'wb').write(boot)

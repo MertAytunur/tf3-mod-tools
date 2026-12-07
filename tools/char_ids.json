@@ -1,0 +1,627 @@
+{
+"2": {
+"name": "Jaden Yuki",
+"first": 1,
+"count": 10
+},
+"3": {
+"name": "Syrus Truesdale",
+"first": 11,
+"count": 10
+},
+"4": {
+"name": "Chazz Princeton",
+"first": 21,
+"count": 8
+},
+"5": {
+"name": "Zane Truesdale",
+"first": 29,
+"count": 8
+},
+"6": {
+"name": "Blair Flannigan",
+"first": 37,
+"count": 8
+},
+"7": {
+"name": "Alexis Rhodes",
+"first": 45,
+"count": 8
+},
+"8": {
+"name": "Bastion Misawa",
+"first": 53,
+"count": 10
+},
+"9": {
+"name": "Tyranno Hassleberry",
+"first": 63,
+"count": 4
+},
+"10": {
+"name": "Aster Phoenix",
+"first": 67,
+"count": 4
+},
+"11": {
+"name": "Jesse Andersen",
+"first": 71,
+"count": 4
+},
+"12": {
+"name": "Sartorius",
+"first": 75,
+"count": 5
+},
+"13": {
+"name": "Sarina",
+"first": 80,
+"count": 4
+},
+"14": {
+"name": "Vice Chancellor Bonaparte",
+"first": 84,
+"count": 4
+},
+"15": {
+"name": "Adrian Gecko",
+"first": 88,
+"count": 4
+},
+"16": {
+"name": "Jim Crocodile Cook",
+"first": 92,
+"count": 5
+},
+"17": {
+"name": "Axel Brodie",
+"first": 97,
+"count": 4
+},
+"18": {
+"name": "Professor Thelonius Viper",
+"first": 101,
+"count": 4
+},
+"19": {
+"name": "Vellian Crowler",
+"first": 105,
+"count": 4
+},
+"20": {
+"name": "Atticus Rhodes",
+"first": 109,
+"count": 5
+},
+"21": {
+"name": "Damon",
+"first": 114,
+"count": 4
+},
+"22": {
+"name": "Jasmine",
+"first": 118,
+"count": 4
+},
+"23": {
+"name": "Mindy",
+"first": 122,
+"count": 4
+},
+"24": {
+"name": "Dark Magician Girl",
+"first": 126,
+"count": 4
+},
+"25": {
+"name": "Jinzo",
+"first": 130,
+"count": 4
+},
+"26": {
+"name": "Sadie",
+"first": 134,
+"count": 4
+},
+"27": {
+"name": "Dorothy",
+"first": 138,
+"count": 4
+},
+"28": {
+"name": "Slade Princeton",
+"first": 142,
+"count": 4
+},
+"29": {
+"name": "Jagger Princeton",
+"first": 146,
+"count": 4
+},
+"30": {
+"name": "Fonda Fontaine",
+"first": 150,
+"count": 4
+},
+"31": {
+"name": "The Gambler",
+"first": 154,
+"count": 4
+},
+"32": {
+"name": "Yasmin",
+"first": 158,
+"count": 4
+},
+"33": {
+"name": "Titan",
+"first": 162,
+"count": 5
+},
+"34": {
+"name": "Paradox Brothers • Para",
+"first": 167,
+"count": 4
+},
+"35": {
+"name": "Paradox Brothers • Dox",
+"first": 171,
+"count": 4
+},
+"36": {
+"name": "Lyman Banner",
+"first": 175,
+"count": 5
+},
+"37": {
+"name": "Camula",
+"first": 180,
+"count": 4
+},
+"38": {
+"name": "Tania",
+"first": 184,
+"count": 4
+},
+"39": {
+"name": "Don Zaloog",
+"first": 188,
+"count": 4
+},
+"40": {
+"name": "Abidos the Third",
+"first": 192,
+"count": 4
+},
+"41": {
+"name": "Kagemaru",
+"first": 196,
+"count": 5
+},
+"42": {
+"name": "Chumley Huffington",
+"first": 201,
+"count": 4
+},
+"43": {
+"name": "Yubel",
+"first": 205,
+"count": 4
+},
+"44": {
+"name": "Trueman",
+"first": 209,
+"count": 4
+},
+"45": {
+"name": "Fujiwara",
+"first": 213,
+"count": 4
+},
+"46": {
+"name": "Mimicry",
+"first": 217,
+"count": 3
+},
+"47": {
+"name": "Wade",
+"first": 220,
+"count": 3
+},
+"48": {
+"name": "Georg",
+"first": 223,
+"count": 3
+},
+"49": {
+"name": "Hose",
+"first": 226,
+"count": 3
+},
+"50": {
+"name": "Dean",
+"first": 229,
+"count": 3
+},
+"51": {
+"name": "Lioside",
+"first": 232,
+"count": 3
+},
+"52": {
+"name": "Gillian",
+"first": 235,
+"count": 3
+},
+"53": {
+"name": "KENYoU",
+"first": 238,
+"count": 3
+},
+"54": {
+"name": "Moses",
+"first": 241,
+"count": 3
+},
+"55": {
+"name": "Terence",
+"first": 244,
+"count": 3
+},
+"56": {
+"name": "Ivan",
+"first": 247,
+"count": 3
+},
+"57": {
+"name": "Giry",
+"first": 250,
+"count": 3
+},
+"58": {
+"name": "Michael",
+"first": 253,
+"count": 3
+},
+"59": {
+"name": "Taku",
+"first": 256,
+"count": 3
+},
+"60": {
+"name": "Bawnji",
+"first": 259,
+"count": 3
+},
+"61": {
+"name": "Walter",
+"first": 262,
+"count": 3
+},
+"62": {
+"name": "Hayden",
+"first": 265,
+"count": 3
+},
+"63": {
+"name": "Rei",
+"first": 268,
+"count": 3
+},
+"64": {
+"name": "Zanny",
+"first": 271,
+"count": 3
+},
+"65": {
+"name": "Nathan",
+"first": 274,
+"count": 3
+},
+"66": {
+"name": "Alvaro",
+"first": 277,
+"count": 3
+},
+"67": {
+"name": "Rio",
+"first": 280,
+"count": 3
+},
+"68": {
+"name": "Tryston",
+"first": 283,
+"count": 3
+},
+"69": {
+"name": "Loggy",
+"first": 286,
+"count": 3
+},
+"70": {
+"name": "Kura",
+"first": 289,
+"count": 3
+},
+"71": {
+"name": "Aite",
+"first": 292,
+"count": 3
+},
+"72": {
+"name": "Sigthor",
+"first": 295,
+"count": 3
+},
+"73": {
+"name": "Joshua",
+"first": 298,
+"count": 3
+},
+"74": {
+"name": "Hiro",
+"first": 301,
+"count": 3
+},
+"75": {
+"name": "Laurence",
+"first": 304,
+"count": 3
+},
+"76": {
+"name": "Khadim",
+"first": 307,
+"count": 3
+},
+"77": {
+"name": "Shannon",
+"first": 310,
+"count": 3
+},
+"78": {
+"name": "Yan",
+"first": 313,
+"count": 3
+},
+"79": {
+"name": "Faty",
+"first": 316,
+"count": 3
+},
+"80": {
+"name": "Craig",
+"first": 319,
+"count": 3
+},
+"81": {
+"name": "Pipin",
+"first": 322,
+"count": 3
+},
+"82": {
+"name": "Deron",
+"first": 325,
+"count": 3
+},
+"83": {
+"name": "Enzo",
+"first": 328,
+"count": 3
+},
+"84": {
+"name": "Swin",
+"first": 331,
+"count": 3
+},
+"85": {
+"name": "Deloge",
+"first": 334,
+"count": 3
+},
+"86": {
+"name": "Vyga",
+"first": 337,
+"count": 3
+},
+"87": {
+"name": "Colin",
+"first": 340,
+"count": 3
+},
+"88": {
+"name": "Rune",
+"first": 343,
+"count": 3
+},
+"89": {
+"name": "Marcel",
+"first": 346,
+"count": 3
+},
+"90": {
+"name": "Ray",
+"first": 349,
+"count": 3
+},
+"91": {
+"name": "Bivin",
+"first": 352,
+"count": 3
+},
+"92": {
+"name": "Pablo",
+"first": 355,
+"count": 3
+},
+"93": {
+"name": "Mathew",
+"first": 358,
+"count": 3
+},
+"94": {
+"name": "Corey",
+"first": 361,
+"count": 3
+},
+"95": {
+"name": "Simon",
+"first": 364,
+"count": 3
+},
+"96": {
+"name": "Nova",
+"first": 367,
+"count": 3
+},
+"97": {
+"name": "Rock",
+"first": 370,
+"count": 3
+},
+"98": {
+"name": "Dante",
+"first": 373,
+"count": 4
+},
+"99": {
+"name": "Truly",
+"first": 377,
+"count": 3
+},
+"100": {
+"name": "Brown",
+"first": 380,
+"count": 4
+},
+"101": {
+"name": "Seydina",
+"first": 384,
+"count": 3
+},
+"102": {
+"name": "Woody",
+"first": 387,
+"count": 3
+},
+"103": {
+"name": "Hide",
+"first": 390,
+"count": 3
+},
+"104": {
+"name": "Jaime",
+"first": 393,
+"count": 3
+},
+"105": {
+"name": "Syun",
+"first": 396,
+"count": 3
+},
+"106": {
+"name": "Anca",
+"first": 399,
+"count": 3
+},
+"107": {
+"name": "Rie",
+"first": 402,
+"count": 3
+},
+"108": {
+"name": "Maki",
+"first": 405,
+"count": 3
+},
+"109": {
+"name": "Celia",
+"first": 408,
+"count": 3
+},
+"110": {
+"name": "Disa",
+"first": 411,
+"count": 3
+},
+"111": {
+"name": "Masha",
+"first": 414,
+"count": 3
+},
+"112": {
+"name": "Jewels",
+"first": 417,
+"count": 3
+},
+"113": {
+"name": "Andrea",
+"first": 420,
+"count": 3
+},
+"114": {
+"name": "Lily",
+"first": 423,
+"count": 3
+},
+"115": {
+"name": "Yumi",
+"first": 426,
+"count": 3
+},
+"116": {
+"name": "Bright",
+"first": 429,
+"count": 3
+},
+"117": {
+"name": "Yuma",
+"first": 432,
+"count": 3
+},
+"118": {
+"name": "Cherry",
+"first": 435,
+"count": 3
+},
+"119": {
+"name": "Wisteria",
+"first": 438,
+"count": 3
+},
+"120": {
+"name": "Kami",
+"first": 441,
+"count": 3
+},
+"121": {
+"name": "Inoso",
+"first": 444,
+"count": 3
+},
+"122": {
+"name": "Emperor.Umiuma",
+"first": 447,
+"count": 3
+},
+"123": {
+"name": "Mokuma",
+"first": 450,
+"count": 3
+},
+"124": {
+"name": "Sanzyudai Yuki",
+"first": 453,
+"count": 3
+},
+"125": {
+"name": "Senjome",
+"first": 456,
+"count": 3
+},
+"126": {
+"name": "Sironos",
+"first": 459,
+"count": 3
+}
+}

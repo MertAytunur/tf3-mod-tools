@@ -11,6 +11,7 @@ OUT_ISO = os.path.join(ROOT, 'TF3_mod.iso')
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
 EHP_OFF = export_decks.EHP_OFF
+ENABLE_TOURNAMENT = False      # story-script edits crashed in play (2026-12-07); off until the cause is found
 
 def parse_txt(path, C, byname):
     secs = {'main': [], 'extra': [], 'side': []}
@@ -91,9 +92,11 @@ def main():
         open(os.path.join(ROOT, 'build', name), 'wb').write(mods[name])
     open(os.path.join(ROOT, 'build', 'BOOT.BIN'), 'wb').write(boot)
     # Sunday tournament rotation: rebuilt story script (bigger than the original, relocated inside the ISO below)
-    story, trep, tinfo = tournament.build()
-    open(os.path.join(ROOT, 'build', 'story_scr_b.ehp'), 'wb').write(story)
-    print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
+    story = None
+    if ENABLE_TOURNAMENT:
+        story, trep, tinfo = tournament.build()
+        open(os.path.join(ROOT, 'build', 'story_scr_b.ehp'), 'wb').write(story)
+        print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
     if '--no-iso' in sys.argv: return
     if not os.path.exists(OUT_ISO):
         print('copying original ISO (one time, ~1.7 GB)...')
@@ -110,8 +113,12 @@ def main():
                     assert int(parts[1]) == len(mods[nm])
                     f.seek(int(parts[0]) * 2048); f.write(mods[nm]); print('patched', nm, 'in ISO')
         end_of_original = os.path.getsize(ORIG_ISO) // 2048
-        old = isopatch.relocate(f, '/PSP_GAME/USRDIR/script/story_scr_b.ehp', story, end_of_original)
-        print(f'relocated story_scr_b.ehp to sector {end_of_original} (image now {old[2]} sectors)')
+        if story is not None:
+            old = isopatch.relocate(f, '/PSP_GAME/USRDIR/script/story_scr_b.ehp', story, end_of_original)
+            print(f'relocated story_scr_b.ehp to sector {end_of_original} (image now {old[2]} sectors)')
+        else:
+            isopatch.restore(f, open(ORIG_ISO, 'rb'), '/PSP_GAME/USRDIR/script/story_scr_b.ehp', end_of_original)
+            print('story_scr_b.ehp: original script, original position (tournament edits disabled)')
     print('wrote', OUT_ISO)
 if __name__ == '__main__':
     main()

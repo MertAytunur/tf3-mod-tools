@@ -27,3 +27,11 @@ def relocate(f, path, data, at_lba):
     f.seek(rec + 2); f.write(struct.pack('<I', at_lba) + struct.pack('>I', at_lba) + struct.pack('<I', len(data)) + struct.pack('>I', len(data)))
     f.seek(16 * SECT + 80); f.write(struct.pack('<I', end) + struct.pack('>I', end))
     return old_lba, old_size, end
+
+def restore(f, orig, path, orig_sectors):
+    """Undo relocate(): copy the file's original directory record and volume size back from the untouched ISO and cut
+    the image back to its original length. The original file data was never overwritten."""
+    rec, lba, size = find_record(orig, path)
+    orig.seek(rec + 2); f.seek(rec + 2); f.write(orig.read(16))
+    orig.seek(16 * SECT + 80); f.seek(16 * SECT + 80); f.write(orig.read(8))
+    f.truncate(orig_sectors * SECT)

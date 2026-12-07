@@ -13,6 +13,25 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 - 14:16 rebuilt `TF3_mod.iso` from deck editor: 626 deck(s) changed; archive uses 159024/162032 bytes
 
+### All tournament / story-script edits removed (ISO rebuilt)
+- Owner reported that the first rotation version crashed in play as well, and asked to go back to the state before
+  any event editing.
+- `build.py`: new switch `ENABLE_TOURNAMENT = False`. With it off the build no longer touches the story script and
+  `isopatch.restore()` puts the file's original directory record and the original volume size back and cuts the image
+  to its original length (the original script data was never overwritten).
+- Verified against the original ISO: same size (1,792,999,424 bytes), `story_scr_b.ehp` record and contents
+  identical to the original; the only differing sectors are the executable (EBOOT.BIN / BOOT.BIN) and
+  `rel_shop.prx` / `rel_story.prx` (deck, pack and shop edits). Decks edited since the backup are kept.
+- Rather than copying the backup ISO, the current state was rebuilt without the tournament step, so nothing else
+  was rolled back. `tools/tournament.py` (v1) and `tools/tournament_v2_wip.py` stay in the repo, unused.
+- Save games that visited a modded tournament keep a few unused script flags set (9-20, 136-171); the original
+  scripts never read them.
+- Owner's report on the first version's crash: "this time memory issue" (the 8-line-up version showed a black
+  screen instead). A memory fault points at the enlarged script not fitting where the game loads it (the file grew
+  from 420,912 to 434,224 / 485,840 bytes), rather than at the rotation logic.
+- Open question for a later attempt: both versions failed in play, so the cause is probably common to both - the
+  relocated/enlarged script file, the added events, or the jump out of 301.3.2 - not the 8-line-up logic.
+
 ### Reverted to the first tournament rotation; project put under git
 - Owner tested the 8-line-up build: **Slifer Red gave a black screen**. At the owner's request the ISO was rebuilt with
   the first rotation version (3 line-ups for Slifer / Ra / Obelisk, Championship original), which they had confirmed

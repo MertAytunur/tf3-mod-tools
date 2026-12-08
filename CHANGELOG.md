@@ -5,6 +5,12 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 ## 2026-12-09
 
+### Public GitHub repository
+- Owner asked for a public GitHub repo; chose the name `tf3-mod-tools` and to publish everything "but add a disclaimer"
+  (the repo includes `tools/card_text.json` and `tools/story_lines_e.json`, text decoded from the game).
+- New `README.md` with the disclaimer (unofficial, no game files included, game text belongs to Konami, removal on request)
+  and a short description. Remote `origin` = github.com/MertAytunur/tf3-mod-tools, branch `master` pushed.
+
 ### Forbidden-card allowance after one story promoted to stable
 - Owner: "works now move it to stable". Both patches (BOOT getter 0x51AB4, rel_story 0x1080) are now applied in both builds;
   `TEST_FEATURES` is empty.

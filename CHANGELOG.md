@@ -5,6 +5,28 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 ## 2026-12-09
 
+### Forbidden-card allowance after one story promoted to stable
+- Owner: "works now move it to stable". Both patches (BOOT getter 0x51AB4, rel_story 0x1080) are now applied in both builds;
+  `TEST_FEATURES` is empty.
+
+### Test build: forbidden-card allowance after one finished story
+- Owner: the game lets you play 1 forbidden card after finishing the story with 6 main characters; make it 1.
+- Found: save flag bit (BOOT setter 0x51A70 / getter 0x51AB4) set by `rel_story` once its count of finished stories
+  reaches 6 (`slti v0, s0, 6` at 0x1080). Test feature `forbidden1` changes the 6 to 1. Details in
+  `research/binary_notes.md` section 6. Test ISO rebuilt; not play-tested. Stable unchanged.
+- Owner: "doesnt seem to be working i have finished it with 3 people". Cause: the game only evaluates the unlock at the
+  moment a story is cleared, so a save with stories already finished never reaches the patched check. Added a second
+  patch (same test feature): BOOT getter 0x51AB4 also accepts the existing "at least one story finished" flag (bit 4 of
+  the same save byte), so such saves qualify at once. Test ISO rebuilt; not play-tested.
+
+### Binary documentation
+- Owner: "it is important we keep a good documentation of the binary please add that to your project rules".
+- New `research/binary_notes.md`: one reference for everything reverse-engineered so far (conventions, memory limit and
+  the save crash, save data and DP, decks and characters, cards, limit lists and the `.YGL` format, packs and shop, story
+  script and opcodes, duel result, open questions), each with its status.
+- New `CLAUDE.md` with the project rules: changelog, binary notes kept current in the same session, stable/test ISO policy,
+  story-ending-duel test for anything that grows a RAM-resident file, owner's decks, git.
+
 ### Crash when saving after a duel: 50 line-ups use too much memory
 - Owner: crash after finishing a duel, before the save sequence; PPSSPP crash screen shows thread `ehscript`, stack
   0883e16c / 0883e7d0 / 08840354 / 088412e8 (BOOT is loaded at 0x08804000 -> BOOT 0x3A14C, 0x3A78C, 0x3C1F0, 0x3D23C).

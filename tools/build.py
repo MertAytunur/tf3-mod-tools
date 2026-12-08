@@ -91,6 +91,24 @@ def main():
     out, added, left = packmod.apply(bytes(boot), 'BOOT.BIN', plan, half); boot = bytearray(out)
     if half: print('packs: all prices halved')
     print(f'packs: {added} cards added to normal packs; {left} bytes of list space left')
+    if True:                            # forbidden-card allowance after one story: confirmed in play, in both builds since 2026-12-09
+        # BOOT 0x51AB4 = "is one forbidden card allowed" (bit 0 of the unlock byte at save+0x20000-16151). The game only
+        # re-evaluates that bit at the moment a story is cleared, so an existing save would not benefit from the rel_story
+        # patch below. The getter now also accepts bit 4 ("at least one story finished") and returns 0/1.
+        # The jal stays in its slot (index 2) because the loader relocates that word; ra is kept in t9 (0x31DC4 is a leaf
+        # that only touches v0/v1).
+        o = 0x51ab4 + 0x54; old = struct.unpack_from('<11I', boot, o)
+        assert old == (0x27bdfff0, 0xafbf000c, 0x0c00c771, 0, 0x3c030002, 0x00431821, 0x9062c0e9, 0x8fbf000c, 0x30420001, 0x03e00008, 0x27bd0010), [hex(x) for x in old]
+        struct.pack_into('<11I', boot, o, 0x03e0c821,      # move t9, ra
+                                         0,
+                                         old[2],          # jal  0x31DC4 (save base)
+                                         0,
+                                         old[4], old[5], old[6],   # v0 = unlock byte
+                                         0x30420011,      # andi v0, v0, 0x11
+                                         0x03200008,      # jr   t9
+                                         0x0002102b,      # sltu v0, zero, v0
+                                         0)
+        print('forbidden-card allowance: also granted by the "one story finished" flag')
     os.makedirs(os.path.join(ROOT, 'build'), exist_ok=True)
     mods = {}
     for name in ('rel_shop.prx', 'rel_story.prx'):
@@ -115,6 +133,12 @@ def main():
                                           0x03e00008,     # jr   ra
                                           0x27bd0010)     # addiu sp, sp, 16
             mods[name] = bytes(m); print('decks: every duelist is at their top deck level')
+        if name == 'rel_story.prx':
+            # rel_story 0xF.. counts finished stories in s0; at 0x1080 "slti v0, s0, 6" gates the call that sets the
+            # "one forbidden card allowed" save flag (BOOT 0x51A70). 6 -> 1: one finished story is enough.
+            m = bytearray(mods[name]); o = 0x1080 + 0x54
+            assert struct.unpack_from('<I', m, o)[0] == 0x2a020006
+            struct.pack_into('<I', m, o, 0x2a020001); mods[name] = bytes(m); print('forbidden-card allowance: unlocked after 1 finished story')
         assert len(mods[name]) == len(src)
     name = 'rel_duel_mgr.prx'           # always written, so switching the feature off restores the original module
     m = bytearray(open(os.path.join(ROOT, 'extracted', 'PSP_GAME', 'USRDIR', 'gmodule', name), 'rb').read()); mods[name] = bytes(m)

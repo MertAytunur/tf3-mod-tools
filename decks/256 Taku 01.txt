@@ -18,7 +18,6 @@
 5059 Gearfried the Iron Knight
 5017 Command Knight
 5017 Command Knight
-5451 Gilford the Lightning
 5323 Exiled Force
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
@@ -42,6 +41,7 @@
 4866 Royal Decree
 7837 Chaos-End Master
 7837 Chaos-End Master
+5932 D.D. Assailant
 
 [extra]  # 10 cards
 6454 Alkana Knight Joker

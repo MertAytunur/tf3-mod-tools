@@ -3,7 +3,90 @@
 All changes to the mod (tools, decks, game files) are recorded here, newest first.
 Original ISO is never modified; output is `TF3_mod.iso`.
 
+## 2026-12-09
+
+### x2 duel DP promoted to stable
+- Owner tested the test build ("works ... move it stable"): the wallet goes up by twice the amount on the result screen.
+  `build.py` now applies the rel_duel_mgr patch in both ISOs whenever `DP_SHIFT` is non-zero (1 = x2); `TEST_FEATURES` is empty.
+
+- 00:48 custom banlist "Custom" saved from the banlist editor (107 entries): Happy Marriage: limited -> unlimited
+
+- 00:47 custom banlist "Custom" saved from the banlist editor (108 entries): Breaker the Magical Warrior: forbidden -> limited; Call of the Haunted: forbidden -> limited; Destiny Hero - Malicious: semi-limited -> unlimited; Light and Darkness Dragon: semi-limited -> unlimited; Mage Power: semi-limited -> unlimited; Magician of Faith: forbidden -> limited; Manticore of Darkness: semi-limited -> unlimited; Philosopher's Stone - Sabatier: forbidden -> unlimited; Thousand-Eyes Restrict: forbidden -> limited; Tsukuyomi: forbidden -> limited; Victory Dragon: forbidden -> unlimited
+
+### Test build: duel DP reward doubled
+- Owner: "how can we increase the dp gained from duels can you find it in the binary".
+- Found: BOOT 0x50BA0 = addDP(delta) (DP at save+0x10000-516, clamped 0..999,999,999; lifetime total at -512, only positive
+  deltas). The duel result is built in rel_duel_mgr 0x852C: four category totals at result+8..+20 are summed into s5,
+  20% / 70% deductions give s4, and both paths call addDP with `move a0, s4` (0x894C in a beql delay slot, 0x89DC).
+  Per-bonus values live in the duel engine's result block (+196 + 4*i, 83 bonuses; the screen caps each line at 999).
+- Patch (test feature `dp_boost` in `build.py`, `DP_SHIFT = 1`): those two instructions become `sll a0, s4, DP_SHIFT`, so the
+  credited amount is x2 (x4 / x8 with DP_SHIFT 2 / 3). The result screen still shows the unmultiplied number.
+  `rel_duel_mgr.prx` is now always written by the build (original bytes when the feature is off). Not play-tested.
+
+### Banlist editor
+- Owner confirmed the custom list shows up in game ("yes i see it perfect") and asked for an editor like the deck one.
+- New page `tools/banlist_editor.html`, served by the deck editor server at http://127.0.0.1:8733/banlist (link in the deck
+  editor toolbar; `Banlist Editor.bat` opens it directly). Three columns (Forbidden / Limited / Semi-Limited) with card art,
+  card pool with search (name or effect text), type / status filters, 0-1-2-3 buttons per card, drag and drop, hover preview,
+  "Load as starting point" from 2008/03 or any downloaded list in the save folder, Clear all, name field.
+  "Save & install" (Ctrl+S) writes `custom_banlist.txt` and the `.YGL` in the save folder and logs the changed cards here.
+- `ygl.py`: `write_txt()` and `install()` are now functions; `deck_editor.py`: `/banlist`, `GET/POST /api/banlist`.
+- The deck editor's own legality warnings still use the built-in 2008/03 list.
+- Owner: "2x dp should be ok for now" - `dp_boost` stays at x2, test build only.
+
+### Custom Forbidden/Limited list (third list in the in-game menu)
+- Owner: "can we also try to a do custom banlist in addtion to the existing two"; the two are the built-in 2008/03 list and
+  2008/09, which is a downloaded list file `YGTF000.YGL` in the PPSSPP save folder (`Documents/PPSSPP/PSP/SAVEDATA/ULES011830001`).
+- `.YGL` format decoded from BOOT (parser 0x494D8, verifier 0x496A8, scrambler 0x49850, LCG 0x498F4); full description in the
+  docstring of the new `tools/ygl.py` (show / make / install). The existing 2008/09 file decodes with all three checksums OK.
+- New `custom_banlist.txt` (card names under [Forbidden] / [Limited] / [Semi-Limited], starts as a copy of 2008/03, name
+  "Custom"); `python tools\ygl.py install` writes it to the save folder as the next free `YGTFnnn.YGL` (now `YGTF001.YGL`;
+  our files carry key 0x5446 so a re-install replaces our own file, never the game's). No ISO change. Not yet seen in game.
+
+### Limit list research
+- BOOT 0x31DF4 = reset to the built-in list: every card 3720..7993 set to 3, then the 114 pairs at file 0x74D0C applied with
+  setLimit (BOOT 0x526A4; limit = bits 0-1 of byte 2 of the card's save record), then the list name (text 5) stored at
+  save+0x16582 (BOOT 0x5260C). The active list therefore lives in the save. BOOT 0x31E70 = built-in limit of a card.
+- rel_limitlist 0x1E28 = applyList(n): 0 = built-in; n >= 1 = entry n of a heap table (pointer at vaddr 0xAB2C, 264 bytes per
+  entry: name, u16 count at +256, pointer to (id, limit) pairs at +260). The table is filled by BOOT 0x48A30 (count) and
+  0x48BBC (contents), a state machine reading from the block at [0x5B0000-540] - looks like downloaded lists.
+
 ## 2026-12-08
+
+- 22:50 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161936/162032 bytes
+
+### 50-line-up tournament rotation promoted to stable
+- Owner: "move it to main". `build.py` now builds the 50-line-up rotation into both ISOs (`TEST_FEATURES` is empty; the old 3-4
+  line-up rotation is still available as test feature `tournament_small` / `tournament.py --small`).
+- Line-up list: `changes/2026-12-08_tournament_lineups_50.md` (replaces `2026-12-07_tournament_lineups_test.md`).
+
+### Test build: 50 line-ups per tournament
+- Owner: "can we do 50 rotations". `tools/tournament.py` test mode now builds the original + 49 line-ups for each of the four
+  tournaments (3-4 hand-made ones first, then seeded random ones). Stable build is unchanged (3-4 line-ups, one-hot flags).
+- There are not enough free script flags for one flag per line-up, so the test build keeps the rotation state as a 6-bit binary
+  counter per tournament (`BIT_FLAGS`: Slifer 55,56,172,173,176,177; Ra 57,58,178-181; Obelisk 59,61,182-185; Championship
+  62,174,175,186-188) and the menu 301.3.1 tests it with nested `c367 flag,1` / `c367 flag,2` blocks (the original script nests
+  c367 as well). States 50-63 (possible with an old save) behave like state 1. Simulated off-line: every menu site gives 50
+  distinct events, cycles, and every one of the 64 start states is handled.
+- New duel events use 301.4/5.40-99 and 301.20-33.1-99; line-up and handler events 301.6.10-99 and 301.40-44.1-99.
+- Cost: 1,568 events added, menu event is 4,806 records, `story_scr_b.ehp` grows from 420,912 to 902,016 bytes. NOT play-tested;
+  the size is the main risk.
+
+- 21:08 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161936/162032 bytes
+
+- 21:08 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161936/162032 bytes
+
+- 20:58 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161936/162032 bytes
+
+- 01:25 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
+
+- 01:24 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
+
+- 01:24 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
+
+- 01:21 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
+
+- 00:33 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
 
 ### Cyber-Stein removed from NPC decks
 - Owner: "cyberstein is tough lets not use it". Rule dropped from `tools/add_forbidden.py`; the four decks that had it got another forbidden card instead: 012 Syrus Truesdale 02 -> Raigeki, 029 Zane Truesdale 01 -> Change of Heart, 156 The Gambler 03 -> Pot of Greed, 168 Paradox Brothers  Para 02 -> Harpie's Feather Duster. Both ISOs rebuilt.
@@ -26,6 +109,44 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 - 00:24 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161904/162032 bytes
 
 ### Deck edits (deck editor)
+- 22:50 deck 309 Khadim 03 (40/0/0) — main: -3 United Resistance, -3 People Running About, -3 Oppressed People, -3 Enchanting Fitting Room, -3 Double Summon, -2 Dark Factory of Mass Production, -3 Huge Revolution, -1 Ultimate Offering, -2 Birthright, -1 Backup Soldier, +2 Messenger of Peace, +1 Nightmare Wheel, +2 Threatening Roar, +3 Negate Attack, +3 Final Countdown, +3 The Dark Door, +3 Scrap-Iron Scarecrow, +3 Waboku, +3 Dimensional Prison, +1 Bottomless Trap Hole
+- 22:47 deck 308 Khadim 02 (40/0/0) — main: -3 United Resistance, -3 People Running About, -3 Oppressed People, -3 Double Summon, -2 Dark Factory of Mass Production, -3 Huge Revolution, -1 Ultimate Offering, -1 Backup Soldier, +1 Dark Room of Nightmare, +1 Wave-Motion Cannon, +1 Messenger of Peace, +3 Dark Snake Syndrome, +3 Burning Land, +3 Mask of Dispel, +3 Dimension Wall, +3 Dimensional Prison, +1 Bottomless Trap Hole
+- 22:46 deck 307 Khadim 01 (40/0/0) — main: -3 United Resistance, -3 People Running About, -3 Oppressed People, -3 Double Summon, -2 Dark Factory of Mass Production, -1 Upstart Goblin, -3 Huge Revolution, -1 Ultimate Offering, -2 Royal Oppression, -1 Backup Soldier, +1 Messenger of Peace, +1 Chain Strike, +3 Des Koala, +3 Dimension Wall, +3 Giant Germ, +1 Gorz the Emissary of Darkness, +3 Dark Snake Syndrome, +3 Dark Room of Nightmare, +3 Wave-Motion Cannon, +1 Burning Land
+- 21:07 deck 257 Taku 02 (40/3/0) — main: -2 Gearfried the Swordmaster, -3 Release Restraint, +3 Hayabusa Knight, +2 Mataza the Zapper
+- 21:07 deck 256 Taku 01 (40/10/0) — main: -1 Gilford the Lightning, +1 D.D. Assailant
+- 21:06 deck 244 Terence 01 (40/0/0) — main: -2 Lycanthrope, -2 Cú Chulainn the Awakened, -2 Sonic Duck, -1 Synthesis Spell, -2 Emblem of the Awakening, -3 Heart of the Underdog, -1 Dark Factory of Mass Production, -2 Justi-Break, -1 Birthright, +3 Demise, King of Armageddon, +3 Manju of the Ten Thousand Hands, +3 Sonic Bird, +3 Senju of the Thousand Hands, +3 Contract with the Abyss, +1 Megamorph
+- 21:04 deck 242 Moses 02 (40/3/0) — main: -1 Fusion Recovery, +1 Pot of Avarice
+- 21:03 deck 239 KENYoU 02 (40/0/0) — main: -2 Karate Man, -2 Injection Fairy Lily, -2 Griggle, -2 Ameba, -2 Mushroom Man #2, -1 Card Trooper, -1 Snatch Steal, -2 Shien's Spy, -1 Mystic Box, -1 Book of Moon, +1 Mother Grizzly, +1 Spirit Reaper, +1 Marshmallon, +1 Raigeki, +1 Solemn Judgment, +1 Mobius the Frost Monarch, +1 Raiza the Storm Monarch, +1 Granmarg the Rock Monarch, +3 Caius the Shadow Monarch, +1 Treeborn Frog, +2 Cyber Dragon, +2 Pot of Avarice
+- 21:03 deck 238 KENYoU 01 (40/0/0) — main: -3 Ameba, -2 Griggle, -2 Mushroom Man #2, -3 Shien's Spy, -2 Mystic Box, +1 Creature Swap, +1 Mobius the Frost Monarch, +1 Raiza the Storm Monarch, +2 Granmarg the Rock Monarch, +2 Caius the Shadow Monarch, +1 Treeborn Frog, +2 Cyber Dragon, +1 Fissure, +1 Pot of Avarice
+- 21:00 deck 228 Hose 03 (40/1/0) — main: -1 Majestic Mech - Goryu, -2 Kaiser Sea Horse, -1 Goblin Elite Attack Force, +1 Elemental Hero Stratos, +3 Elemental Hero Neos Alius
+- 20:59 deck 227 Hose 02 (40/1/0) — main: -1 Dekoichi the Battlechanted Locomotive, +1 Gravekeeper's Spy
+- 20:57 deck 140 Dorothy 03 (40/2/0) — main: -3 Granadora, -1 The Immortal of Thunder, +1 Banisher of the Radiance, +1 Dimension Fusion, +2 Gren Maju Da Eiza
+- 20:56 deck 138 Dorothy 01 (40/15/0) — main: -1 Battle Tuned, +1 Dimensional Prison
+- 20:55 deck 133 Jinzo 04 (40/15/0) — main: -1 Krebons, -2 Psychic Commander, -3 Psychic Snail, -3 Telekinetic Shocker, -1 Storm Caller, -1 Doctor Cranium, -1 Psychic Overload, +1 Mind Control, +1 Dimensional Prison, +1 Jinzo, +1 Treeborn Frog, +1 Caius the Shadow Monarch, +1 Raiza the Storm Monarch, +2 Soul Exchange, +2 Armageddon Knight, +2 Plaguespreader Zombie
+- 20:53 deck 132 Jinzo 03 (40/6/0) — extra: +2 Chimeratech Overdragon, +2 Chimeratech Fortress Dragon
+- 20:52 deck 131 Jinzo 02 (40/0/0) — main: -2 Sword of Dark Rites, +1 Doomcaliber Knight, +1 Lightning Vortex
+- 20:52 deck 128 Dark Magician Girl 03 (40/0/0) — main: -2 Magician's Valkyria, -2 Magical Dimension, -1 Dedication through Light and Darkness, -1 Dark Magic Attack, -1 Secret Village of the Spellcasters, -2 Magician's Circle, +1 Caius the Shadow Monarch, +1 Mobius the Frost Monarch, +1 Raiza the Storm Monarch, +1 Gemini Elf, +1 Mask of Darkness, +1 Apprentice Magician, +1 Treeborn Frog, +1 Bottomless Trap Hole, +1 Solemn Judgment
+- 20:50 deck 127 Dark Magician Girl 02 (40/9/0) — main: -2 Sage's Stone, -2 Magical Dimension, -3 Magician's Circle, +1 Bottomless Trap Hole, +1 Solemn Judgment, +1 Treeborn Frog, +2 Soul Exchange, +1 Raiza the Storm Monarch, +1 Caius the Shadow Monarch
+- 20:50 deck 126 Dark Magician Girl 01 (40/3/0) — main: -1 King of the Swamp, -1 Emblem of Dragon Destroyer, -2 Magical Dimension, -2 Magician's Circle, +1 Apprentice Magician, +2 Old Vindictive Magician, +1 Bottomless Trap Hole, +1 Fissure, +1 Treeborn Frog
+- 20:48 deck 124 Mindy 03 (40/15/0) — main: -3 Catnipped Kitty, +1 Secret Barrel, +1 Just Desserts, +1 X-Saber Airbellum; extra: +2 Ally of Justice - Catastor, +2 Black Rose Dragon, +1 Brionac, Dragon of the Ice Barrier, +1 Colossal Fighter, +2 Flamvell Urquizas, +1 Gaia Knight, the Force of Earth, +2 Stardust Dragon, +2 Goyo Guardian, +1 Red Dragon Archfiend, +1 Mist Wurm
+- 20:45 deck 011 Syrus Truesdale 01 (40/12/0) — main: -1 Kiteroid, +1 Gold Sarcophagus
+- 01:23 deck 199 Kagemaru 04 (40/0/0) — main: -1 Bottomless Trap Hole, +1 Dandylion
+- 01:20 deck 386 Seydina 03 (40/2/0) — main: -1 The Creator, -2 The Creator Incarnate, -2 Herald of Creation, +1 Thunder King Rai-Oh, +1 Elemental Hero Stratos, +3 Elemental Hero Neos Alius
+- 01:19 deck 389 Woody 03 (40/0/0) — main: -2 Pitch-Black Warwolf, +2 Skill Drain
+- 01:19 deck 395 Jaime 03 (40/1/0) — main: -1 Freed the Brave Wanderer, -2 Honest, +3 Offering to the Snake Deity
+- 01:18 deck 393 Jaime 01 (40/0/0) — main: -2 Honest, +2 Offering to the Snake Deity
+- 01:18 deck 394 Jaime 02 (40/0/0) — main: -2 Honest, +2 Offering to the Snake Deity
+- 01:17 deck 393 Jaime 01 (40/0/0) — main: -2 Otherworld - The "A" Zone, +2 Honest
+- 01:17 deck 394 Jaime 02 (40/0/0) — main: -2 Otherworld - The "A" Zone, +2 Honest
+- 01:16 deck 395 Jaime 03 (40/1/0) — main: -3 Otherworld - The "A" Zone, +1 Freed the Brave Wanderer, +2 Honest
+- 00:33 deck 009 Jaden Yuki 09 (40/15/0) — main: -1 Evil Hero Infernal Prodigy, +1 Illusion Gate
+- 00:33 deck 008 Jaden Yuki 08 (40/15/0) — main: -1 Hero Signal, +1 Harpie's Feather Duster
+- 00:32 deck 007 Jaden Yuki 07 (40/15/0) — main: -1 Fusion Recovery, -1 De-Fusion, +1 Raigeki, +1 Future Fusion
+- 00:32 deck 006 Jaden Yuki 06 (40/9/0) — main: -1 Winged Kuriboh LV10, -1 Card Ejector, -1 Card Blocker, -1 Miracle Flipper, -2 Winged Kuriboh, -1 The Flute of Summoning Kuriboh, -1 Transcendent Wings, -1 The Rival's Name, -1 Berserker Crush, +1 Future Fusion, +1 Gold Sarcophagus, +1 Pot of Greed, +1 Pot of Avarice, +3 Elemental Hero Neos Alius, +1 Neo-Spacian Grand Mole, +1 Elemental Hero Neos, +1 Elemental Hero Prisma; extra: +3 Rainbow Neos
+- 00:29 deck 005 Jaden Yuki 05 (40/15/0) — main: -1 A Hero Emerges, +1 Harpie's Feather Duster
+- 00:29 deck 004 Jaden Yuki 04 (40/3/0) — main: -1 Sakuretsu Armor, +1 Pot of Greed
+- 00:29 deck 011 Syrus Truesdale 01 (40/12/0) — main: -1 Stealthroid, +1 Pot of Greed
+- 00:28 deck 010 Jaden Yuki 10 (40/9/0) — main: -1 Soul Exchange, +1 Illusion Gate
 - 00:23 deck 003 Jaden Yuki 03 (40/3/0) — main: -1 Wrath of Neos, +1 Delinquent Duo
 - 00:23 deck 002 Jaden Yuki 02 (40/3/0) — main: -1 Neo-Spacian Grand Mole, +1 Snatch Steal
 - 00:22 deck 001 Jaden Yuki 01 (40/15/0) — main: -1 Miracle Fusion, +1 Raigeki

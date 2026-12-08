@@ -4,20 +4,9 @@
 [main]  # 40 cards
 7716 Krebons
 7716 Krebons
-7716 Krebons
-7718 Psychic Commander
-7718 Psychic Commander
 7718 Psychic Commander
 7714 Mind Master
-7719 Psychic Snail
-7719 Psychic Snail
-7719 Psychic Snail
-7720 Telekinetic Shocker
-7720 Telekinetic Shocker
-7720 Telekinetic Shocker
 5719 D.D. Warrior Lady
-7890 Storm Caller
-7715 Doctor Cranium
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
@@ -41,7 +30,18 @@
 4678 Harpie's Feather Duster
 4861 Solemn Judgment
 4861 Solemn Judgment
-7789 Psychic Overload
+7400 Dimensional Prison
+4817 Mind Control
+4758 Jinzo
+6603 Treeborn Frog
+7516 Caius the Shadow Monarch
+7117 Raiza the Storm Monarch
+5099 Soul Exchange
+5099 Soul Exchange
+7423 Armageddon Knight
+7423 Armageddon Knight
+7849 Plaguespreader Zombie
+7849 Plaguespreader Zombie
 
 [extra]  # 15 cards
 7738 Thought Ruler Archfiend

@@ -26,7 +26,6 @@
 6672 E - Emergency Call
 4891 Heavy Storm
 5099 Soul Exchange
-5099 Soul Exchange
 4909 Mystical Space Typhoon
 5906 Dimension Fusion
 4842 Monster Reborn
@@ -42,6 +41,7 @@
 4988 Dust Tornado
 4988 Dust Tornado
 4887 Mirror Force
+5181 Illusion Gate
 
 [extra]  # 9 cards
 7261 Evil Hero Dark Gaia

@@ -2,10 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-6991 Lycanthrope
-6991 Lycanthrope
-6992 Cú Chulainn the Awakened
-6992 Cú Chulainn the Awakened
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
@@ -20,16 +16,7 @@
 7365 Gladiator Beast Andal
 5704 Nin-Ken Dog
 5704 Nin-Ken Dog
-5643 Sonic Duck
-5643 Sonic Duck
 6996 Advanced Ritual Art
-6997 Synthesis Spell
-6998 Emblem of the Awakening
-6998 Emblem of the Awakening
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-5837 Heart of the Underdog
-6129 Dark Factory of Mass Production
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4891 Heavy Storm
@@ -37,11 +24,24 @@
 4803 Brain Control
 4887 Mirror Force
 5114 Torrential Tribute
-6912 Justi-Break
-6912 Justi-Break
-7013 Birthright
 5400 Bottomless Trap Hole
 4844 Pot of Greed
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+5784 Contract with the Abyss
+5784 Contract with the Abyss
+4663 Megamorph
+5784 Contract with the Abyss
 
 [extra]  # 0 cards
 

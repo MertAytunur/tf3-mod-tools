@@ -2,19 +2,12 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-4490 Ameba
-4490 Ameba
-4490 Ameba
 4926 Mother Grizzly
 4926 Mother Grizzly
 4926 Mother Grizzly
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-4553 Griggle
-4553 Griggle
-4559 Mushroom Man #2
-4559 Mushroom Man #2
 4054 Sangan
 5526 Spirit Reaper
 6000 Marshmallon
@@ -23,11 +16,6 @@
 5162 Creature Swap
 5162 Creature Swap
 4343 Raigeki
-6437 Shien's Spy
-6437 Shien's Spy
-6437 Shien's Spy
-5168 Mystic Box
-5168 Mystic Box
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +30,18 @@
 7400 Dimensional Prison
 4861 Solemn Judgment
 4861 Solemn Judgment
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+6239 Granmarg the Rock Monarch
+7516 Caius the Shadow Monarch
+6603 Treeborn Frog
+6390 Cyber Dragon
+6390 Cyber Dragon
+4835 Fissure
+6511 Pot of Avarice
+5162 Creature Swap
+7516 Caius the Shadow Monarch
+6239 Granmarg the Rock Monarch
 
 [extra]  # 0 cards
 

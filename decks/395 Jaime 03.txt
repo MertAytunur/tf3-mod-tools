@@ -21,9 +21,6 @@
 6390 Cyber Dragon
 4054 Sangan
 5526 Spirit Reaper
-7129 Otherworld - The "A" Zone
-7129 Otherworld - The "A" Zone
-7129 Otherworld - The "A" Zone
 7128 "A" Cell Breeding Device
 7128 "A" Cell Breeding Device
 4909 Mystical Space Typhoon
@@ -42,6 +39,9 @@
 7325 Cell Explosion Virus
 4861 Solemn Judgment
 4861 Solemn Judgment
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

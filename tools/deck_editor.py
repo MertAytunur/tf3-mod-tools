@@ -3,7 +3,7 @@ import sys, os, re, json, glob, struct, subprocess, datetime, collections, webbr
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import cards, export_decks, build
+import cards, export_decks, build, ygl
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 PORT = 8733
 C = cards.load()
@@ -96,6 +96,37 @@ def log_build(out):
     txt = txt[:e] + f'\n- {datetime.datetime.now():%H:%M} rebuilt `TF3_mod_stable.iso` from deck editor: {first}\n' + txt[e:]
     open(p, 'w', encoding='utf-8').write(txt)
 
+def banlist_state():
+    try: name, pairs = ygl.read_txt(ygl.TXT)
+    except FileNotFoundError: name, pairs = 'Custom', []
+    lists = {'2008/03 (built-in)': BAN}
+    for p in sorted(glob.glob(os.path.join(ygl.SAVE, 'YGTF*.YGL'))):
+        try:
+            key, names, prs, _ = ygl.decode(open(p, 'rb').read())
+            if key != 0x5446: lists[f'{names[0]} ({os.path.basename(p)})'] = {c: l for c, l in prs}
+        except Exception: pass
+    return {'name': name, 'limits': {c: l for c, l in pairs}, 'presets': lists, 'save_dir': ygl.SAVE}
+
+def save_banlist(body):
+    name = re.sub(r'[\r\n]', ' ', str(body.get('name') or 'Custom')).strip()[:40] or 'Custom'
+    new = {int(k): int(v) for k, v in body.get('limits', {}).items() if int(v) in (0, 1, 2)}
+    bad = [c for c in new if c not in C]
+    if bad: raise ValueError(f'unknown card ids {bad[:5]}')
+    try: old = dict(ygl.read_txt(ygl.TXT)[1])
+    except FileNotFoundError: old = {}
+    ygl.write_txt(name, new); out, _, pairs = ygl.install()
+    T = ['forbidden', 'limited', 'semi-limited', 'unlimited']
+    diff = [f'{C[c]}: {T[old.get(c, 3)]} -> {T[new.get(c, 3)]}' for c in sorted(set(old) | set(new), key=lambda c: C[c]) if old.get(c, 3) != new.get(c, 3)]
+    if diff:
+        p = os.path.join(ROOT, 'CHANGELOG.md'); txt = open(p, encoding='utf-8').read(); day = f'## {datetime.date.today():%Y-%m-%d}'
+        if day not in txt:
+            k = txt.find('\n## '); k = len(txt) if k < 0 else k + 1
+            txt = txt[:k] + f'{day}\n\n' + txt[k:]
+        e = txt.index('\n', txt.index(day)) + 1
+        txt = txt[:e] + f'\n- {datetime.datetime.now():%H:%M} custom banlist "{name}" saved from the banlist editor ({len(pairs)} entries): ' + '; '.join(diff) + '\n' + txt[e:]
+        open(p, 'w', encoding='utf-8').write(txt)
+    return {'ok': True, 'file': out, 'entries': len(pairs), 'changes': len(diff)}
+
 class H(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
     def send(self, obj, code=200, ctype='application/json'):
@@ -106,6 +137,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         try:
             if self.path == '/': return self.send(open(os.path.join(HERE, 'deck_editor.html'), 'rb').read(), ctype='text/html')
+            if self.path == '/banlist': return self.send(open(os.path.join(HERE, 'banlist_editor.html'), 'rb').read(), ctype='text/html')
+            if self.path == '/api/banlist': return self.send(banlist_state())
             if self.path == '/api/init': return self.send({'cards': CARDS, 'decks': deck_index(), 'texts': TEXTS})
             m = re.match(r'/art/(\d+)\.png$', self.path)
             if m:
@@ -138,6 +171,7 @@ class H(BaseHTTPRequestHandler):
                 open(p, 'w', encoding='utf-8').write(export_decks.fmt(hdr, new['main'], new['extra'], new['side'], C))
                 log_change(i, os.path.basename(p)[4:-4], old, new)
                 return self.send({'ok': True, 'problems': problems(new), 'modified': new != read_deck(i, 'decks_original')})
+            if self.path == '/api/banlist': return self.send(save_banlist(body))
             if self.path == '/api/build':
                 r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'build.py')], capture_output=True, text=True)
                 out = (r.stdout + r.stderr).strip()

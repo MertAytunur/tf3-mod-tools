@@ -21,7 +21,6 @@
 6258 The Earth - Hex-Sealed Fusion
 6258 The Earth - Hex-Sealed Fusion
 7376 Evil Hero Infernal Prodigy
-7376 Evil Hero Infernal Prodigy
 4597 Morphing Jar
 6672 E - Emergency Call
 6672 E - Emergency Call
@@ -42,6 +41,7 @@
 4910 Giant Trunade
 5114 Torrential Tribute
 4887 Mirror Force
+5181 Illusion Gate
 
 [extra]  # 15 cards
 7261 Evil Hero Dark Gaia

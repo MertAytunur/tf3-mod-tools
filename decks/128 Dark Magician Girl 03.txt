@@ -6,42 +6,42 @@
 4041 Dark Magician
 4041 Dark Magician
 4041 Dark Magician
+7516 Caius the Shadow Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
 4766 Dark Magician Girl
-5649 Skilled Dark Magician
-5649 Skilled Dark Magician
-5649 Skilled Dark Magician
 4538 Gemini Elf
 4538 Gemini Elf
-5869 Magician's Valkyria
-5869 Magician's Valkyria
-5650 Apprentice Magician
-5650 Apprentice Magician
+4538 Gemini Elf
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+4108 Mask of Darkness
 5651 Old Vindictive Magician
 5651 Old Vindictive Magician
-7208 Crystal Seer
-7208 Crystal Seer
-4891 Heavy Storm
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-4966 Premature Burial
-7220 Summoner's Art
-7220 Summoner's Art
-6995 Ancient Rules
-6995 Ancient Rules
-5752 Magical Dimension
-5752 Magical Dimension
-5907 Dedication through Light and Darkness
-6057 Dark Magic Attack
-7916 Secret Village of the Spellcasters
-4803 Brain Control
-5905 Smashing Ground
-4887 Mirror Force
-5114 Torrential Tribute
-6168 Magician's Circle
-6168 Magician's Circle
-5400 Bottomless Trap Hole
+5650 Apprentice Magician
+5650 Apprentice Magician
+5650 Apprentice Magician
 4434 Magician of Faith
+7208 Crystal Seer
+7208 Crystal Seer
+6603 Treeborn Frog
+6995 Ancient Rules
+6995 Ancient Rules
+4803 Brain Control
+4891 Heavy Storm
+4842 Monster Reborn
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5905 Smashing Ground
+7220 Summoner's Art
+7220 Summoner's Art
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4887 Mirror Force
 4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
 
 [extra]  # 0 cards
 

@@ -39,7 +39,10 @@ TOURN = collections.OrderedDict([
         [(2, 11), (4, 3), (16, 17), (41, 43), (44, 45), (30, 6)]])),
 ])
 # ---- test build: more line-ups, generated with a fixed seed so every build gives the same ones ----
-EXTRA_FLAGS = {2: [172, 173, 176, 177, 178], 3: [179, 180, 181, 182, 183], 4: [184, 185, 186, 187, 188], 5: [189, 190, 191, 192]}
+# Test build: 50 line-ups per tournament (original + 49). 49 one-hot flags per tournament do not exist, so the rotation state is a
+# 6-bit binary counter (bit 0 first) and the menu tests it with nested ifs (the original script nests c367 too).
+ROTATIONS = 50
+BIT_FLAGS = {2: [55, 56, 172, 173, 176, 177], 3: [57, 58, 178, 179, 180, 181], 4: [59, 61, 182, 183, 184, 185], 5: [62, 174, 175, 186, 187, 188]}
 SLIFER, RA, OBELISK = list(range(61, 79)), list(range(79, 91)), list(range(91, 116))
 STUDENTS = list(range(54, 127))                                   # 47-53 are the professors
 HOME = {2: SLIFER, 3: RA, 4: OBELISK}
@@ -49,8 +52,8 @@ SEED = 20261207
 
 PAIR_FLAGS = [136, 137, 138, 139, 140, 141]     # 'beaten' flags shared by all new line-ups (only one is active at a time)
 DUEL_SLOTS = [(3, n) for n in range(43, 100)]   # talk ids are sub*100+n; sub 3 is what the original tournaments use
-NEW_DUEL_SLOTS = [(4, n) for n in range(40, 100)] + [(5, n) for n in range(40, 100)]    # used by the extra line-ups
-MISC_SLOTS = [(6, n) for n in range(10, 100)]   # line-up and win-handler events, reached by explicit jumps
+NEW_DUEL_SLOTS = [(4, n) for n in range(40, 100)] + [(5, n) for n in range(40, 100)] + [(s, n) for s in range(20, 34) for n in range(1, 100)]    # used by the extra line-ups
+MISC_SLOTS = [(6, n) for n in range(10, 100)] + [(s, n) for s in range(40, 45) for n in range(1, 100)]   # line-up and win-handler events, reached by explicit jumps
 CHAR_OPS = {0xc3f8, 0xc3f9, 0xc3fa, 0xc3fb, 0xc3f6, 0xc375, 0xc3c3}
 
 def extra_lineups(rng, n, count, seen):
@@ -105,10 +108,10 @@ def build(test=False):
         entries = [(p, False) for p in lineups]; flags = list(flags)
         if test:                                                  # extras go first so they come up soonest
             seen = [frozenset(frozenset(p) for p in talk.values())] + [frozenset(frozenset(p) for p in l) for l in lineups]
-            extra = extra_lineups(rng, n, len(EXTRA_FLAGS[n]), seen)
-            entries = [(p, True) for p in extra] + entries; flags = EXTRA_FLAGS[n] + flags
-        assert len(flags) == len(entries)
-        chain = []
+            extra = extra_lineups(rng, n, ROTATIONS - 1 - len(lineups), seen)
+            entries = entries + [(p, True) for p in extra]; flags = BIT_FLAGS[n]
+        assert test or len(flags) == len(entries)
+        chain = []; lslots = []
         for k, (pairs, is_new) in enumerate(entries):
             chars = [c for p in pairs for c in p]; assert len(set(chars)) == 12 and 19 not in chars, (name, k)
             lslot, hslot = misc_slots.pop(0), misc_slots.pop(0); cmap = {}; tmap = {}; hblocks = []
@@ -125,11 +128,22 @@ def build(test=False):
             for r in e:
                 if r[0] in CHAR_OPS and r[1] in cmap: r[1] = cmap[r[1]]
                 if r[0] in (0xc3fb, 0xc3f6) and r[3] in tmap: r[3] = tmap[r[3]]
-            new_events.append(e)
+            new_events.append(e); lslots.append(lslot)
+            report.append(f'- visit {k + 2}: ' + ', '.join(f'{nm(a)} + {nm(b)}' for a, b in pairs))
+            if test: continue
             chain += [[0xc367, flags[k], 1, 0, 0], [0xc3aa, flags[k], 2, 0, 0]] + \
                      ([[0xc3aa, flags[k + 1], 1, 0, 0]] if k + 1 < len(flags) else []) + [goto(lslot), [0xc388, 0, 0, 0, 0]]
-            report.append(f'- visit {k + 2}{" (new, test only)" if is_new else ""}: ' + ', '.join(f'{nm(a)} + {nm(b)}' for a, b in pairs))
-        chains[n] = chain + [[0xc3aa, flags[0], 1, 0, 0]]                 # state 0: next visit shows the first new line-up
+        if test:
+            assert len(lslots) == ROTATIONS - 1
+            def leaf(s):                                                  # state s: 0 = original, k = line-up k, anything else acts as 1
+                cur = s if s < ROTATIONS else 1; nxt = (cur + 1) % ROTATIONS
+                out = [[0xc3aa, f, 1 if nxt >> b & 1 else 2, 0, 0] for b, f in enumerate(flags) if (s ^ nxt) >> b & 1]
+                return out + ([goto(lslots[cur - 1])] if cur else [])
+            def tree(b, s):                                               # 'set' branch first; a line-up leaf ends the event, and the
+                if b < 0: return leaf(s)                                  # state-0 leaf is the very last thing in the tree
+                return [[0xc367, flags[b], 1, 0, 0]] + tree(b - 1, s | 1 << b) + [[0xc388, 0, 0, 0, 0]] +                        [[0xc367, flags[b], 2, 0, 0]] + tree(b - 1, s) + [[0xc388, 0, 0, 0, 0]]
+            chains[n] = tree(len(flags) - 1, 0)
+        else: chains[n] = chain + [[0xc3aa, flags[0], 1, 0, 0]]           # state 0: next visit shows the first new line-up
     # menu: put each tournament's chain in front of its original jump(s)
     m = ev(3, 1); out = []; done = collections.Counter()
     for r in m:
@@ -163,11 +177,11 @@ def build(test=False):
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
-    test = '--test' in sys.argv
+    test = '--small' not in sys.argv          # default: the full 50-line-up rotation (both ISOs); --small = old 3-4 line-up one
     packed, report, info = build(test)
     print(info, '| file', os.path.getsize(SRC), '->', len(packed), 'bytes')
     print('\n'.join(report))
-    fn = '2026-12-07_tournament_lineups' + ('_test' if test else '') + '.md'
+    fn = ('2026-12-08_tournament_lineups_50' if test else '2026-12-07_tournament_lineups') + '.md'
     open(os.path.join(HERE, '..', 'changes', fn), 'w', encoding='utf-8').write(
-        '# Sunday tournament line-ups (' + ('test' if test else 'stable') + ' build)\n\nA tournament shows the original line-up first, '
+        '# Sunday tournament line-ups (' + ('50 per tournament' if test else 'small rotation') + ')\n\nA tournament shows the original line-up first, '
         'then one of the line-ups below on each later visit, in this order, and then starts again.\n' + '\n'.join(report) + '\n')

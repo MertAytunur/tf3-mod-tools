@@ -21,7 +21,6 @@
 4597 Morphing Jar
 3762 Kiteroid
 3762 Kiteroid
-3762 Kiteroid
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 5906 Dimension Fusion
@@ -37,11 +36,12 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
-6741 Stealthroid
 5544 Raigeki Break
 5544 Raigeki Break
 6390 Cyber Dragon
 6390 Cyber Dragon
+4844 Pot of Greed
+6161 Gold Sarcophagus
 
 [extra]  # 12 cards
 6835 Super Vehicroid - Stealth Union

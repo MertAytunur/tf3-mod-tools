@@ -11,8 +11,6 @@
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
-6195 Pitch-Black Warwolf
-6195 Pitch-Black Warwolf
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
@@ -42,6 +40,8 @@
 5799 Sakuretsu Armor
 4989 Call of the Haunted
 5544 Raigeki Break
+5740 Skill Drain
+5740 Skill Drain
 
 [extra]  # 0 cards
 

@@ -29,8 +29,6 @@
 4803 Brain Control
 5099 Soul Exchange
 5099 Soul Exchange
-7152 Sword of Dark Rites
-7152 Sword of Dark Rites
 5905 Smashing Ground
 4835 Fissure
 5217 Lightning Vortex
@@ -42,6 +40,8 @@
 4860 Change of Heart
 4910 Giant Trunade
 5129 Limiter Removal
+5217 Lightning Vortex
+6001 Doomcaliber Knight
 
 [extra]  # 0 cards
 

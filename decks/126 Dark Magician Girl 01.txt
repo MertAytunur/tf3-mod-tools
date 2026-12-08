@@ -15,7 +15,6 @@
 5648 Skilled White Magician
 6044 King of the Swamp
 6044 King of the Swamp
-6044 King of the Swamp
 5869 Magician's Valkyria
 5869 Magician's Valkyria
 5650 Apprentice Magician
@@ -26,22 +25,23 @@
 4842 Monster Reborn
 4966 Premature Burial
 4837 Polymerization
-4837 Polymerization
-5673 Emblem of Dragon Destroyer
-5752 Magical Dimension
-5752 Magical Dimension
 4803 Brain Control
 5905 Smashing Ground
 6782 Future Fusion
 4963 Nobleman of Crossout
 4887 Mirror Force
 5114 Torrential Tribute
-6168 Magician's Circle
-6168 Magician's Circle
 5400 Bottomless Trap Hole
 4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+4835 Fissure
+6603 Treeborn Frog
+4837 Polymerization
+5650 Apprentice Magician
+5400 Bottomless Trap Hole
 
 [extra]  # 3 cards
 5628 Dark Paladin

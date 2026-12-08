@@ -39,9 +39,9 @@
 4837 Polymerization
 5114 Torrential Tribute
 4887 Mirror Force
-5915 A Hero Emerges
 6356 Hero Signal
 7637 Hero Blast
+4678 Harpie's Feather Duster
 
 [extra]  # 15 cards
 6639 Elemental Hero Electrum

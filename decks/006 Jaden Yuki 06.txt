@@ -2,7 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-6406 Winged Kuriboh LV10
 6784 Elemental Hero Stratos
 6733 Elemental Hero Ocean
 6733 Elemental Hero Ocean
@@ -12,29 +11,20 @@
 6728 Elemental Hero Woodsman
 7024 Elemental Hero Lady Heat
 7377 Armor Breaker
-7492 Card Ejector
 6939 Card Trooper
-7345 Card Blocker
 6654 Dandylion
 6044 King of the Swamp
 6044 King of the Swamp
 7178 Necro Gardna
 7093 Spell Striker
-7576 Miracle Flipper
-6314 Winged Kuriboh
-6314 Winged Kuriboh
 6673 R - Righteous Justice
 6672 E - Emergency Call
 6672 E - Emergency Call
 4891 Heavy Storm
-6636 The Flute of Summoning Kuriboh
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-6407 Transcendent Wings
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-3753 The Rival's Name
-7555 Berserker Crush
 4966 Premature Burial
 6432 Miracle Fusion
 6432 Miracle Fusion
@@ -42,13 +32,26 @@
 5114 Torrential Tribute
 4887 Mirror Force
 6356 Hero Signal
+6782 Future Fusion
+6161 Gold Sarcophagus
+4844 Pot of Greed
+6511 Pot of Avarice
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6770 Neo-Spacian Grand Mole
+6653 Elemental Hero Neos
+7491 Elemental Hero Prisma
 
-[extra]  # 6 cards
+[extra]  # 9 cards
 6731 Elemental Hero Terra Firma
 6731 Elemental Hero Terra Firma
 6731 Elemental Hero Terra Firma
 7026 Elemental Hero Inferno
 7026 Elemental Hero Inferno
 7026 Elemental Hero Inferno
+7443 Rainbow Neos
+7443 Rainbow Neos
+7443 Rainbow Neos
 
 [side]  # 0 cards

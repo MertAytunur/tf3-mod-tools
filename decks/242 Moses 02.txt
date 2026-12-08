@@ -25,7 +25,6 @@
 4837 Polymerization
 4837 Polymerization
 4837 Polymerization
-6431 Fusion Recovery
 5217 Lightning Vortex
 5432 Book of Moon
 5432 Book of Moon
@@ -42,6 +41,7 @@
 7400 Dimensional Prison
 4343 Raigeki
 4861 Solemn Judgment
+6511 Pot of Avarice
 
 [extra]  # 3 cards
 5208 St. Joan

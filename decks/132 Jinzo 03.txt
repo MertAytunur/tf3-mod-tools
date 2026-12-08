@@ -43,8 +43,12 @@
 6390 Cyber Dragon
 6390 Cyber Dragon
 
-[extra]  # 2 cards
+[extra]  # 6 cards
 6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+7403 Chimeratech Fortress Dragon
 7403 Chimeratech Fortress Dragon
 
 [side]  # 0 cards

@@ -20,8 +20,6 @@
 4054 Sangan
 5719 D.D. Warrior Lady
 5526 Spirit Reaper
-7129 Otherworld - The "A" Zone
-7129 Otherworld - The "A" Zone
 7128 "A" Cell Breeding Device
 7128 "A" Cell Breeding Device
 6994 "A" Cell Scatter Burst
@@ -42,6 +40,8 @@
 7325 Cell Explosion Virus
 7325 Cell Explosion Virus
 5400 Bottomless Trap Hole
+7476 Offering to the Snake Deity
+7476 Offering to the Snake Deity
 
 [extra]  # 0 cards
 

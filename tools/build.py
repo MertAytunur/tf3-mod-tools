@@ -11,7 +11,8 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 ORIG_ISO = r'D:\PSP\Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It).iso'
 TEST = '--test' in sys.argv
 OUT_ISO = os.path.join(ROOT, 'TF3_mod_test.iso' if TEST else 'TF3_mod_stable.iso')
-TEST_FEATURES = {'tournament_extra'}     # experiments built into the test ISO only (also available: 'maxdeck')
+DP_SHIFT = 1                             # duel DP reward is multiplied by 2**DP_SHIFT (1 = x2, 2 = x4, 3 = x8) in both builds; 0 = off
+TEST_FEATURES = set()                    # experiments built into the test ISO only (available: 'maxdeck', 'tournament_small' = old 3-4 line-up rotation)
 FEATURE = lambda name: TEST and name in TEST_FEATURES
 EBOOT_LBA, EBOOT_SIZE = 144, 1288480
 BOOT_LBA, BOOT_SIZE = 54048, 1288140
@@ -115,12 +116,22 @@ def main():
                                           0x27bd0010)     # addiu sp, sp, 16
             mods[name] = bytes(m); print('decks: every duelist is at their top deck level')
         assert len(mods[name]) == len(src)
+    name = 'rel_duel_mgr.prx'           # always written, so switching the feature off restores the original module
+    m = bytearray(open(os.path.join(ROOT, 'extracted', 'PSP_GAME', 'USRDIR', 'gmodule', name), 'rb').read()); mods[name] = bytes(m)
+    if DP_SHIFT:                        # x2 duel DP: confirmed in play and promoted to stable on 2026-12-09
+        # rel_duel_mgr 0x852C builds the duel result; the final amount is in s4 and both paths hand it to addDP (BOOT 0x50BA0)
+        # with "move a0, s4" (0x894C in a beql delay slot, 0x89DC). Those become "sll a0, s4, DP_SHIFT".
+        # The result screen still shows the unmultiplied figure; only the amount credited changes.
+        for va in (0x894c, 0x89dc):
+            assert struct.unpack_from('<I', m, va + 0x54)[0] == 0x02802021
+            struct.pack_into('<I', m, va + 0x54, 0x00142000 | DP_SHIFT << 6)
+        mods[name] = bytes(m); print(f'duel rewards: DP credited x{1 << DP_SHIFT}')
         open(os.path.join(ROOT, 'build', name), 'wb').write(mods[name])
     open(os.path.join(ROOT, 'build', 'BOOT.BIN'), 'wb').write(boot)
     # Sunday tournament rotation: rebuilt story script (bigger than the original, relocated inside the ISO below)
     story = None
     if ENABLE_TOURNAMENT:
-        story, trep, tinfo = tournament.build(test=FEATURE('tournament_extra'))
+        story, trep, tinfo = tournament.build(test=not FEATURE('tournament_small'))   # 50 line-ups per tournament (promoted to stable 2026-12-08)
         open(os.path.join(ROOT, 'build', 'story_scr_b.ehp'), 'wb').write(story)
         print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
     if '--no-iso' in sys.argv: return

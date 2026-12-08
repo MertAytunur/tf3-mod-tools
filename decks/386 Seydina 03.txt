@@ -18,11 +18,6 @@
 5824 Freed the Brave Wanderer
 5719 D.D. Warrior Lady
 5965 Zaborg the Thunder Monarch
-6176 The Creator
-6177 The Creator Incarnate
-6177 The Creator Incarnate
-7246 Herald of Creation
-7246 Herald of Creation
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +37,11 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5799 Sakuretsu Armor
+6784 Elemental Hero Stratos
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7397 Thunder King Rai-Oh
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

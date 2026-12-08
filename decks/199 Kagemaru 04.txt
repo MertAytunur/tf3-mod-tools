@@ -37,11 +37,11 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4580 Witch of the Black Forest
 4667 Crush Card Virus
 4861 Solemn Judgment
+6654 Dandylion
 
 [extra]  # 0 cards
 

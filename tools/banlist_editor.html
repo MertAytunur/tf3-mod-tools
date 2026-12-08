@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>TF3 Banlist Editor</title>
+<style>
+  :root { --bg:#14161b; --panel:#1c1f27; --panel2:#232733; --line:#2e3340; --text:#e6e8ee; --dim:#8b92a5; --accent:#e0a83a;
+          --mon:#c9a15a; --eff:#d0783c; --spell:#2fa08c; --trap:#b0508f; --fus:#8a63c7; --syn:#cfd3dc; --rit:#5b83d6; --bad:#e25c5c; --ok:#5cc98a; --semi:#5b9bd6; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; margin:0; background:var(--bg); color:var(--text); font:13px/1.35 "Segoe UI",system-ui,sans-serif; }
+  #app { display:grid; grid-template-columns:minmax(520px,1fr) 450px; grid-template-rows:auto 1fr; height:100vh; }
+  #top { grid-column:1/3; display:flex; gap:8px; align-items:center; padding:10px; background:var(--panel); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  #top h1 { font-size:15px; margin:0 8px 0 0; }
+  .pane { display:flex; flex-direction:column; min-height:0; background:var(--panel); border-right:1px solid var(--line); }
+  .head { padding:10px; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:8px; }
+  input[type=text], select { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:6px 8px; font:inherit; }
+  input:focus, select:focus { outline:1px solid var(--accent); }
+  button { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:6px 10px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); color:#1a1300; border-color:var(--accent); font-weight:600; }
+  button:disabled { opacity:.4; cursor:default; }
+  a { color:var(--accent); text-decoration:none; }
+  .scroll { overflow-y:auto; flex:1; min-height:0; }
+  .dim { color:var(--dim); }
+  .unsaved { color:var(--accent); font-weight:600; }
+  #lists { display:grid; grid-template-columns:repeat(3,1fr); gap:0; min-height:0; flex:1; }
+  .col { display:flex; flex-direction:column; min-height:0; border-right:1px solid var(--line); }
+  .col:last-child { border-right:0; }
+  .col h2 { margin:0; padding:8px 10px; font-size:13px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; }
+  .col.l0 h2 { color:var(--bad); } .col.l1 h2 { color:var(--accent); } .col.l2 h2 { color:var(--semi); }
+  .col.over { background:#252a38; }
+  .row { display:flex; align-items:center; gap:8px; padding:4px 8px; border-bottom:1px solid var(--line); }
+  .row:hover { background:var(--panel2); }
+  .row img { width:34px; height:34px; object-fit:cover; border-radius:3px; border-left:3px solid var(--eff); background:#000; flex:none; }
+  .k-mon{border-color:var(--mon)!important} .k-eff{border-color:var(--eff)!important} .k-spell{border-color:var(--spell)!important} .k-trap{border-color:var(--trap)!important}
+  .k-fus{border-color:var(--fus)!important} .k-syn{border-color:var(--syn)!important} .k-rit{border-color:var(--rit)!important}
+  .row .nm { flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .row .sub { color:var(--dim); font-size:11px; }
+  .seg { display:flex; flex:none; }
+  .seg button { padding:2px 7px; border-radius:0; border-right-width:0; min-width:26px; font-variant-numeric:tabular-nums; }
+  .seg button:first-child { border-radius:5px 0 0 5px; } .seg button:last-child { border-radius:0 5px 5px 0; border-right-width:1px; }
+  .seg button.on0 { background:var(--bad); color:#fff; border-color:var(--bad); } .seg button.on1 { background:var(--accent); color:#1a1300; border-color:var(--accent); }
+  .seg button.on2 { background:var(--semi); color:#06131f; border-color:var(--semi); } .seg button.on3 { background:var(--ok); color:#06210f; border-color:var(--ok); }
+  .chg { color:var(--accent); font-size:11px; flex:none; }
+  .empty { padding:24px; text-align:center; color:var(--dim); }
+  .filters { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#000c; border:1px solid var(--accent); padding:8px 16px; border-radius:6px; display:none; z-index:20; max-width:80vw; }
+  #preview { position:fixed; display:none; width:306px; background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:10px; z-index:30; pointer-events:none; box-shadow:0 8px 30px #000a; }
+  #preview img { width:128px; height:128px; border-radius:4px; float:left; margin:0 10px 6px 0; }
+  #preview .pn { font-weight:700; margin-bottom:6px; } #preview .ptxt { clear:both; white-space:pre-wrap; font-size:12px; color:#cfd3dc; border-top:1px solid var(--line); padding-top:6px; }
+</style></head>
+<body>
+<div id="app">
+  <div id="top">
+    <h1>CUSTOM BANLIST</h1>
+    <label class="dim">Name in game <input type="text" id="name" maxlength="40" style="width:170px"></label>
+    <button id="btnSave" class="primary" title="Ctrl+S">Save &amp; install</button>
+    <span class="unsaved" id="unsaved"></span>
+    <span style="flex:1"></span>
+    <select id="preset"></select><button id="btnLoad" title="Replace the list being edited with the chosen one">Load as starting point</button>
+    <button id="btnClear">Clear all</button>
+    <a href="/">← Deck editor</a>
+  </div>
+  <div class="pane">
+    <div id="lists">
+      <div class="col l0" data-l="0"><h2><span>FORBIDDEN</span><span id="n0"></span></h2><div class="scroll" id="c0"></div></div>
+      <div class="col l1" data-l="1"><h2><span>LIMITED (1)</span><span id="n1"></span></h2><div class="scroll" id="c1"></div></div>
+      <div class="col l2" data-l="2"><h2><span>SEMI-LIMITED (2)</span><span id="n2"></span></h2><div class="scroll" id="c2"></div></div>
+    </div>
+  </div>
+  <div class="pane">
+    <div class="head">
+      <input type="text" id="q" placeholder="Search card name…" style="width:100%">
+      <label class="dim"><input type="checkbox" id="fText"> also search effect text</label>
+      <div class="filters"><select id="fKind"></select><select id="fStatus"></select><select id="fSort"></select></div>
+      <div class="dim" id="count"></div>
+    </div>
+    <div class="scroll" id="pool"></div>
+  </div>
+</div>
+<div id="toast"></div><div id="preview"></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+let CARDS = [], BY = {}, TEXTS = {}, PRESETS = {}, lim = {}, saved = {}, savedName = '';
+const RACE = ['','Dragon','Zombie','Fiend','Pyro','Sea Serpent','Rock','Machine','Fish','Dinosaur','Insect','Beast','Beast-Warrior','Plant','Aqua','Warrior','Winged Beast','Fairy','Spellcaster','Thunder','Reptile','Psychic','Divine-Beast'];
+const ATTR = ['','LIGHT','DARK','WATER','FIRE','EARTH','WIND','DIVINE'];
+const isMon = c => c.kind !== 27 && c.kind !== 29;
+const kcls = c => c.kind===27?'k-spell':c.kind===29?'k-trap':(c.kind===5||c.kind===7)?'k-fus':(c.kind===35||c.kind===37)?'k-syn':(c.kind===9||c.kind===11)?'k-rit':c.kind===1?'k-mon':'k-eff';
+const sub = c => isMon(c) ? `${ATTR[c.attr]||''} ${RACE[c.race]||''} ★${c.level} ${c.atk}/${c.def}` : (c.kind===27?'Spell':'Trap');
+const get = id => lim[id] ?? 3;
+const TXT = ['Forbidden','Limited','Semi-Limited','Unlimited'];
+function toast(msg, ms=2600) { const t=$('toast'); t.textContent=msg; t.style.display='block'; clearTimeout(toast.t); toast.t=setTimeout(()=>t.style.display='none', ms); }
+function seg(id) { const v = get(id); return `<span class="seg">${[0,1,2,3].map(l => `<button data-set="${l}" data-id="${id}" class="${v===l?'on'+l:''}" title="${TXT[l]}">${l}</button>`).join('')}</span>`; }
+function dirty() { return $('name').value !== savedName || JSON.stringify(Object.entries(lim).sort()) !== JSON.stringify(Object.entries(saved).sort()); }
+function set(id, l) { if (l === 3) delete lim[id]; else lim[id] = l; render(); }
+function render() {
+  for (const l of [0,1,2]) {
+    const cs = Object.keys(lim).filter(id => lim[id] === l).map(id => BY[id]).filter(Boolean).sort((a,b) => (isMon(b)-isMon(a)) || (a.kind-b.kind) || a.name.localeCompare(b.name));
+    $('n'+l).textContent = cs.length;
+    $('c'+l).innerHTML = cs.map(c => `<div class="row" data-pv="${c.id}" draggable="true" data-drag="${c.id}"><img class="${kcls(c)}" loading="lazy" src="/art/${c.id}.png">
+      <span class="nm">${esc(c.name)}</span>${(saved[c.id] ?? 3) !== l ? '<span class="chg">●</span>' : ''}${seg(c.id)}</div>`).join('') || '<div class="empty">None</div>';
+  }
+  $('unsaved').textContent = dirty() ? 'unsaved changes' : '';
+  renderPool(true);
+}
+let shown = [];
+function renderPool(keep) {
+  const q = $('q').value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean), txt = $('fText').checked;
+  const k = $('fKind').value, st = $('fStatus').value, so = $('fSort').value;
+  let r = CARDS.filter(c => {
+    if (k === 'mon' && !isMon(c)) return false; if (k === 'spell' && c.kind !== 27) return false; if (k === 'trap' && c.kind !== 29) return false;
+    if (k === 'extra' && ![5,7,35,37].includes(c.kind)) return false;
+    if (st !== '' && (st === 'chg' ? get(c.id) === (saved[c.id] ?? 3) : get(c.id) !== +st)) return false;
+    if (!words.length) return true;
+    const hay = c.name.toLowerCase() + (txt ? ' ' + (TEXTS[c.id]||'').toLowerCase() : '');
+    return words.every(w => hay.includes(w));
+  });
+  if (so === 'atk') r.sort((a,b) => b.atk - a.atk); else if (so === 'new') r.sort((a,b) => b.id - a.id); else r.sort((a,b) => a.name.localeCompare(b.name));
+  shown = r; $('count').textContent = `${r.length} cards` + (r.length > 300 ? ' (showing 300)' : '');
+  const el = $('pool'), top = el.scrollTop;
+  el.innerHTML = r.slice(0, 300).map(c => `<div class="row" data-pv="${c.id}" draggable="true" data-drag="${c.id}"><img class="${kcls(c)}" loading="lazy" src="/art/${c.id}.png">
+    <span class="nm">${esc(c.name)}<br><span class="sub">${sub(c)}</span></span>${seg(c.id)}</div>`).join('') || '<div class="empty">No cards match</div>';
+  if (keep) el.scrollTop = top;
+}
+document.addEventListener('click', e => { const b = e.target.closest('button[data-set]'); if (b) set(+b.dataset.id, +b.dataset.set); });
+document.addEventListener('dragstart', e => { const r = e.target.closest('[data-drag]'); if (r) e.dataTransfer.setData('text/plain', r.dataset.drag); });
+for (const col of document.querySelectorAll('.col')) {
+  col.addEventListener('dragover', e => { e.preventDefault(); col.classList.add('over'); });
+  col.addEventListener('dragleave', () => col.classList.remove('over'));
+  col.addEventListener('drop', e => { e.preventDefault(); col.classList.remove('over'); const id = +e.dataTransfer.getData('text/plain'); if (BY[id]) set(id, +col.dataset.l); });
+}
+$('pool').addEventListener('dragover', e => e.preventDefault());
+$('pool').addEventListener('drop', e => { e.preventDefault(); const id = +e.dataTransfer.getData('text/plain'); if (BY[id]) set(id, 3); });
+for (const id of ['q','fText','fKind','fStatus','fSort']) $(id).addEventListener('input', () => renderPool());
+$('name').addEventListener('input', () => $('unsaved').textContent = dirty() ? 'unsaved changes' : '');
+$('btnLoad').onclick = () => { const p = PRESETS[$('preset').value]; if (!p) return; if (dirty() && !confirm('Replace the list you are editing?')) return; lim = {...p}; render(); toast('Loaded - not saved yet'); };
+$('btnClear').onclick = () => { if (confirm('Set every card to unlimited?')) { lim = {}; render(); } };
+async function save() {
+  $('btnSave').disabled = true;
+  try {
+    const r = await (await fetch('/api/banlist', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({name:$('name').value, limits:lim})})).json();
+    if (r.error) throw new Error(r.error);
+    saved = {...lim}; savedName = $('name').value; render();
+    toast(`Saved ${r.entries} entries to ${r.file.split(/[\\/]/).pop()} - restart the game (or re-open the list menu) to see it`, 5000);
+  } catch (e) { toast('Save failed: ' + e.message, 6000); }
+  $('btnSave').disabled = false;
+}
+$('btnSave').onclick = save;
+document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); } });
+window.addEventListener('beforeunload', e => { if (dirty()) { e.preventDefault(); e.returnValue = ''; } });
+function hidePreview() { $('preview').style.display = 'none'; }
+document.addEventListener('mousemove', e => {
+  const t = e.target.closest && e.target.closest('[data-pv]'); if (!t || e.target.closest('button')) return hidePreview();
+  const c = BY[+t.dataset.pv], p = $('preview'); if (!c) return;
+  p.innerHTML = `<div class="pn">${esc(c.name)}</div><img src="/art/${c.id}.png"><div>${esc(sub(c))}</div><div class="dim">Now: ${TXT[get(c.id)]}<br>2008/03: ${TXT[c.lim]}</div>` + (TEXTS[c.id] ? `<div class="ptxt">${esc(TEXTS[c.id])}</div>` : '');
+  p.style.display = 'block'; const w = 306, h = p.offsetHeight, x = e.clientX, y = e.clientY;
+  p.style.left = (x + 20 + w > innerWidth ? x - w - 20 : x + 20) + 'px'; p.style.top = Math.max(8, Math.min(y - h / 2, innerHeight - h - 8)) + 'px';
+});
+document.addEventListener('scroll', hidePreview, true);
+(async function init() {
+  const [a, b] = await Promise.all([fetch('/api/init').then(r => r.json()), fetch('/api/banlist').then(r => r.json())]);
+  CARDS = a.cards.map(c => ({id:c[0], name:c[1], kind:c[2], attr:c[3], race:c[4], level:c[5], atk:c[6], def:c[7], sub:c[8], lim:c[9]}));
+  for (const c of CARDS) BY[c.id] = c; TEXTS = a.texts || {};
+  const num = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [+k, +v]).filter(([k, v]) => v < 3));
+  for (const [n, l] of Object.entries(b.presets)) PRESETS[n] = num(l);
+  $('preset').innerHTML = Object.keys(PRESETS).map(n => `<option>${esc(n)}</option>`).join('');
+  lim = num(b.limits); saved = {...lim}; $('name').value = savedName = b.name;
+  $('fKind').innerHTML = '<option value="">All types</option><option value="mon">Monsters</option><option value="spell">Spells</option><option value="trap">Traps</option><option value="extra">Fusion / Synchro</option>';
+  $('fStatus').innerHTML = '<option value="">Any status</option><option value="0">Forbidden</option><option value="1">Limited</option><option value="2">Semi-Limited</option><option value="3">Unlimited</option><option value="chg">Changed since save</option>';
+  $('fSort').innerHTML = '<option value="">Sort: name</option><option value="atk">Sort: ATK</option><option value="new">Sort: newest</option>';
+  render();
+})();
+</script>
+</body></html>

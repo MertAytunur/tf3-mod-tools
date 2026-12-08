@@ -19,7 +19,6 @@
 6654 Dandylion
 6770 Neo-Spacian Grand Mole
 6201 Dekoichi the Battlechanted Locomotive
-6201 Dekoichi the Battlechanted Locomotive
 5509 Gravekeeper's Spy
 5509 Gravekeeper's Spy
 5099 Soul Exchange
@@ -42,6 +41,7 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5509 Gravekeeper's Spy
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

@@ -3,7 +3,6 @@
 
 [main]  # 40 cards
 5880 Dark Magician of Chaos
-6689 Majestic Mech - Goryu
 4758 Jinzo
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
@@ -13,9 +12,6 @@
 6190 Thestalos the Firestorm Monarch
 6390 Cyber Dragon
 6390 Cyber Dragon
-5409 Kaiser Sea Horse
-5409 Kaiser Sea Horse
-6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 4054 Sangan
 5526 Spirit Reaper
@@ -42,6 +38,10 @@
 4963 Nobleman of Crossout
 4866 Royal Decree
 4866 Royal Decree
+6784 Elemental Hero Stratos
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

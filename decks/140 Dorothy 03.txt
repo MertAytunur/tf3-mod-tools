@@ -2,10 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-5695 Granadora
-5695 Granadora
-5695 Granadora
-4468 The Immortal of Thunder
 4766 Dark Magician Girl
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
+6695 Banisher of the Radiance
+5906 Dimension Fusion
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

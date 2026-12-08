@@ -14,9 +14,6 @@
 5661 Des Koala
 5661 Des Koala
 5661 Des Koala
-6243 Catnipped Kitty
-6243 Catnipped Kitty
-6243 Catnipped Kitty
 6000 Marshmallon
 5526 Spirit Reaper
 5536 Dark Snake Syndrome
@@ -42,7 +39,25 @@
 4865 Just Desserts
 6278 Threatening Roar
 4812 Graceful Charity
+7537 X-Saber Airbellum
+5620 Secret Barrel
+4865 Just Desserts
 
-[extra]  # 0 cards
+[extra]  # 15 cards
+7552 Ally of Justice - Catastor
+7552 Ally of Justice - Catastor
+7898 Black Rose Dragon
+7548 Brionac, Dragon of the Ice Barrier
+7698 Colossal Fighter
+7550 Flamvell Urquizas
+7697 Gaia Knight, the Force of Earth
+7734 Stardust Dragon
+7736 Goyo Guardian
+7735 Red Dragon Archfiend
+7549 Mist Wurm
+7734 Stardust Dragon
+7898 Black Rose Dragon
+7550 Flamvell Urquizas
+7736 Goyo Guardian
 
 [side]  # 0 cards

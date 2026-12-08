@@ -38,10 +38,10 @@
 5114 Torrential Tribute
 4887 Mirror Force
 6356 Hero Signal
-6356 Hero Signal
 6312 Elemental Hero Clayman
 6733 Elemental Hero Ocean
 5327 The A. Forces
+4678 Harpie's Feather Duster
 
 [extra]  # 15 cards
 6731 Elemental Hero Terra Firma

@@ -2,23 +2,9 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-5580 United Resistance
-5580 United Resistance
-5580 United Resistance
-5578 People Running About
-5578 People Running About
-5578 People Running About
-5579 Oppressed People
-5579 Oppressed People
-5579 Oppressed People
 4054 Sangan
 6000 Marshmallon
 5526 Spirit Reaper
-7219 Double Summon
-7219 Double Summon
-7219 Double Summon
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
 4354 Swords of Revealing Light
 6054 Level Limit - Area B
 4938 Messenger of Peace
@@ -26,13 +12,6 @@
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 5905 Smashing Ground
-4895 Upstart Goblin
-5615 Huge Revolution
-5615 Huge Revolution
-5615 Huge Revolution
-4851 Ultimate Offering
-5399 Royal Oppression
-5399 Royal Oppression
 5134 Gravity Bind
 4887 Mirror Force
 6278 Threatening Roar
@@ -41,7 +20,28 @@
 4844 Pot of Greed
 4861 Solemn Judgment
 4861 Solemn Judgment
-4953 Backup Soldier
+4938 Messenger of Peace
+6904 Chain Strike
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+6558 Gorz the Emissary of Darkness
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+5536 Dark Snake Syndrome
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5126 Burning Land
 
 [extra]  # 0 cards
 

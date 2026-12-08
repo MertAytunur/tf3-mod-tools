@@ -14,7 +14,8 @@ Personal mod of Yu-Gi-Oh! GX Tag Force 3 (PSP, ULES01183) for PPSSPP. The origin
 4. **Memory limit.** Anything that makes a RAM-resident game file bigger (story script above all) must be tested by the
    owner on a story-ending duel with a save before it goes to stable. See section 2 of the binary notes.
 5. **Owner's decks.** Decks 000–011 are the owner's own; never auto-edit them.
-6. **Git.** Commit only when asked. No git identity is configured: use
+6. **Git.** Commit only when asked, and push to `origin` (public: github.com/MertAytunur/tf3-mod-tools) after every commit
+   (owner, 2026-12-09: "push every time you commit"). The repo is public: check new files for personal data before committing. No git identity is configured: use
    `-c user.name="TF3 mod" -c user.email="tf3mod@localhost"`.
 7. **Shell.** Use `python -I`. In Git Bash, write multi-line Python that contains backslashes through the Write tool or a
    raw string; heredocs have mangled `\n`, `\r` and `\d` several times.

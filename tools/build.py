@@ -131,7 +131,12 @@ def main():
     # Sunday tournament rotation: rebuilt story script (bigger than the original, relocated inside the ISO below)
     story = None
     if ENABLE_TOURNAMENT:
-        story, trep, tinfo = tournament.build(test=not FEATURE('tournament_small'))   # 50 line-ups per tournament (promoted to stable 2026-12-08)
+        # Line-ups per tournament. 50 made the script 480 KB bigger and the game ran out of heap when saving after a duel
+        # (2026-12-09), so stable stays small; the test build carries more to find out how far it can go.
+        rot = 8 if TEST else 0              # 0 = the first, small rotation (3-4 line-ups, one-hot flags): the only one proven over many saves
+        story, trep, tinfo = tournament.build(test=rot > 0, rotations=rot or None)
+        open(os.path.join(ROOT, 'changes', f'tournament_lineups_{"test" if TEST else "stable"}.md'), 'w', encoding='utf-8').write(
+            f'# Sunday tournament line-ups ({"test" if TEST else "stable"} build, {rot} per tournament)\n\nThe original line-up comes first, then these in order, then it starts again.\n' + '\n'.join(trep) + '\n')
         open(os.path.join(ROOT, 'build', 'story_scr_b.ehp'), 'wb').write(story)
         print(f"tournaments: {tinfo['added_events']} script events added; story_scr_b.ehp is {len(story)} bytes")
     if '--no-iso' in sys.argv: return

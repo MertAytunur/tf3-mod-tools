@@ -5,6 +5,27 @@ Original ISO is never modified; output is `TF3_mod.iso`.
 
 ## 2026-12-09
 
+### Crash when saving after a duel: 50 line-ups use too much memory
+- Owner: crash after finishing a duel, before the save sequence; PPSSPP crash screen shows thread `ehscript`, stack
+  0883e16c / 0883e7d0 / 08840354 / 088412e8 (BOOT is loaded at 0x08804000 -> BOOT 0x3A14C, 0x3A78C, 0x3C1F0, 0x3D23C).
+- Cause: BOOT 0x3D150-0x3D194 allocates the save buffers from the game heap (0x22450); when that fails the pointer at
+  0x2D0000-26108 stays 0 and 0x3A78C/0x3A14C copy "ULES01183" to it. The 50-line-up story script (902,016 bytes, +481 KB,
+  held in RAM) left too little heap. It worked sometimes, so 50 was right at the edge.
+- Fix: line-ups per tournament are now set in `build.py`: 12 in the stable build (script 569,312 bytes, +148 KB) and 25 in
+  the test build (683,568 bytes, +263 KB) to find out how far it can safely go. `tournament.build(rotations=N)`.
+  Line-up lists are now written by the build to `changes/tournament_lineups_stable.md` / `_test.md`.
+- The old save's rotation counter may point past the new count; such states restart at line-up 1.
+- 01:30 owner: "both crashed" (test had 25; stable had not been rebuilt yet because PPSSPP held the file, so it still had 50).
+  Stable rebuilt with the first small rotation (3-4 line-ups, 441,952 bytes), the only size proven over many saves, to tell a
+  memory problem from another cause. Test stays at 25 for now. Open question: whether the owner resumes from a PPSSPP save
+  state (a state carries the old, large script in RAM whatever the ISO contains).
+- Owner: "it saves now on stable" - memory confirmed as the cause. Known so far: script +21 KB saves fine, +263 KB crashes.
+  Stable stays on the small rotation (3-4 line-ups). Test build now has 8 per tournament (+67 KB); the rotation counter
+  uses only as many bits as needed (3 for 8), which keeps the menu tree small (596 records instead of 4,806).
+  Sizes for later steps: 12 -> +108 KB, 16 -> +143 KB.
+- Owner: the crash only happened after the final duels of a character's story; ordinary duels saved fine even with the big
+  script. So any larger script has to be tested on a story-ending duel, not just on regular play.
+
 ### x2 duel DP promoted to stable
 - Owner tested the test build ("works ... move it stable"): the wallet goes up by twice the amount on the result screen.
   `build.py` now applies the rel_duel_mgr patch in both ISOs whenever `DP_SHIFT` is non-zero (1 = x2); `TEST_FEATURES` is empty.

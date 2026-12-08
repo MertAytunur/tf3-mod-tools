@@ -41,7 +41,7 @@ TOURN = collections.OrderedDict([
 # ---- test build: more line-ups, generated with a fixed seed so every build gives the same ones ----
 # Test build: 50 line-ups per tournament (original + 49). 49 one-hot flags per tournament do not exist, so the rotation state is a
 # 6-bit binary counter (bit 0 first) and the menu tests it with nested ifs (the original script nests c367 too).
-ROTATIONS = 50
+ROTATIONS = 50      # default for the command line; build.py passes its own number (memory limit, see CHANGELOG 2026-12-09)
 BIT_FLAGS = {2: [55, 56, 172, 173, 176, 177], 3: [57, 58, 178, 179, 180, 181], 4: [59, 61, 182, 183, 184, 185], 5: [62, 174, 175, 186, 187, 188]}
 SLIFER, RA, OBELISK = list(range(61, 79)), list(range(79, 91)), list(range(91, 116))
 STUDENTS = list(range(54, 127))                                   # 47-53 are the professors
@@ -83,7 +83,8 @@ def names():
     try: return {int(k): v['name'] for k, v in json.load(open(os.path.join(HERE, 'char_ids.json'), encoding='utf-8')).items()}
     except Exception: return {}
 
-def build(test=False):
+def build(test=False, rotations=None):
+    ROTATIONS = rotations or globals()['ROTATIONS']
     files, events = load(); NM = names(); nm = lambda c: NM.get(c, str(c)); rng = random.Random(SEED)
     pos = {tuple(e[0][1:4]): i for i, e in enumerate(events) if e[0][0] == 1}
     ev = lambda sub, n: [list(r) for r in events[pos[(G, sub, n)]]]
@@ -109,7 +110,7 @@ def build(test=False):
         if test:                                                  # extras go first so they come up soonest
             seen = [frozenset(frozenset(p) for p in talk.values())] + [frozenset(frozenset(p) for p in l) for l in lineups]
             extra = extra_lineups(rng, n, ROTATIONS - 1 - len(lineups), seen)
-            entries = entries + [(p, True) for p in extra]; flags = BIT_FLAGS[n]
+            entries = entries + [(p, True) for p in extra]; flags = BIT_FLAGS[n][:max(1, (ROTATIONS - 1).bit_length())]   # only as many counter bits as needed: the menu tree doubles per bit
         assert test or len(flags) == len(entries)
         chain = []; lslots = []
         for k, (pairs, is_new) in enumerate(entries):

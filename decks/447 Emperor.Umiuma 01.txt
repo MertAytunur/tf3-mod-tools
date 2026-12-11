@@ -4,11 +4,8 @@
 [main]  # 40 cards
 7351 Phantom of Chaos
 7351 Phantom of Chaos
-7351 Phantom of Chaos
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -16,7 +13,6 @@
 7516 Caius the Shadow Monarch
 7423 Armageddon Knight
 7423 Armageddon Knight
-7094 Exploder Dragon
 7094 Exploder Dragon
 4054 Sangan
 5526 Spirit Reaper
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4678 Harpie's Feather Duster
 5124 Magic Cylinder
+5005 Ring of Destruction
+4898 Snatch Steal
+4812 Graceful Charity
+4984 Time Seal
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

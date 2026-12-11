@@ -27,8 +27,6 @@
 5537 Terraforming
 4909 Mystical Space Typhoon
 5432 Book of Moon
-5655 Breaker the Magical Warrior
-5752 Magical Dimension
 5905 Smashing Ground
 4803 Brain Control
 5114 Torrential Tribute
@@ -36,12 +34,14 @@
 5548 Rite of Spirit
 5548 Rite of Spirit
 6168 Magician's Circle
-6168 Magician's Circle
-4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 7534 Flamvell Magical
 7534 Flamvell Magical
+4678 Harpie's Feather Duster
+5005 Ring of Destruction
+4343 Raigeki
+4580 Witch of the Black Forest
 
 [extra]  # 7 cards
 7734 Stardust Dragon

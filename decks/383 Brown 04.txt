@@ -10,10 +10,8 @@
 7516 Caius the Shadow Monarch
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
 7423 Armageddon Knight
 7423 Armageddon Knight
-6085 Peten the Dark Clown
 6085 Peten the Dark Clown
 6085 Peten the Dark Clown
 4054 Sangan
@@ -22,11 +20,9 @@
 4930 Mystic Tomato
 6558 Gorz the Emissary of Darkness
 5248 Kycoo the Ghost Destroyer
-5248 Kycoo the Ghost Destroyer
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 4910 Giant Trunade
 5905 Smashing Ground
@@ -42,6 +38,10 @@
 5099 Soul Exchange
 7570 Allure of Darkness
 7570 Allure of Darkness
+5660 Tribe-Infecting Virus
+4343 Raigeki
+4844 Pot of Greed
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

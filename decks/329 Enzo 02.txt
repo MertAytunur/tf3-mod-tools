@@ -4,19 +4,15 @@
 [main]  # 40 cards
 5197 Fire Princess
 5197 Fire Princess
-5197 Fire Princess
 4917 UFO Turtle
 4917 UFO Turtle
 4917 UFO Turtle
 6690 Bountiful Artemis
 6690 Bountiful Artemis
 6690 Bountiful Artemis
-7609 Golden Ladybug
 7609 Golden Ladybug
 7609 Golden Ladybug
 5204 Cure Mermaid
-5204 Cure Mermaid
-5209 Marie the Fallen One
 5209 Marie the Fallen One
 6000 Marshmallon
 5236 Foolish Burial
@@ -37,11 +33,15 @@
 7349 Dark Bribe
 7349 Dark Bribe
 7349 Dark Bribe
-4863 Seven Tools of the Bandit
-4863 Seven Tools of the Bandit
-4862 Magic Jammer
-6217 Divine Wrath
 4887 Mirror Force
+5400 Bottomless Trap Hole
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4803 Brain Control
+4812 Graceful Charity
+4885 Last Will
+4898 Snatch Steal
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

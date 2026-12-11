@@ -9,14 +9,10 @@
 5964 Blowback Dragon
 7675 Twin-Barrel Dragon
 7675 Twin-Barrel Dragon
-7675 Twin-Barrel Dragon
 6390 Cyber Dragon
 6390 Cyber Dragon
 6939 Card Trooper
 5599 Roulette Barrel
-5599 Roulette Barrel
-4421 Mechanicalchaser
-6185 Sasuke Samurai #4
 6185 Sasuke Samurai #4
 6879 Snipe Hunter
 4054 Sangan
@@ -29,19 +25,23 @@
 6783 Overload Fusion
 6782 Future Fusion
 5129 Limiter Removal
-5391 Second Coin Toss
-5391 Second Coin Toss
 5432 Book of Moon
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4844 Pot of Greed
+4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 7807 Genex Controller
 7807 Genex Controller
+4907 The Forceful Sentry
+4901 Delinquent Duo
+4900 Confiscation
+4343 Raigeki
 
 [extra]  # 13 cards
 6264 Gatling Dragon

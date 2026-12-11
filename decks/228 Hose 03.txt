@@ -2,7 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-5880 Dark Magician of Chaos
 4758 Jinzo
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
@@ -12,14 +11,11 @@
 6190 Thestalos the Firestorm Monarch
 6390 Cyber Dragon
 6390 Cyber Dragon
-6418 Goblin Elite Attack Force
 4054 Sangan
 5526 Spirit Reaper
 6000 Marshmallon
 6770 Neo-Spacian Grand Mole
 6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
-7219 Double Summon
 5099 Soul Exchange
 5099 Soul Exchange
 4803 Brain Control
@@ -42,6 +38,10 @@
 7195 Elemental Hero Neos Alius
 7195 Elemental Hero Neos Alius
 7195 Elemental Hero Neos Alius
+4911 Painful Choice
+4343 Raigeki
+4900 Confiscation
+5660 Tribe-Infecting Virus
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

@@ -10,7 +10,6 @@
 7259 Evil Hero Infernal Gainer
 7259 Evil Hero Infernal Gainer
 6784 Elemental Hero Stratos
-6478 Elemental Hero Wildheart
 5831 Gigantes
 6311 Elemental Hero Burstinatrix
 6310 Elemental Hero Avian
@@ -35,13 +34,14 @@
 7381 Dark Calling
 7381 Dark Calling
 7262 Dark Fusion
-7262 Dark Fusion
 4821 Card Destruction
 4966 Premature Burial
-4910 Giant Trunade
 5114 Torrential Tribute
 4887 Mirror Force
 5181 Illusion Gate
+4812 Graceful Charity
+4901 Delinquent Duo
+4678 Harpie's Feather Duster
 
 [extra]  # 15 cards
 7261 Evil Hero Dark Gaia

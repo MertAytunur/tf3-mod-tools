@@ -22,16 +22,12 @@
 3779 Clear World
 5537 Terraforming
 5537 Terraforming
-5537 Terraforming
-7127 Field Barrier
 7127 Field Barrier
 3780 Clear Wall
 3780 Clear Wall
-7570 Allure of Darkness
 7570 Allure of Darkness
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5217 Lightning Vortex
 5905 Smashing Ground
 4835 Fissure
@@ -42,6 +38,10 @@
 4844 Pot of Greed
 4861 Solemn Judgment
 4861 Solemn Judgment
+4343 Raigeki
+4580 Witch of the Black Forest
+4907 The Forceful Sentry
+5005 Ring of Destruction
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

@@ -26,15 +26,11 @@
 5296 Amazoness Spellcaster
 5296 Amazoness Spellcaster
 5328 Reinforcement of the Army
-5328 Reinforcement of the Army
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
-5355 Shrink
 5355 Shrink
 5217 Lightning Vortex
-4803 Brain Control
 5905 Smashing Ground
 5286 Amazoness Archers
 5286 Amazoness Archers
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5799 Sakuretsu Armor
 4860 Change of Heart
+5945 Sixth Sense
+4343 Raigeki
+4812 Graceful Charity
+4885 Last Will
 
 [extra]  # 0 cards
 

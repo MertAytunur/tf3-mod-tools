@@ -6,8 +6,6 @@
 6075 Necroface
 4568 Needle Worm
 4568 Needle Worm
-4568 Needle Worm
-4914 Banisher of the Light
 4914 Banisher of the Light
 4914 Banisher of the Light
 6695 Banisher of the Radiance
@@ -21,8 +19,6 @@
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 5850 Soul Absorption
-5850 Soul Absorption
-4893 Gravekeeper's Servant
 4893 Gravekeeper's Servant
 4821 Card Destruction
 4354 Swords of Revealing Light
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4887 Mirror Force
+4898 Snatch Steal
+5433 Mirage of Nightmare
+4844 Pot of Greed
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

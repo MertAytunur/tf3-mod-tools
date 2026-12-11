@@ -7,17 +7,14 @@
 7117 Raiza the Storm Monarch
 4980 Harpie's Brother
 4980 Harpie's Brother
-4980 Harpie's Brother
 5239 Cyber Harpie Lady
 5239 Cyber Harpie Lady
-5522 Winged Sage Falcos
 5522 Winged Sage Falcos
 5522 Winged Sage Falcos
 7038 Hunter Owl
 7038 Hunter Owl
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
-5255 Garuda the Wind Spirit
 5255 Garuda the Wind Spirit
 4054 Sangan
 4891 Heavy Storm
@@ -27,21 +24,24 @@
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
-4935 Rising Air Current
-4935 Rising Air Current
 5432 Book of Moon
 4678 Harpie's Feather Duster
 6709 Icarus Attack
 6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 7532 Soldier of Mist Valley
 7532 Soldier of Mist Valley
+4844 Pot of Greed
+4860 Change of Heart
+4812 Graceful Charity
+4580 Witch of the Black Forest
 
 [extra]  # 7 cards
 7734 Stardust Dragon

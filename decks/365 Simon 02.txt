@@ -3,23 +3,19 @@
 
 [main]  # 40 cards
 5880 Dark Magician of Chaos
-6236 Sacred Phoenix of Nephthys
 6558 Gorz the Emissary of Darkness
 6114 Mobius the Frost Monarch
 6390 Cyber Dragon
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
 5323 Exiled Force
-5248 Kycoo the Ghost Destroyer
 6879 Snipe Hunter
 7397 Thunder King Rai-Oh
-6960 Gene-Warped Warwolf
 6939 Card Trooper
 4054 Sangan
 5526 Spirit Reaper
 6000 Marshmallon
 4597 Morphing Jar
-5426 Don Zaloog
 4930 Mystic Tomato
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4860 Change of Heart
 4861 Solemn Judgment
+4678 Harpie's Feather Duster
+5945 Sixth Sense
+4911 Painful Choice
+4907 The Forceful Sentry
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

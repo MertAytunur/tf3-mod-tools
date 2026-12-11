@@ -24,24 +24,24 @@
 7458 Six Samurai United
 7458 Six Samurai United
 5328 Reinforcement of the Army
-5328 Reinforcement of the Army
 7314 Cunning of the Six Samurai
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5905 Smashing Ground
 4803 Brain Control
-5432 Book of Moon
 7007 Return of the Six Samurai
 7007 Return of the Six Samurai
 7134 Backs to the Wall
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
-4861 Solemn Judgment
 7400 Dimensional Prison
 4343 Raigeki
+4898 Snatch Steal
+4901 Delinquent Duo
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

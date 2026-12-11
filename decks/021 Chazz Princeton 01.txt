@@ -2,59 +2,62 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-5811 Ojama Yellow
-5811 Ojama Yellow
-5811 Ojama Yellow
-5761 Ojama Green
-5761 Ojama Green
-5761 Ojama Green
-5812 Ojama Black
-5812 Ojama Black
-5812 Ojama Black
-6044 King of the Swamp
-6044 King of the Swamp
-6262 Rescue Cat
-6262 Rescue Cat
 6390 Cyber Dragon
 6390 Cyber Dragon
+5719 D.D. Warrior Lady
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+7537 X-Saber Airbellum
+5661 Des Koala
+5661 Des Koala
 4054 Sangan
-6470 Ojamagic
-6470 Ojamagic
-6470 Ojamagic
-4837 Polymerization
-4837 Polymerization
-3760 Ojamandala
-5839 Ojama Delta Hurricane!!
-7389 Hand Destruction
-7389 Hand Destruction
+6939 Card Trooper
+6654 Dandylion
 4821 Card Destruction
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
+5906 Dimension Fusion
+4835 Fissure
 4891 Heavy Storm
-4909 Mystical Space Typhoon
 4842 Monster Reborn
-5005 Ring of Destruction
-5738 Ojama Trio
-5114 Torrential Tribute
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4818 Scapegoat
+5905 Smashing Ground
+5400 Bottomless Trap Hole
 4887 Mirror Force
-6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
 4861 Solemn Judgment
-6256 The Light - Hex-Sealed Fusion
-6256 The Light - Hex-Sealed Fusion
+4861 Solemn Judgment
+5114 Torrential Tribute
+5236 Foolish Burial
+6879 Snipe Hunter
+5526 Spirit Reaper
+7117 Raiza the Storm Monarch
+7400 Dimensional Prison
+7400 Dimensional Prison
+4844 Pot of Greed
+6511 Pot of Avarice
+4911 Painful Choice
+4343 Raigeki
+4678 Harpie's Feather Duster
+4901 Delinquent Duo
 
-[extra]  # 12 cards
-6126 Ojama King
-6126 Ojama King
-6126 Ojama King
-7179 Ojama Knight
-7179 Ojama Knight
-7179 Ojama Knight
+[extra]  # 15 cards
 7403 Chimeratech Fortress Dragon
-7403 Chimeratech Fortress Dragon
-6396 Cyber Twin Dragon
-6396 Cyber Twin Dragon
-6397 Cyber End Dragon
-6397 Cyber End Dragon
+7698 Colossal Fighter
+7548 Brionac, Dragon of the Ice Barrier
+7898 Black Rose Dragon
+7552 Ally of Justice - Catastor
+7549 Mist Wurm
+7735 Red Dragon Archfiend
+7734 Stardust Dragon
+7736 Goyo Guardian
+7736 Goyo Guardian
+7550 Flamvell Urquizas
+7738 Thought Ruler Archfiend
+7552 Ally of Justice - Catastor
+7548 Brionac, Dragon of the Ice Barrier
+7734 Stardust Dragon
 
 [side]  # 0 cards

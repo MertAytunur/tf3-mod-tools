@@ -21,14 +21,11 @@
 5887 Dark Driceratops
 5887 Dark Driceratops
 5889 Black Tyranno
-6816 Super Conductor Tyranno
 5888 Hyper Hammerhead
 6823 Jurassic World
 6823 Jurassic World
 6823 Jurassic World
 6822 Tail Swipe
-6822 Tail Swipe
-6819 Big Evolution Pill
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -39,9 +36,12 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
 4861 Solemn Judgment
 7400 Dimensional Prison
+4900 Confiscation
+4984 Time Seal
+4901 Delinquent Duo
+4342 Dark Hole
 
 [extra]  # 0 cards
 

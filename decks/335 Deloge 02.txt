@@ -14,7 +14,6 @@
 5414 Dark Dust Spirit
 5381 Asura Priest
 5381 Asura Priest
-5381 Asura Priest
 5376 Susa Soldier
 5376 Susa Soldier
 5376 Susa Soldier
@@ -25,10 +24,7 @@
 4909 Mystical Space Typhoon
 6759 Mausoleum of the Emperor
 6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
 7682 Mirror of Yata
-7682 Mirror of Yata
-7680 Sword of Kusanagi
 5905 Smashing Ground
 4835 Fissure
 4803 Brain Control
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4343 Raigeki
 5799 Sakuretsu Armor
+4907 The Forceful Sentry
+4844 Pot of Greed
+4860 Change of Heart
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

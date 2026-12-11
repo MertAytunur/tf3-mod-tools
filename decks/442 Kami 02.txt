@@ -10,7 +10,6 @@
 7107 Warrior of Atlantis
 7566 Golden Flying Fish
 7566 Golden Flying Fish
-7566 Golden Flying Fish
 7336 Abyssal Kingshark
 7336 Abyssal Kingshark
 7336 Abyssal Kingshark
@@ -31,17 +30,18 @@
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
-6137 Big Wave Small Wave
-5908 Salvage
 6511 Pot of Avarice
 5432 Book of Moon
-7768 Fish Depth Charge
 7768 Fish Depth Charge
 7768 Fish Depth Charge
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4812 Graceful Charity
+5005 Ring of Destruction
+4907 The Forceful Sentry
+5433 Mirage of Nightmare
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

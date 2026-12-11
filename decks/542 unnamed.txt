@@ -4,11 +4,8 @@
 [main]  # 40 cards
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-6599 Chainsaw Insect
 6599 Chainsaw Insect
 6599 Chainsaw Insect
 5145 Goblin Attack Force
@@ -16,7 +13,6 @@
 5145 Goblin Attack Force
 6421 Indomitable Fighter Lei Lei
 6421 Indomitable Fighter Lei Lei
-5245 Zombyra the Dark
 5245 Zombyra the Dark
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
@@ -42,6 +38,10 @@
 4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
+4898 Snatch Steal
+4342 Dark Hole
+5660 Tribe-Infecting Virus
+4911 Painful Choice
 
 [extra]  # 0 cards
 

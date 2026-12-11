@@ -14,8 +14,6 @@
 4915 Giant Rat
 4915 Giant Rat
 6933 Ancient Gear Gadjiltron Chimera
-6933 Ancient Gear Gadjiltron Chimera
-6932 Ancient Gear Gadjiltron Dragon
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
@@ -27,7 +25,6 @@
 5905 Smashing Ground
 4835 Fissure
 4842 Monster Reborn
-4966 Premature Burial
 5432 Book of Moon
 5129 Limiter Removal
 4803 Brain Control
@@ -37,11 +34,14 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
 4861 Solemn Judgment
 4861 Solemn Judgment
 7807 Genex Controller
 7807 Genex Controller
+5660 Tribe-Infecting Virus
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4860 Change of Heart
 
 [extra]  # 9 cards
 7403 Chimeratech Fortress Dragon

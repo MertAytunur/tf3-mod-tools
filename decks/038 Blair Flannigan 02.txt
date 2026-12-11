@@ -33,15 +33,15 @@
 7625 Solar Recharge
 7749 Lightsworn Sabre
 7749 Lightsworn Sabre
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-4966 Premature Burial
 7644 Glorious Illusion
 7644 Glorious Illusion
 7764 Lightsworn Barrier
 4860 Change of Heart
-4887 Mirror Force
 5114 Torrential Tribute
+4342 Dark Hole
+4898 Snatch Steal
+4343 Raigeki
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

@@ -10,15 +10,12 @@
 6480 Oxygeddon
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
-7017 Blizzard Dragon
 7017 Blizzard Dragon
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
 6481 Water Dragon
 6603 Treeborn Frog
-4608 Penguin Soldier
 4608 Penguin Soldier
 4054 Sangan
 6492 Bonding - H2O
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
-6440 Spiritual Water Art - Aoi
+4342 Dark Hole
+4481 Sinister Serpent
+4901 Delinquent Duo
+4900 Confiscation
 
 [extra]  # 0 cards
 

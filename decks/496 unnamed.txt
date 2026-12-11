@@ -4,7 +4,6 @@
 [main]  # 40 cards
 7052 Gellenduo
 7052 Gellenduo
-7052 Gellenduo
 5427 Des Lacooda
 5427 Des Lacooda
 7413 Cyber Valley
@@ -17,9 +16,6 @@
 5788 Final Countdown
 5788 Final Countdown
 5788 Final Countdown
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
@@ -32,16 +28,20 @@
 6278 Threatening Roar
 4812 Graceful Charity
 4886 Waboku
-4886 Waboku
-4886 Waboku
 5616 Thunder of Ruler
 5616 Thunder of Ruler
-5793 Frozen Soul
-5793 Frozen Soul
 5134 Gravity Bind
 5990 Wall of Revealing Light
 7349 Dark Bribe
 7349 Dark Bribe
+4803 Brain Control
+4887 Mirror Force
+5114 Torrential Tribute
+4842 Monster Reborn
+4678 Harpie's Feather Duster
+5660 Tribe-Infecting Virus
+4343 Raigeki
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

@@ -15,16 +15,12 @@
 6233 Divine Dragon Ragnarok
 6233 Divine Dragon Ragnarok
 6257 The Dark - Hex-Sealed Fusion
-6257 The Dark - Hex-Sealed Fusion
 7982 Red-Eyes Wyvern
 7982 Red-Eyes Wyvern
-6547 Axe Dragonute
 6547 Axe Dragonute
 4747 Lord of D.
-7094 Exploder Dragon
 5030 Twin-Headed Behemoth
 6782 Future Fusion
-6433 Dragon's Mirror
 6433 Dragon's Mirror
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5860 Chaos Emperor Dragon - Envoy of the End
 4861 Solemn Judgment
+4911 Painful Choice
+4844 Pot of Greed
+4901 Delinquent Duo
+5005 Ring of Destruction
 
 [extra]  # 15 cards
 6265 King Dragun

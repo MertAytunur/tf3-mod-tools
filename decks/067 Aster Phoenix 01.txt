@@ -9,8 +9,6 @@
 6949 Destiny Hero - Malicious
 6949 Destiny Hero - Malicious
 7095 Destiny Hero - Disk Commander
-6658 Destiny Hero - Doom Lord
-6658 Destiny Hero - Doom Lord
 6755 Destiny Hero - Defender
 6755 Destiny Hero - Defender
 6753 Destiny Hero - Dasher
@@ -20,20 +18,16 @@
 6757 Destiny Hero - Dogma
 7423 Armageddon Knight
 7423 Armageddon Knight
-7421 Dark Armed Dragon
 6950 Destiny Draw
 6950 Destiny Draw
 6950 Destiny Draw
 7570 Allure of Darkness
-7570 Allure of Darkness
-5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 6758 Dark City
 6758 Dark City
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
@@ -42,6 +36,12 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 4898 Snatch Steal
+4812 Graceful Charity
+4580 Witch of the Black Forest
+4343 Raigeki
+4342 Dark Hole
+6949 Destiny Hero - Malicious
+6757 Destiny Hero - Dogma
 
 [extra]  # 0 cards
 

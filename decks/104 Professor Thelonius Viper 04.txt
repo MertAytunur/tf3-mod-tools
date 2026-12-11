@@ -4,24 +4,20 @@
 [main]  # 40 cards
 7522 Evil Dragon Ananta
 7522 Evil Dragon Ananta
-7522 Evil Dragon Ananta
 7190 Alien Shocktrooper
 7190 Alien Shocktrooper
 7190 Alien Shocktrooper
 5759 Gagagigo
 5759 Gagagigo
-5759 Gagagigo
 6804 Alien Warrior
 6804 Alien Warrior
 6804 Alien Warrior
-7546 Worm Dimikles
 7546 Worm Dimikles
 7546 Worm Dimikles
 5323 Exiled Force
 5719 D.D. Warrior Lady
 4054 Sangan
 4597 Morphing Jar
-7166 Snake Rain
 7166 Snake Rain
 7166 Snake Rain
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
+4898 Snatch Steal
+4907 The Forceful Sentry
+4844 Pot of Greed
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

@@ -14,7 +14,6 @@
 7117 Raiza the Storm Monarch
 6040 Double Coston
 6040 Double Coston
-6040 Double Coston
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5423 Pyramid Turtle
@@ -33,15 +32,16 @@
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4842 Monster Reborn
-4966 Premature Burial
 5905 Smashing Ground
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-7470 Dark Illusion
 7400 Dimensional Prison
-4989 Call of the Haunted
+4844 Pot of Greed
+4898 Snatch Steal
+4342 Dark Hole
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5145 Goblin Attack Force
 5145 Goblin Attack Force
-5145 Goblin Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
@@ -14,12 +13,9 @@
 6599 Chainsaw Insect
 6599 Chainsaw Insect
 5245 Zombyra the Dark
-5245 Zombyra the Dark
-7346 Beast King Barbaros
 7346 Beast King Barbaros
 5323 Exiled Force
 5719 D.D. Warrior Lady
-5768 Great Maju Garzett
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4343 Raigeki
+4844 Pot of Greed
+4860 Change of Heart
+4898 Snatch Steal
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

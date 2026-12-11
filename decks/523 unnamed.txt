@@ -19,15 +19,9 @@
 5759 Gagagigo
 5759 Gagagigo
 7017 Blizzard Dragon
-7017 Blizzard Dragon
 6883 Barrier Statue of the Torrent
 4054 Sangan
 4608 Penguin Soldier
-4933 Umiiruka
-4933 Umiiruka
-4933 Umiiruka
-5908 Salvage
-6435 Des Croaking
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -39,9 +33,15 @@
 5114 Torrential Tribute
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4898 Snatch Steal
-6440 Spiritual Water Art - Aoi
+4343 Raigeki
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

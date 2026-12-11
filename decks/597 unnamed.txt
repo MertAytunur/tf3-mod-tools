@@ -4,8 +4,6 @@
 [main]  # 40 cards
 7052 Gellenduo
 7052 Gellenduo
-7052 Gellenduo
-5361 Kelbek
 5361 Kelbek
 5361 Kelbek
 5520 A Cat of Ill Omen
@@ -13,7 +11,6 @@
 5520 A Cat of Ill Omen
 5526 Spirit Reaper
 6000 Marshmallon
-6692 Herald of Purple Light
 6692 Herald of Purple Light
 6692 Herald of Purple Light
 6693 Herald of Green Light
@@ -33,15 +30,18 @@
 6278 Threatening Roar
 6278 Threatening Roar
 4844 Pot of Greed
-4886 Waboku
-4886 Waboku
-4886 Waboku
-5616 Thunder of Ruler
 5616 Thunder of Ruler
 4861 Solemn Judgment
 4861 Solemn Judgment
 7349 Dark Bribe
 7349 Dark Bribe
+4842 Monster Reborn
+5114 Torrential Tribute
+4887 Mirror Force
+4343 Raigeki
+4898 Snatch Steal
+4678 Harpie's Feather Duster
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

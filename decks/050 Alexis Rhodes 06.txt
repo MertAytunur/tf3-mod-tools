@@ -3,8 +3,6 @@
 
 [main]  # 40 cards
 7025 Ice Master
-7025 Ice Master
-7484 Dragon Ice
 7484 Dragon Ice
 6928 Cold Enchanter
 6928 Cold Enchanter
@@ -12,7 +10,6 @@
 5927 Abyss Soldier
 5927 Abyss Soldier
 5927 Abyss Soldier
-7017 Blizzard Dragon
 7017 Blizzard Dragon
 7017 Blizzard Dragon
 4926 Mother Grizzly
@@ -23,7 +20,6 @@
 7812 Ice Blast User Rice
 7527 Blizzed, Guard of the Ice Barrier
 7527 Blizzed, Guard of the Ice Barrier
-5908 Salvage
 5908 Salvage
 5908 Salvage
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4844 Pot of Greed
 4861 Solemn Judgment
+4911 Painful Choice
+4860 Change of Heart
+4901 Delinquent Duo
+4343 Raigeki
 
 [extra]  # 11 cards
 7548 Brionac, Dragon of the Ice Barrier

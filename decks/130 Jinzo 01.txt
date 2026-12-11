@@ -9,7 +9,6 @@
 7579 Jinzo - Returner
 7579 Jinzo - Returner
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
 7516 Caius the Shadow Monarch
 4930 Mystic Tomato
 4930 Mystic Tomato
@@ -18,14 +17,11 @@
 5526 Spirit Reaper
 6879 Snipe Hunter
 5586 Giant Orc
-5586 Giant Orc
-5484 Newdoria
 5484 Newdoria
 4597 Morphing Jar
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5099 Soul Exchange
 5099 Soul Exchange
@@ -42,6 +38,10 @@
 4910 Giant Trunade
 4963 Nobleman of Crossout
 5355 Shrink
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4860 Change of Heart
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

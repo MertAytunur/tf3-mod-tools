@@ -18,8 +18,6 @@
 6503 Brron, Mad King of Dark World
 6974 Kahkki, Guerilla of Dark World
 7348 Mad Reloader
-7348 Mad Reloader
-4597 Morphing Jar
 4054 Sangan
 7002 Dark World Dealings
 7002 Dark World Dealings
@@ -27,11 +25,7 @@
 6512 Dark World Lightning
 6512 Dark World Lightning
 5352 Dragged Down into the Grave
-5352 Dragged Down into the Grave
-7389 Hand Destruction
-7389 Hand Destruction
 4821 Card Destruction
-5123 Card of Safe Return
 5123 Card of Safe Return
 6515 Gateway to Dark World
 4909 Mystical Space Typhoon
@@ -42,6 +36,12 @@
 5544 Raigeki Break
 5544 Raigeki Break
 4812 Graceful Charity
+4803 Brain Control
+4891 Heavy Storm
+4898 Snatch Steal
+4911 Painful Choice
+4678 Harpie's Feather Duster
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

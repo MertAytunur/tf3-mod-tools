@@ -5,11 +5,9 @@
 6190 Thestalos the Firestorm Monarch
 6190 Thestalos the Firestorm Monarch
 6190 Thestalos the Firestorm Monarch
-6938 Flame Ogre
 4917 UFO Turtle
 4917 UFO Turtle
 4917 UFO Turtle
-5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 5876 Blazing Inpachi
@@ -17,7 +15,6 @@
 5876 Blazing Inpachi
 7487 Royal Firestorm Guards
 7487 Royal Firestorm Guards
-7103 Volcanic Slicer
 7103 Volcanic Slicer
 7103 Volcanic Slicer
 4054 Sangan
@@ -40,8 +37,11 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4812 Graceful Charity
-6441 Spiritual Fire Art - Kurenai
 4988 Dust Tornado
+4984 Time Seal
+5005 Ring of Destruction
+4907 The Forceful Sentry
+4960 Imperial Order
 
 [extra]  # 0 cards
 

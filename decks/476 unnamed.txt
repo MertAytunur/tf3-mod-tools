@@ -10,8 +10,6 @@
 5361 Kelbek
 4608 Penguin Soldier
 4608 Penguin Soldier
-4608 Penguin Soldier
-5511 Gravekeeper's Guard
 5511 Gravekeeper's Guard
 5511 Gravekeeper's Guard
 6254 Golem Sentry
@@ -23,7 +21,6 @@
 6770 Neo-Spacian Grand Mole
 7117 Raiza the Storm Monarch
 5526 Spirit Reaper
-6908 Degenerate Circuit
 6908 Degenerate Circuit
 6908 Degenerate Circuit
 4909 Mystical Space Typhoon
@@ -40,8 +37,11 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
 7400 Dimensional Prison
+4901 Delinquent Duo
+4343 Raigeki
+4911 Painful Choice
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

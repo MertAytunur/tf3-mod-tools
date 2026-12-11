@@ -10,17 +10,13 @@
 7516 Caius the Shadow Monarch
 6332 D.D. Survivor
 6332 D.D. Survivor
-6332 D.D. Survivor
-5932 D.D. Assailant
 5932 D.D. Assailant
 5719 D.D. Warrior Lady
-6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 6390 Cyber Dragon
 6390 Cyber Dragon
 5323 Exiled Force
 4597 Morphing Jar
-6707 Dimensional Fissure
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 6670 Grand Convergence
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4343 Raigeki
 7400 Dimensional Prison
+4898 Snatch Steal
+4844 Pot of Greed
+5660 Tribe-Infecting Virus
+4342 Dark Hole
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

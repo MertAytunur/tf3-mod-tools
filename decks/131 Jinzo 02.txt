@@ -7,16 +7,13 @@
 4758 Jinzo
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
 7516 Caius the Shadow Monarch
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
-6040 Double Coston
 6040 Double Coston
 4421 Mechanicalchaser
 4421 Mechanicalchaser
-4421 Mechanicalchaser
+6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 4054 Sangan
@@ -32,6 +29,7 @@
 5905 Smashing Ground
 4835 Fissure
 5217 Lightning Vortex
+5217 Lightning Vortex
 5432 Book of Moon
 5432 Book of Moon
 5505 Enemy Controller
@@ -40,8 +38,10 @@
 4860 Change of Heart
 4910 Giant Trunade
 5129 Limiter Removal
-5217 Lightning Vortex
-6001 Doomcaliber Knight
+4885 Last Will
+4898 Snatch Steal
+4481 Sinister Serpent
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

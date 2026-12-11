@@ -2,8 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-7571 Athena
-7347 Splendid Venus
 7046 Neo-Parshath, the Sky Paladin
 7046 Neo-Parshath, the Sky Paladin
 5951 The Agent of Judgment - Saturn
@@ -11,7 +9,6 @@
 5023 Airknight Parshath
 5023 Airknight Parshath
 5023 Airknight Parshath
-7052 Gellenduo
 7052 Gellenduo
 7052 Gellenduo
 7050 Nova Summoner
@@ -35,13 +32,16 @@
 5905 Smashing Ground
 4354 Swords of Revealing Light
 7053 Aegis of Gaia
-7053 Aegis of Gaia
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4901 Delinquent Duo
+4984 Time Seal
+4343 Raigeki
+4481 Sinister Serpent
+4900 Confiscation
 
 [extra]  # 0 cards
 

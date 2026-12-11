@@ -7,13 +7,10 @@
 6960 Gene-Warped Warwolf
 5823 Berserk Gorilla
 5823 Berserk Gorilla
-5823 Berserk Gorilla
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6195 Pitch-Black Warwolf
-6195 Pitch-Black Warwolf
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6881 Vanity's Fiend
@@ -40,8 +37,11 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5799 Sakuretsu Armor
-4989 Call of the Haunted
 5544 Raigeki Break
+5005 Ring of Destruction
+4898 Snatch Steal
+4812 Graceful Charity
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

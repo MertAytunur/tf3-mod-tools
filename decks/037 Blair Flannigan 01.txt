@@ -32,16 +32,16 @@
 7625 Solar Recharge
 7625 Solar Recharge
 5236 Foolish Burial
-5236 Foolish Burial
-6213 Monster Reincarnation
 6511 Pot of Avarice
-4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4898 Snatch Steal
 4887 Mirror Force
 5114 Torrential Tribute
+4860 Change of Heart
+4911 Painful Choice
+5945 Sixth Sense
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

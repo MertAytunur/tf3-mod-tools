@@ -14,8 +14,6 @@
 5818 Gale Lizard
 5818 Gale Lizard
 5888 Hyper Hammerhead
-5888 Hyper Hammerhead
-5361 Kelbek
 5361 Kelbek
 6114 Mobius the Frost Monarch
 5422 Guardian Sphinx
@@ -23,8 +21,6 @@
 5526 Spirit Reaper
 4054 Sangan
 5908 Salvage
-5908 Salvage
-6908 Degenerate Circuit
 6908 Degenerate Circuit
 4909 Mystical Space Typhoon
 5432 Book of Moon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7529 Practitioner of the Ice Barrier
 7529 Practitioner of the Ice Barrier
+5433 Mirage of Nightmare
+4860 Change of Heart
+5660 Tribe-Infecting Virus
+4898 Snatch Steal
 
 [extra]  # 9 cards
 7736 Goyo Guardian

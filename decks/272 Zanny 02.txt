@@ -4,17 +4,11 @@
 [main]  # 40 cards
 6600 Anteatereatingant
 6600 Anteatereatingant
-6600 Anteatereatingant
-5234 Embodiment of Apophis
 5234 Embodiment of Apophis
 5234 Embodiment of Apophis
 5935 Zoma the Spirit
 5935 Zoma the Spirit
 5935 Zoma the Spirit
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
-5298 Nightmare Wheel
 5298 Nightmare Wheel
 5298 Nightmare Wheel
 5400 Bottomless Trap Hole
@@ -36,12 +30,18 @@
 4812 Graceful Charity
 4988 Dust Tornado
 4988 Dust Tornado
-6448 Dimension Wall
-6448 Dimension Wall
 5990 Wall of Revealing Light
 5914 Compulsory Evacuation Device
 5914 Compulsory Evacuation Device
 4956 Ceasefire
+6390 Cyber Dragon
+4054 Sangan
+5719 D.D. Warrior Lady
+6390 Cyber Dragon
+5660 Tribe-Infecting Virus
+4343 Raigeki
+4844 Pot of Greed
+4860 Change of Heart
 
 [extra]  # 0 cards
 

@@ -17,16 +17,12 @@
 6503 Brron, Mad King of Dark World
 6503 Brron, Mad King of Dark World
 6974 Kahkki, Guerilla of Dark World
-5301 Dark Ruler Ha Des
-5762 Archfiend Soldier
-4597 Morphing Jar
 4054 Sangan
 7002 Dark World Dealings
 7002 Dark World Dealings
 7002 Dark World Dealings
 6512 Dark World Lightning
 6512 Dark World Lightning
-5352 Dragged Down into the Grave
 5352 Dragged Down into the Grave
 4821 Card Destruction
 6515 Gateway to Dark World
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4898 Snatch Steal
 5400 Bottomless Trap Hole
+4812 Graceful Charity
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4580 Witch of the Black Forest
 
 [extra]  # 0 cards
 

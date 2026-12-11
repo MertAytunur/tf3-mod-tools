@@ -6,8 +6,6 @@
 5410 Vampire Lord
 5410 Vampire Lord
 5410 Vampire Lord
-6287 Vampire's Curse
-5902 Ryu Kokki
 5958 Vampire Lady
 5423 Pyramid Turtle
 5423 Pyramid Turtle
@@ -28,13 +26,11 @@
 5123 Card of Safe Return
 5123 Card of Safe Return
 5162 Creature Swap
-4989 Call of the Haunted
 5236 Foolish Burial
 5236 Foolish Burial
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
+4901 Delinquent Duo
+4885 Last Will
+4678 Harpie's Feather Duster
+4984 Time Seal
 
 [extra]  # 8 cards
 7848 Doomkaiser Dragon

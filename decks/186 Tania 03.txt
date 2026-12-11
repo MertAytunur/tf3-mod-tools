@@ -17,7 +17,6 @@
 5291 Amazoness Chain Master
 5017 Command Knight
 5017 Command Knight
-5017 Command Knight
 5932 D.D. Assailant
 5932 D.D. Assailant
 5719 D.D. Warrior Lady
@@ -27,21 +26,22 @@
 5355 Shrink
 4812 Graceful Charity
 5432 Book of Moon
-5432 Book of Moon
 5905 Smashing Ground
 4835 Fissure
 5217 Lightning Vortex
 5296 Amazoness Spellcaster
 5399 Royal Oppression
 5399 Royal Oppression
-5399 Royal Oppression
-5106 Mask of Restrict
 5106 Mask of Restrict
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5286 Amazoness Archers
+4343 Raigeki
+4844 Pot of Greed
+4898 Snatch Steal
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

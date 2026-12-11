@@ -4,15 +4,12 @@
 [main]  # 40 cards
 7052 Gellenduo
 7052 Gellenduo
-7052 Gellenduo
 4922 Nimble Momonga
 4922 Nimble Momonga
 4922 Nimble Momonga
 5361 Kelbek
-5361 Kelbek
 4880 Wall of Illusion
 4880 Wall of Illusion
-7413 Cyber Valley
 7413 Cyber Valley
 6000 Marshmallon
 5526 Spirit Reaper
@@ -25,14 +22,11 @@
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
-5225 The Dark Door
-5225 The Dark Door
 5120 Nightmare's Steelcage
 5120 Nightmare's Steelcage
 4354 Swords of Revealing Light
 6054 Level Limit - Area B
 6161 Gold Sarcophagus
-4965 The Shallow Grave
 5134 Gravity Bind
 5990 Wall of Revealing Light
 4887 Mirror Force
@@ -41,7 +35,13 @@
 4812 Graceful Charity
 7349 Dark Bribe
 7349 Dark Bribe
-5232 Judgment of Anubis
+4842 Monster Reborn
+5114 Torrential Tribute
+4803 Brain Control
+5005 Ring of Destruction
+4678 Harpie's Feather Duster
+4860 Change of Heart
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

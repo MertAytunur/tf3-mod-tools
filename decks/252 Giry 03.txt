@@ -7,7 +7,6 @@
 6755 Destiny Hero - Defender
 7413 Cyber Valley
 7413 Cyber Valley
-7413 Cyber Valley
 6000 Marshmallon
 5526 Spirit Reaper
 4108 Mask of Darkness
@@ -24,24 +23,25 @@
 4354 Swords of Revealing Light
 6054 Level Limit - Area B
 4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
 4818 Scapegoat
 5134 Gravity Bind
 6278 Threatening Roar
 6278 Threatening Roar
 4812 Graceful Charity
 4886 Waboku
-4886 Waboku
-4886 Waboku
 5616 Thunder of Ruler
 5616 Thunder of Ruler
 6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-6006 Legacy of Yata-Garasu
-4804 Negate Attack
 4804 Negate Attack
 5447 Pyro Clock of Destiny
+5114 Torrential Tribute
+4842 Monster Reborn
+4803 Brain Control
+4887 Mirror Force
+4911 Painful Choice
+4343 Raigeki
+5433 Mirage of Nightmare
+5945 Sixth Sense
 
 [extra]  # 0 cards
 

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6892 Combo Fighter
 6892 Combo Fighter
-6892 Combo Fighter
-6893 Combo Master
 6893 Combo Master
 6328 Monk Fighter
 6328 Monk Fighter
@@ -13,14 +11,12 @@
 6329 Master Monk
 6329 Master Monk
 6329 Master Monk
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 4915 Giant Rat
 4915 Giant Rat
 5323 Exiled Force
 5719 D.D. Warrior Lady
 4054 Sangan
-5318 Marauding Captain
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 6352 Legendary Black Belt
@@ -42,6 +38,10 @@
 4354 Swords of Revealing Light
 4866 Royal Decree
 4866 Royal Decree
+5660 Tribe-Infecting Virus
+4580 Witch of the Black Forest
+5433 Mirage of Nightmare
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

@@ -25,23 +25,23 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4910 Giant Trunade
 5786 Falling Down
-5786 Falling Down
-5432 Book of Moon
 5432 Book of Moon
 5114 Torrential Tribute
 4887 Mirror Force
-5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 4678 Harpie's Feather Duster
+4907 The Forceful Sentry
+4911 Painful Choice
+4901 Delinquent Duo
+4860 Change of Heart
 
 [extra]  # 13 cards
 7738 Thought Ruler Archfiend

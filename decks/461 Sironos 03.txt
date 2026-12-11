@@ -4,16 +4,13 @@
 [main]  # 40 cards
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
-6695 Banisher of the Radiance
 6690 Bountiful Artemis
 6690 Bountiful Artemis
 6690 Bountiful Artemis
 6694 Layard the Liberator
-6694 Layard the Liberator
 7574 Honest
 7574 Honest
 7574 Honest
-6688 Majestic Mech - Ohka
 6688 Majestic Mech - Ohka
 6688 Majestic Mech - Ohka
 6696 Voltanis the Adjudicator
@@ -29,19 +26,22 @@
 5432 Book of Moon
 4963 Nobleman of Crossout
 6710 Miraculous Descent
-6710 Miraculous Descent
 4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
 7349 Dark Bribe
 7349 Dark Bribe
 7349 Dark Bribe
-4804 Negate Attack
-4804 Negate Attack
 4887 Mirror Force
 5114 Torrential Tribute
 7400 Dimensional Prison
 4898 Snatch Steal
+5400 Bottomless Trap Hole
+4891 Heavy Storm
+5660 Tribe-Infecting Virus
+5433 Mirage of Nightmare
+4678 Harpie's Feather Duster
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

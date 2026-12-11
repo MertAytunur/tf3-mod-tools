@@ -10,8 +10,6 @@
 6162 Silent Swordsman LV3
 5318 Marauding Captain
 5318 Marauding Captain
-5318 Marauding Captain
-5017 Command Knight
 5017 Command Knight
 5017 Command Knight
 5323 Exiled Force
@@ -19,7 +17,6 @@
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
 5932 D.D. Assailant
-5059 Gearfried the Iron Knight
 5059 Gearfried the Iron Knight
 4054 Sangan
 4891 Heavy Storm
@@ -39,9 +36,12 @@
 4343 Raigeki
 5505 Enemy Controller
 5505 Enemy Controller
-5330 The Warrior Returning Alive
 4866 Royal Decree
 4866 Royal Decree
+4678 Harpie's Feather Duster
+4580 Witch of the Black Forest
+4844 Pot of Greed
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

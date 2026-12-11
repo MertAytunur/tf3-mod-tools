@@ -8,15 +8,12 @@
 7421 Dark Armed Dragon
 5301 Dark Ruler Ha Des
 5301 Dark Ruler Ha Des
-5301 Dark Ruler Ha Des
 7516 Caius the Shadow Monarch
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
 5762 Archfiend Soldier
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5484 Newdoria
 5484 Newdoria
 5484 Newdoria
 4921 Giant Germ
@@ -36,12 +33,15 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4898 Snatch Steal
+4911 Painful Choice
+4960 Imperial Order
+4860 Change of Heart
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

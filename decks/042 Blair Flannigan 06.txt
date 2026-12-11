@@ -7,7 +7,6 @@
 5177 Maiden in Love
 5955 The Unhappy Girl
 5955 The Unhappy Girl
-5955 The Unhappy Girl
 4924 Shining Angel
 4924 Shining Angel
 4924 Shining Angel
@@ -16,17 +15,14 @@
 7574 Honest
 4499 Maha Vailo
 4499 Maha Vailo
-5031 Injection Fairy Lily
 5031 Injection Fairy Lily
 5719 D.D. Warrior Lady
 6000 Marshmallon
 5178 Cupid Kiss
 5178 Cupid Kiss
-5178 Cupid Kiss
 5213 Mage Power
 5213 Mage Power
 5212 United We Stand
-5180 Happy Marriage
 5162 Creature Swap
 4678 Harpie's Feather Duster
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
+4900 Confiscation
+4580 Witch of the Black Forest
+4984 Time Seal
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

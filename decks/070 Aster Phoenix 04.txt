@@ -15,7 +15,6 @@
 7095 Destiny Hero - Disk Commander
 7413 Cyber Valley
 7413 Cyber Valley
-7413 Cyber Valley
 6950 Destiny Draw
 6950 Destiny Draw
 6950 Destiny Draw
@@ -24,10 +23,7 @@
 7570 Allure of Darkness
 7570 Allure of Darkness
 7570 Allure of Darkness
-4895 Upstart Goblin
 4812 Graceful Charity
-7389 Hand Destruction
-7389 Hand Destruction
 4821 Card Destruction
 5688 Magical Stone Excavation
 5688 Magical Stone Excavation
@@ -39,9 +35,13 @@
 4909 Mystical Space Typhoon
 6444 Magical Explosion
 6444 Magical Explosion
-6444 Magical Explosion
 4887 Mirror Force
 5114 Torrential Tribute
+4343 Raigeki
+5660 Tribe-Infecting Virus
+4342 Dark Hole
+4481 Sinister Serpent
+4803 Brain Control
 
 [extra]  # 0 cards
 

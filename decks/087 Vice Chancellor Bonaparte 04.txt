@@ -12,8 +12,6 @@
 4915 Giant Rat
 4915 Giant Rat
 4108 Mask of Darkness
-4108 Mask of Darkness
-6201 Dekoichi the Battlechanted Locomotive
 6201 Dekoichi the Battlechanted Locomotive
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -27,10 +25,8 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-5432 Book of Moon
 5432 Book of Moon
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 5446 Trap Dustshoot
 7807 Genex Controller
 7807 Genex Controller
+4901 Delinquent Duo
+4885 Last Will
+4342 Dark Hole
+4911 Painful Choice
 
 [extra]  # 11 cards
 7403 Chimeratech Fortress Dragon

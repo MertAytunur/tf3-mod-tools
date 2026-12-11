@@ -16,9 +16,6 @@
 4915 Giant Rat
 4915 Giant Rat
 7849 Plaguespreader Zombie
-5902 Ryu Kokki
-7804 Red Ogre
-6239 Granmarg the Rock Monarch
 6239 Granmarg the Rock Monarch
 6939 Card Trooper
 5526 Spirit Reaper
@@ -31,7 +28,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5236 Foolish Burial
 5162 Creature Swap
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 4860 Change of Heart
+5945 Sixth Sense
+5433 Mirage of Nightmare
+4343 Raigeki
+4900 Confiscation
 
 [extra]  # 12 cards
 7848 Doomkaiser Dragon

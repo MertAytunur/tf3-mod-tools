@@ -3,14 +3,11 @@
 
 [main]  # 40 cards
 4377 Sanga of the Thunder
-4377 Sanga of the Thunder
-4379 Suijin
 4379 Suijin
 4375 Wall Shadow
 4372 Labyrinth Wall
 4372 Labyrinth Wall
 4374 Shadow Ghoul
-5409 Kaiser Sea Horse
 5409 Kaiser Sea Horse
 5409 Kaiser Sea Horse
 6120 Unshaven Angler
@@ -25,7 +22,6 @@
 4658 Magical Labyrinth
 5099 Soul Exchange
 5099 Soul Exchange
-5613 Tribute Doll
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
+5945 Sixth Sense
+4812 Graceful Charity
+5005 Ring of Destruction
+4343 Raigeki
 
 [extra]  # 0 cards
 

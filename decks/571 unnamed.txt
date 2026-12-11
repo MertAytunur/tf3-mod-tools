@@ -6,15 +6,11 @@
 6784 Elemental Hero Stratos
 7725 Kunoichi
 7725 Kunoichi
-7725 Kunoichi
-5828 Chaosrider Gustaph
 5828 Chaosrider Gustaph
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 5255 Garuda the Wind Spirit
-5255 Garuda the Wind Spirit
-5832 Silpheed
 5832 Silpheed
 5037 Slate Warrior
 5037 Slate Warrior
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4812 Graceful Charity
+4984 Time Seal
+4898 Snatch Steal
+5433 Mirage of Nightmare
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

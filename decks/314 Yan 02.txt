@@ -21,8 +21,6 @@
 5023 Airknight Parshath
 7046 Neo-Parshath, the Sky Paladin
 7052 Gellenduo
-7052 Gellenduo
-5719 D.D. Warrior Lady
 5982 The Sanctuary in the Sky
 5982 The Sanctuary in the Sky
 5982 The Sanctuary in the Sky
@@ -30,7 +28,6 @@
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 4842 Monster Reborn
-4966 Premature Burial
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4803 Brain Control
@@ -40,8 +37,11 @@
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
-4989 Call of the Haunted
 5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
+4343 Raigeki
+4900 Confiscation
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

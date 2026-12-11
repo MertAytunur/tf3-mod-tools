@@ -29,19 +29,19 @@
 6054 Level Limit - Area B
 4909 Mystical Space Typhoon
 4354 Swords of Revealing Light
-5432 Book of Moon
 4812 Graceful Charity
 5134 Gravity Bind
-4870 Magical Thorn
 4870 Magical Thorn
 4870 Magical Thorn
 5548 Rite of Spirit
 5548 Rite of Spirit
 4887 Mirror Force
 5124 Magic Cylinder
-5232 Judgment of Anubis
 4861 Solemn Judgment
-4861 Solemn Judgment
+4343 Raigeki
+4580 Witch of the Black Forest
+4860 Change of Heart
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

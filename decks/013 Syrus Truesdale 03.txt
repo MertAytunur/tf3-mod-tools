@@ -13,7 +13,6 @@
 6832 Cyberdark Keel
 7193 Hunter Dragon
 7193 Hunter Dragon
-7193 Hunter Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 5030 Twin-Headed Behemoth
@@ -26,15 +25,12 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
-5236 Foolish Burial
 5236 Foolish Burial
 6782 Future Fusion
 6783 Overload Fusion
 7217 Cyberdark Impact!
 5129 Limiter Removal
-7570 Allure of Darkness
 7570 Allure of Darkness
 5905 Smashing Ground
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4667 Crush Card Virus
 4861 Solemn Judgment
 4898 Snatch Steal
+4900 Confiscation
+4860 Change of Heart
+4342 Dark Hole
+4678 Harpie's Feather Duster
 
 [extra]  # 6 cards
 6833 Cyberdark Dragon

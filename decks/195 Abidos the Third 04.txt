@@ -6,7 +6,6 @@
 7854 Red-Eyes Zombie Dragon
 7359 Mezuki
 7359 Mezuki
-7359 Mezuki
 5561 Goblin Zombie
 5561 Goblin Zombie
 5561 Goblin Zombie
@@ -16,7 +15,6 @@
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5423 Pyramid Turtle
-7856 Paladin of the Cursed Dragon
 7856 Paladin of the Cursed Dragon
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie
@@ -25,8 +23,6 @@
 7857 Zombie World
 5430 Book of Life
 5430 Book of Life
-5430 Book of Life
-5123 Card of Safe Return
 5123 Card of Safe Return
 5236 Foolish Burial
 5236 Foolish Burial
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4911 Painful Choice
+4812 Graceful Charity
+5005 Ring of Destruction
+4907 The Forceful Sentry
+4580 Witch of the Black Forest
 
 [extra]  # 13 cards
 7848 Doomkaiser Dragon

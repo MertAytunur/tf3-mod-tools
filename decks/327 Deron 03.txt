@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5869 Magician's Valkyria
 5869 Magician's Valkyria
-5869 Magician's Valkyria
 6507 Familiar-Possessed - Aussa
 6510 Familiar-Possessed - Wynn
 6508 Familiar-Possessed - Eria
@@ -22,8 +21,6 @@
 5719 D.D. Warrior Lady
 5752 Magical Dimension
 5752 Magical Dimension
-5752 Magical Dimension
-6169 Magicians Unite
 5213 Mage Power
 4909 Mystical Space Typhoon
 4891 Heavy Storm
@@ -35,13 +32,16 @@
 5432 Book of Moon
 6168 Magician's Circle
 6168 Magician's Circle
-6168 Magician's Circle
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4434 Magician of Faith
+4481 Sinister Serpent
+4342 Dark Hole
+4898 Snatch Steal
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

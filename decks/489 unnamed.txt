@@ -4,14 +4,10 @@
 [main]  # 40 cards
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
-5004 Vorse Raider
 5004 Vorse Raider
 5004 Vorse Raider
 4538 Gemini Elf
 4538 Gemini Elf
-4538 Gemini Elf
-4421 Mechanicalchaser
 4421 Mechanicalchaser
 4421 Mechanicalchaser
 4028 Summoned Skull
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5799 Sakuretsu Armor
 4844 Pot of Greed
+4901 Delinquent Duo
+4860 Change of Heart
+4812 Graceful Charity
+4580 Witch of the Black Forest
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

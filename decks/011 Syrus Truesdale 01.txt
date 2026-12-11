@@ -3,14 +3,11 @@
 
 [main]  # 40 cards
 6735 Expressroid
-6735 Expressroid
-6735 Expressroid
 6738 Submarineroid
 6738 Submarineroid
 6386 Steamroid
 6386 Steamroid
 6386 Steamroid
-6741 Stealthroid
 6741 Stealthroid
 6743 Truckroid
 6743 Truckroid
@@ -42,6 +39,9 @@
 6390 Cyber Dragon
 4844 Pot of Greed
 6161 Gold Sarcophagus
+4900 Confiscation
+4343 Raigeki
+4911 Painful Choice
 
 [extra]  # 12 cards
 6835 Super Vehicroid - Stealth Union

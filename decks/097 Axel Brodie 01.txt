@@ -11,7 +11,6 @@
 7103 Volcanic Slicer
 7487 Royal Firestorm Guards
 7487 Royal Firestorm Guards
-7487 Royal Firestorm Guards
 7083 Volcanic Scattershot
 7083 Volcanic Scattershot
 7083 Volcanic Scattershot
@@ -20,7 +19,6 @@
 7082 Volcanic Shell
 7415 Volcanic Counter
 4054 Sangan
-4597 Morphing Jar
 7086 Blaze Accelerator
 7086 Blaze Accelerator
 7086 Blaze Accelerator
@@ -29,7 +27,6 @@
 7089 Wild Fire
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 6511 Pot of Avarice
@@ -39,9 +36,12 @@
 4812 Graceful Charity
 7400 Dimensional Prison
 4861 Solemn Judgment
-4861 Solemn Judgment
 7819 Flamvell Archer
 7819 Flamvell Archer
+4911 Painful Choice
+4901 Delinquent Duo
+4580 Witch of the Black Forest
+4678 Harpie's Feather Duster
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

@@ -3,13 +3,10 @@
 
 [main]  # 40 cards
 7347 Splendid Venus
-7347 Splendid Venus
-7571 Athena
 7571 Athena
 6847 Cyber Angel - Dakini
 6847 Cyber Angel - Dakini
 6688 Majestic Mech - Ohka
-6688 Majestic Mech - Ohka
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
@@ -22,7 +19,6 @@
 7574 Honest
 7574 Honest
 7574 Honest
-7050 Nova Summoner
 7050 Nova Summoner
 6000 Marshmallon
 4054 Sangan
@@ -42,6 +38,10 @@
 5432 Book of Moon
 4866 Royal Decree
 4866 Royal Decree
+4481 Sinister Serpent
+4844 Pot of Greed
+4898 Snatch Steal
+4885 Last Will
 
 [extra]  # 0 cards
 

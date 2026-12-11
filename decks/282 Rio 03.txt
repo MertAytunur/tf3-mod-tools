@@ -6,14 +6,11 @@
 6640 Exxod, Master of The Guard
 5422 Guardian Sphinx
 5422 Guardian Sphinx
-5422 Guardian Sphinx
 6321 Hieracosphinx
 6321 Hieracosphinx
 6322 Criosphinx
 6254 Golem Sentry
 6254 Golem Sentry
-6254 Golem Sentry
-6330 Guardian Statue
 6330 Guardian Statue
 6330 Guardian Statue
 6331 Medusa Worm
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
+4898 Snatch Steal
+4343 Raigeki
+4812 Graceful Charity
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

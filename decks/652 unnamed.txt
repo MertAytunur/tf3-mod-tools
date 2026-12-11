@@ -17,14 +17,10 @@
 6118 Masked Dragon
 6118 Masked Dragon
 6547 Axe Dragonute
-6547 Axe Dragonute
-6196 Mirage Dragon
 6196 Mirage Dragon
 7567 Prime Material Dragon
 4054 Sangan
 6133 Level Up!
-6133 Level Up!
-6433 Dragon's Mirror
 6433 Dragon's Mirror
 6782 Future Fusion
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
+4860 Change of Heart
+4678 Harpie's Feather Duster
+4900 Confiscation
+5660 Tribe-Infecting Virus
 
 [extra]  # 3 cards
 5502 F.G.D.

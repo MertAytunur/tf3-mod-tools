@@ -12,10 +12,7 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 7208 Crystal Seer
-7208 Crystal Seer
-5410 Vampire Lord
 5410 Vampire Lord
 4054 Sangan
 5526 Spirit Reaper
@@ -39,9 +36,12 @@
 5544 Raigeki Break
 5544 Raigeki Break
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
 7534 Flamvell Magical
 7534 Flamvell Magical
+4343 Raigeki
+4844 Pot of Greed
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 9 cards
 7736 Goyo Guardian

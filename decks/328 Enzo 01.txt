@@ -4,19 +4,15 @@
 [main]  # 40 cards
 5197 Fire Princess
 5197 Fire Princess
-5197 Fire Princess
 4917 UFO Turtle
 4917 UFO Turtle
 4917 UFO Turtle
-7609 Golden Ladybug
 7609 Golden Ladybug
 7609 Golden Ladybug
 4922 Nimble Momonga
 4922 Nimble Momonga
 4922 Nimble Momonga
 5209 Marie the Fallen One
-5209 Marie the Fallen One
-5204 Cure Mermaid
 6000 Marshmallon
 5236 Foolish Burial
 5236 Foolish Burial
@@ -30,18 +26,22 @@
 5531 Dark Room of Nightmare
 5607 Poison of the Old Man
 5607 Poison of the Old Man
-5350 Emergency Provisions
 5125 Solemn Wishes
 5125 Solemn Wishes
 5125 Solemn Wishes
 5134 Gravity Bind
-5994 Draining Shield
-5994 Draining Shield
-5994 Draining Shield
 4887 Mirror Force
 7400 Dimensional Prison
 4812 Graceful Charity
 5124 Magic Cylinder
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4803 Brain Control
+5114 Torrential Tribute
+4580 Witch of the Black Forest
+5660 Tribe-Infecting Virus
+4844 Pot of Greed
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

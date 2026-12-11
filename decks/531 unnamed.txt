@@ -11,7 +11,6 @@
 6703 Batteryman D
 6703 Batteryman D
 6685 Super-Electromagnetic Voltech Dragon
-6685 Super-Electromagnetic Voltech Dragon
 6176 The Creator
 6176 The Creator
 6177 The Creator Incarnate
@@ -25,9 +24,7 @@
 6348 Battery Charger
 6348 Battery Charger
 6542 Inferno Reckless Summon
-6542 Inferno Reckless Summon
 7629 Short Circuit
-7751 Recycling Batteries
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
+4860 Change of Heart
+4844 Pot of Greed
+4342 Dark Hole
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

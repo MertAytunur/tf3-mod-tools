@@ -17,16 +17,12 @@
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
-5526 Spirit Reaper
-6000 Marshmallon
 6939 Card Trooper
-5099 Soul Exchange
 5099 Soul Exchange
 5099 Soul Exchange
 6514 Boss Rush
 3750 Shield Recovery
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5129 Limiter Removal
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4861 Solemn Judgment
 4861 Solemn Judgment
+5433 Mirage of Nightmare
+4901 Delinquent Duo
+4343 Raigeki
+4481 Sinister Serpent
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

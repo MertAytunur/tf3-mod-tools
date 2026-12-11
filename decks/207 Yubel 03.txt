@@ -13,14 +13,11 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5650 Apprentice Magician
-5651 Old Vindictive Magician
 4930 Mystic Tomato
 4930 Mystic Tomato
 4930 Mystic Tomato
-7436 The Calculator
 7436 The Calculator
 4054 Sangan
-6558 Gorz the Emissary of Darkness
 5526 Spirit Reaper
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -33,7 +30,6 @@
 5217 Lightning Vortex
 7636 Limit Reverse
 7636 Limit Reverse
-7636 Limit Reverse
 5114 Torrential Tribute
 4887 Mirror Force
 5544 Raigeki Break
@@ -42,6 +38,10 @@
 4898 Snatch Steal
 4861 Solemn Judgment
 4861 Solemn Judgment
+5945 Sixth Sense
+4960 Imperial Order
+4343 Raigeki
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

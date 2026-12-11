@@ -31,17 +31,17 @@
 7002 Dark World Dealings
 7002 Dark World Dealings
 7002 Dark World Dealings
-4821 Card Destruction
 6512 Dark World Lightning
 6512 Dark World Lightning
 4909 Mystical Space Typhoon
-4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
 5548 Rite of Spirit
-7400 Dimensional Prison
 4844 Pot of Greed
-5400 Bottomless Trap Hole
+4812 Graceful Charity
+4860 Change of Heart
+4898 Snatch Steal
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

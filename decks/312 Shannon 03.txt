@@ -10,12 +10,10 @@
 5873 Neo Bug
 6599 Chainsaw Insect
 6599 Chainsaw Insect
-6599 Chainsaw Insect
 7199 Grasschopper
 7199 Grasschopper
 6602 Doom Dozer
 6602 Doom Dozer
-7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 4054 Sangan
@@ -29,19 +27,21 @@
 4835 Fissure
 5432 Book of Moon
 5432 Book of Moon
-4932 Gaia Power
-4932 Gaia Power
 5217 Lightning Vortex
-7136 Secrets of the Gallant
 7136 Secrets of the Gallant
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
+4343 Raigeki
+4580 Witch of the Black Forest
+4860 Change of Heart
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

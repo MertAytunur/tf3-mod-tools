@@ -10,10 +10,13 @@
 5120 Nightmare's Steelcage
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 4354 Swords of Revealing Light
 6054 Level Limit - Area B
+4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
 5298 Nightmare Wheel
@@ -23,25 +26,22 @@
 6278 Threatening Roar
 4812 Graceful Charity
 5124 Magic Cylinder
-5531 Dark Room of Nightmare
-5614 Wave-Motion Cannon
-5536 Dark Snake Syndrome
-5536 Dark Snake Syndrome
-5536 Dark Snake Syndrome
-5126 Burning Land
 5126 Burning Land
 5126 Burning Land
 5104 Mask of Dispel
 5104 Mask of Dispel
-5104 Mask of Dispel
-4938 Messenger of Peace
-6448 Dimension Wall
-6448 Dimension Wall
-6448 Dimension Wall
 7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
+4901 Delinquent Duo
+4844 Pot of Greed
+4984 Time Seal
+5005 Ring of Destruction
+4842 Monster Reborn
+4887 Mirror Force
+4803 Brain Control
+5114 Torrential Tribute
 
 [extra]  # 0 cards
 

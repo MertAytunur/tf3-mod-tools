@@ -4,12 +4,10 @@
 [main]  # 40 cards
 5301 Dark Ruler Ha Des
 5301 Dark Ruler Ha Des
-5301 Dark Ruler Ha Des
 6558 Gorz the Emissary of Darkness
 4930 Mystic Tomato
 4930 Mystic Tomato
 4930 Mystic Tomato
-5484 Newdoria
 5484 Newdoria
 5484 Newdoria
 4921 Giant Germ
@@ -18,8 +16,6 @@
 4054 Sangan
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
-5037 Slate Warrior
 5037 Slate Warrior
 5526 Spirit Reaper
 5162 Creature Swap
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4812 Graceful Charity
+4984 Time Seal
+4580 Witch of the Black Forest
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

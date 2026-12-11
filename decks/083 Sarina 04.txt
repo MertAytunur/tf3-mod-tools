@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6332 D.D. Survivor
 6332 D.D. Survivor
-6332 D.D. Survivor
-5822 D.D. Scout Plane
 5822 D.D. Scout Plane
 5822 D.D. Scout Plane
 7516 Caius the Shadow Monarch
@@ -24,7 +22,6 @@
 5526 Spirit Reaper
 6707 Dimensional Fissure
 6707 Dimensional Fissure
-6707 Dimensional Fissure
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 5099 Soul Exchange
@@ -34,7 +31,6 @@
 4909 Mystical Space Typhoon
 5905 Smashing Ground
 6682 Macro Cosmos
-6682 Macro Cosmos
 4861 Solemn Judgment
 4861 Solemn Judgment
 4887 Mirror Force
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4860 Change of Heart
 7400 Dimensional Prison
+4342 Dark Hole
+4901 Delinquent Duo
+5005 Ring of Destruction
+4343 Raigeki
 
 [extra]  # 0 cards
 

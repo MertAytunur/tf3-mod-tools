@@ -9,16 +9,12 @@
 7215 Zombie Master
 7215 Zombie Master
 5902 Ryu Kokki
-5902 Ryu Kokki
 7359 Mezuki
 7359 Mezuki
-7340 Il Blud
 5561 Goblin Zombie
 5561 Goblin Zombie
 5663 Magical Merchant
 5663 Magical Merchant
-5663 Magical Merchant
-5827 Chaos Necromancer
 5833 Chaos Sorcerer
 4930 Mystic Tomato
 4930 Mystic Tomato
@@ -42,6 +38,10 @@
 4803 Brain Control
 5430 Book of Life
 5430 Book of Life
+4343 Raigeki
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+5005 Ring of Destruction
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

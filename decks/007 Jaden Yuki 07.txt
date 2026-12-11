@@ -17,9 +17,7 @@
 6311 Elemental Hero Burstinatrix
 6044 King of the Swamp
 6044 King of the Swamp
-6044 King of the Swamp
 4597 Morphing Jar
-6673 R - Righteous Justice
 6673 R - Righteous Justice
 6673 R - Righteous Justice
 6672 E - Emergency Call
@@ -38,10 +36,12 @@
 4837 Polymerization
 5114 Torrential Tribute
 4887 Mirror Force
-6356 Hero Signal
-6356 Hero Signal
 4343 Raigeki
 6782 Future Fusion
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4898 Snatch Steal
 
 [extra]  # 15 cards
 6731 Elemental Hero Terra Firma

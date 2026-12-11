@@ -15,13 +15,9 @@
 5509 Gravekeeper's Spy
 5509 Gravekeeper's Spy
 6201 Dekoichi the Battlechanted Locomotive
-6201 Dekoichi the Battlechanted Locomotive
-4108 Mask of Darkness
 4108 Mask of Darkness
 4054 Sangan
 5526 Spirit Reaper
-4597 Morphing Jar
-5719 D.D. Warrior Lady
 5099 Soul Exchange
 5099 Soul Exchange
 5099 Soul Exchange
@@ -34,14 +30,18 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
-5448 Reckless Greed
-5448 Reckless Greed
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4860 Change of Heart
 4887 Mirror Force
 5114 Torrential Tribute
 4667 Crush Card Virus
 5446 Trap Dustshoot
+4900 Confiscation
+5005 Ring of Destruction
+4580 Witch of the Black Forest
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

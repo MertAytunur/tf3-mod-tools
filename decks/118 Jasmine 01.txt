@@ -16,10 +16,8 @@
 5021 Birdface
 5021 Birdface
 7038 Hunter Owl
-7038 Hunter Owl
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
-7117 Raiza the Storm Monarch
 6207 Harpies' Hunting Ground
 6207 Harpies' Hunting Ground
 6207 Harpies' Hunting Ground
@@ -29,19 +27,21 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5905 Smashing Ground
 4803 Brain Control
 5432 Book of Moon
 6722 Hysteric Party
 6722 Hysteric Party
 6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
 5114 Torrential Tribute
 4844 Pot of Greed
 7532 Soldier of Mist Valley
 7532 Soldier of Mist Valley
+4343 Raigeki
+4907 The Forceful Sentry
+4860 Change of Heart
+5660 Tribe-Infecting Virus
 
 [extra]  # 5 cards
 7734 Stardust Dragon

@@ -24,16 +24,12 @@
 4054 Sangan
 7627 Wetlands
 7627 Wetlands
-7627 Wetlands
 5537 Terraforming
 6435 Des Croaking
-6435 Des Croaking
-5908 Salvage
 5908 Salvage
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 7646 Froggy Forcefield
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 4861 Solemn Judgment
 4898 Snatch Steal
+4812 Graceful Charity
+4343 Raigeki
+4907 The Forceful Sentry
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

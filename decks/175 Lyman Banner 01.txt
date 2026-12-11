@@ -4,7 +4,6 @@
 [main]  # 40 cards
 4762 Reflect Bounder
 4762 Reflect Bounder
-4762 Reflect Bounder
 4795 Copycat
 4795 Copycat
 6390 Cyber Dragon
@@ -27,21 +26,22 @@
 5905 Smashing Ground
 5505 Enemy Controller
 5005 Ring of Destruction
-5977 Opti-Camouflage Armor
 5432 Book of Moon
 5432 Book of Moon
-5574 Cloning
 5574 Cloning
 5621 Physical Double
 5935 Zoma the Spirit
-5935 Zoma the Spirit
 6858 Cyber Shadow Gardna
 5124 Magic Cylinder
-6448 Dimension Wall
-6448 Dimension Wall
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4901 Delinquent Duo
+4678 Harpie's Feather Duster
+4343 Raigeki
+4580 Witch of the Black Forest
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

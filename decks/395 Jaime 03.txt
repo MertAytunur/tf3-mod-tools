@@ -22,7 +22,6 @@
 4054 Sangan
 5526 Spirit Reaper
 7128 "A" Cell Breeding Device
-7128 "A" Cell Breeding Device
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4803 Brain Control
@@ -34,14 +33,15 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
-7325 Cell Explosion Virus
+5400 Bottomless Trap Hole
 7325 Cell Explosion Virus
 4861 Solemn Judgment
 4861 Solemn Judgment
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
-7476 Offering to the Snake Deity
+4861 Solemn Judgment
+4898 Snatch Steal
+4342 Dark Hole
+5945 Sixth Sense
+5433 Mirage of Nightmare
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

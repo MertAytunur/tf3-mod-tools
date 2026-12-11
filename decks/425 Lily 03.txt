@@ -4,13 +4,9 @@
 [main]  # 40 cards
 7581 Arcana Force 0 - The Fool
 7581 Arcana Force 0 - The Fool
-7581 Arcana Force 0 - The Fool
-6314 Winged Kuriboh
 6314 Winged Kuriboh
 6314 Winged Kuriboh
 4064 Kuriboh
-4064 Kuriboh
-7052 Gellenduo
 7052 Gellenduo
 7052 Gellenduo
 5526 Spirit Reaper
@@ -40,8 +36,12 @@
 4861 Solemn Judgment
 6278 Threatening Roar
 4844 Pot of Greed
-4886 Waboku
-4886 Waboku
+4803 Brain Control
+4842 Monster Reborn
+4907 The Forceful Sentry
+5433 Mirage of Nightmare
+4900 Confiscation
+5835 Black Luster Soldier - Envoy of the Beginning
 
 [extra]  # 0 cards
 

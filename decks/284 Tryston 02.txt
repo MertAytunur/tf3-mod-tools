@@ -13,12 +13,9 @@
 6085 Peten the Dark Clown
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
-5834 Gren Maju Da Eiza
 5834 Gren Maju Da Eiza
 5307 Ryu-Kishin Clown
 5307 Ryu-Kishin Clown
-6257 The Dark - Hex-Sealed Fusion
 4054 Sangan
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -30,18 +27,21 @@
 7570 Allure of Darkness
 6070 Labyrinth of Nightmare
 6070 Labyrinth of Nightmare
-6070 Labyrinth of Nightmare
-5264 Skull Lair
-5264 Skull Lair
 4667 Crush Card Virus
 4887 Mirror Force
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 5005 Ring of Destruction
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4907 The Forceful Sentry
+4885 Last Will
+4812 Graceful Charity
+4844 Pot of Greed
 
 [extra]  # 12 cards
 4391 Bickuribox

@@ -4,10 +4,7 @@
 [main]  # 40 cards
 6239 Granmarg the Rock Monarch
 6239 Granmarg the Rock Monarch
-6239 Granmarg the Rock Monarch
 7706 Big Piece Golem
-7706 Big Piece Golem
-7558 Earth Giant Gaia Plate
 7558 Earth Giant Gaia Plate
 6324 Megarock Dragon
 5831 Gigantes
@@ -17,7 +14,6 @@
 4915 Giant Rat
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
-6254 Golem Sentry
 6254 Golem Sentry
 6254 Golem Sentry
 6770 Neo-Spacian Grand Mole
@@ -42,6 +38,10 @@
 4343 Raigeki
 5124 Magic Cylinder
 4988 Dust Tornado
+4844 Pot of Greed
+5945 Sixth Sense
+4898 Snatch Steal
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

@@ -6,13 +6,10 @@
 5175 Swordsman Of Doom Lithmus
 7770 Dark Simorgh
 7770 Dark Simorgh
-7770 Dark Simorgh
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
-5644 Luster Dragon
 5644 Luster Dragon
 5644 Luster Dragon
 5900 Manju of the Ten Thousand Hands
@@ -34,7 +31,6 @@
 5905 Smashing Ground
 5008 Anti-Spell Fragrance
 5008 Anti-Spell Fragrance
-5008 Anti-Spell Fragrance
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+5945 Sixth Sense
+4812 Graceful Charity
+5005 Ring of Destruction
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

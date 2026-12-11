@@ -9,13 +9,11 @@
 7047 Meltiel, Sage of the Sky
 7047 Meltiel, Sage of the Sky
 7048 Harvest Angel of Wisdom
-7048 Harvest Angel of Wisdom
 7109 Zeradias, Herald of Heaven
 7109 Zeradias, Herald of Heaven
 7574 Honest
 7574 Honest
 7574 Honest
-6688 Majestic Mech - Ohka
 6688 Majestic Mech - Ohka
 6696 Voltanis the Adjudicator
 6696 Voltanis the Adjudicator
@@ -32,16 +30,18 @@
 7349 Dark Bribe
 7349 Dark Bribe
 7349 Dark Bribe
-4804 Negate Attack
-4804 Negate Attack
-6712 Forced Back
-6712 Forced Back
-6217 Divine Wrath
-6217 Divine Wrath
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4343 Raigeki
+4966 Premature Burial
+4891 Heavy Storm
+4481 Sinister Serpent
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5759 Gagagigo
 5759 Gagagigo
-5759 Gagagigo
 5871 Giga Gagagigo
 5316 Freed the Matchless General
 5316 Freed the Matchless General
@@ -12,9 +11,7 @@
 5323 Exiled Force
 5318 Marauding Captain
 5318 Marauding Captain
-5318 Marauding Captain
 5719 D.D. Warrior Lady
-5017 Command Knight
 5017 Command Knight
 5145 Goblin Attack Force
 5145 Goblin Attack Force
@@ -30,7 +27,6 @@
 4803 Brain Control
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 5212 United We Stand
 5213 Mage Power
 5217 Lightning Vortex
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
+4898 Snatch Steal
+4580 Witch of the Black Forest
+4900 Confiscation
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

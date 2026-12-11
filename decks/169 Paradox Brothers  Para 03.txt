@@ -4,22 +4,18 @@
 [main]  # 40 cards
 4378 Kazejin
 4378 Kazejin
-4378 Kazejin
 7117 Raiza the Storm Monarch
 6704 Swift Birdman Joe
 6704 Swift Birdman Joe
 6558 Gorz the Emissary of Darkness
 6259 Whirlwind Prodigy
 6259 Whirlwind Prodigy
-6259 Whirlwind Prodigy
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 5255 Garuda the Wind Spirit
-5255 Garuda the Wind Spirit
 5037 Slate Warrior
 5037 Slate Warrior
-7246 Herald of Creation
 7246 Herald of Creation
 4054 Sangan
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
+4844 Pot of Greed
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4900 Confiscation
 
 [extra]  # 0 cards
 

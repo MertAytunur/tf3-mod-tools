@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6189 Raging Flame Sprite
 6189 Raging Flame Sprite
-6189 Raging Flame Sprite
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
@@ -13,8 +12,6 @@
 4917 UFO Turtle
 6113 Ultimate Baseball Kid
 6113 Ultimate Baseball Kid
-6113 Ultimate Baseball Kid
-4604 Little Chimera
 4604 Little Chimera
 7103 Volcanic Slicer
 7103 Volcanic Slicer
@@ -32,7 +29,6 @@
 5134 Gravity Bind
 5990 Wall of Revealing Light
 5986 Backfire
-5986 Backfire
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
@@ -42,6 +38,10 @@
 5124 Magic Cylinder
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+4343 Raigeki
+5660 Tribe-Infecting Virus
+4812 Graceful Charity
+4911 Painful Choice
 
 [extra]  # 0 cards
 

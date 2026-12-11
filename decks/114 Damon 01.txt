@@ -4,12 +4,10 @@
 [main]  # 40 cards
 6201 Dekoichi the Battlechanted Locomotive
 6201 Dekoichi the Battlechanted Locomotive
-6201 Dekoichi the Battlechanted Locomotive
 6101 Dark Mimic LV1
 6101 Dark Mimic LV1
 6101 Dark Mimic LV1
 6102 Dark Mimic LV3
-4522 Muka Muka
 4522 Muka Muka
 5023 Airknight Parshath
 5023 Airknight Parshath
@@ -20,13 +18,11 @@
 5526 Spirit Reaper
 6939 Card Trooper
 4842 Monster Reborn
-4966 Premature Burial
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
-5432 Book of Moon
 5432 Book of Moon
 6511 Pot of Avarice
 5217 Lightning Vortex
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
+4844 Pot of Greed
+5433 Mirage of Nightmare
+4898 Snatch Steal
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

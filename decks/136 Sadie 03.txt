@@ -13,10 +13,7 @@
 5418 Swarm of Scarabs
 5418 Swarm of Scarabs
 5419 Swarm of Locusts
-5419 Swarm of Locusts
 5427 Des Lacooda
-5427 Des Lacooda
-5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 6000 Marshmallon
 5526 Spirit Reaper
@@ -33,15 +30,18 @@
 4844 Pot of Greed
 5134 Gravity Bind
 5298 Nightmare Wheel
-5298 Nightmare Wheel
 4956 Ceasefire
 4861 Solemn Judgment
 4861 Solemn Judgment
-6217 Divine Wrath
-6217 Divine Wrath
 5124 Magic Cylinder
 4887 Mirror Force
-6448 Dimension Wall
+4803 Brain Control
+5114 Torrential Tribute
+4842 Monster Reborn
+4885 Last Will
+4898 Snatch Steal
+4481 Sinister Serpent
+4343 Raigeki
 
 [extra]  # 0 cards
 

@@ -16,17 +16,13 @@
 5972 Lady Ninja Yae
 5972 Lady Ninja Yae
 5318 Marauding Captain
-5318 Marauding Captain
-5719 D.D. Warrior Lady
 5323 Exiled Force
 4054 Sangan
 6351 Final Ritual of the Ancients
 6351 Final Ritual of the Ancients
 6458 Divine Sword - Phoenix Blade
-6458 Divine Sword - Phoenix Blade
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 4842 Monster Reborn
 4966 Premature Burial
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4907 The Forceful Sentry
+4860 Change of Heart
+4812 Graceful Charity
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

@@ -8,8 +8,6 @@
 5976 Archlord Zerato
 5976 Archlord Zerato
 6888 Vanity's Ruler
-6888 Vanity's Ruler
-7052 Gellenduo
 7052 Gellenduo
 7052 Gellenduo
 7109 Zeradias, Herald of Heaven
@@ -28,9 +26,7 @@
 5982 The Sanctuary in the Sky
 5537 Terraforming
 5328 Reinforcement of the Army
-5328 Reinforcement of the Army
 4842 Monster Reborn
-4966 Premature Burial
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4803 Brain Control
@@ -42,6 +38,10 @@
 5505 Enemy Controller
 4866 Royal Decree
 4866 Royal Decree
+4812 Graceful Charity
+4898 Snatch Steal
+4900 Confiscation
+4342 Dark Hole
 
 [extra]  # 0 cards
 

@@ -11,7 +11,6 @@
 4025 Right Arm of the Forbidden One
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
 7401 Vortex Trooper
 7401 Vortex Trooper
 7401 Vortex Trooper
@@ -21,9 +20,6 @@
 4597 Morphing Jar
 5526 Spirit Reaper
 6000 Marshmallon
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
 5236 Foolish Burial
 5236 Foolish Burial
 4821 Card Destruction
@@ -32,16 +28,20 @@
 4909 Mystical Space Typhoon
 6054 Level Limit - Area B
 4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-4953 Backup Soldier
-4953 Backup Soldier
 4887 Mirror Force
 5114 Torrential Tribute
 7400 Dimensional Prison
 7400 Dimensional Prison
 4812 Graceful Charity
 5134 Gravity Bind
+5400 Bottomless Trap Hole
+4842 Monster Reborn
+4803 Brain Control
+5400 Bottomless Trap Hole
+4343 Raigeki
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4900 Confiscation
 
 [extra]  # 0 cards
 

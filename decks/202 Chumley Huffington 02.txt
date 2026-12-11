@@ -14,19 +14,14 @@
 6121 The Trojan Horse
 6121 The Trojan Horse
 5884 Enraged Battle Ox
-5884 Enraged Battle Ox
 5713 Gyaku-Gire Panda
 5713 Gyaku-Gire Panda
-5661 Des Koala
 5661 Des Koala
 4054 Sangan
 4837 Polymerization
 4837 Polymerization
 4837 Polymerization
 6782 Future Fusion
-6995 Ancient Rules
-6995 Ancient Rules
-5190 Ayer's Rock Sunrise
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -38,10 +33,15 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
+5945 Sixth Sense
+4885 Last Will
+5005 Ring of Destruction
+4812 Graceful Charity
 
 [extra]  # 3 cards
 6127 Master of Oz

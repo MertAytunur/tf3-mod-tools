@@ -23,7 +23,6 @@
 5607 Poison of the Old Man
 5607 Poison of the Old Man
 5607 Poison of the Old Man
-5432 Book of Moon
 4812 Graceful Charity
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
@@ -34,14 +33,15 @@
 5620 Secret Barrel
 5620 Secret Barrel
 5620 Secret Barrel
-5738 Ojama Trio
 5124 Magic Cylinder
 4956 Ceasefire
 5935 Zoma the Spirit
-5935 Zoma the Spirit
-6448 Dimension Wall
-6448 Dimension Wall
-4887 Mirror Force
+4842 Monster Reborn
+5114 Torrential Tribute
+4984 Time Seal
+4860 Change of Heart
+4900 Confiscation
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

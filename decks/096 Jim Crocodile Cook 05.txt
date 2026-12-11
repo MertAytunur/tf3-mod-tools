@@ -10,11 +10,9 @@
 6155 Red Gadget
 7405 Fossil Dyna Pachycephalo
 7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
-6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 6770 Neo-Spacian Grand Mole
 4054 Sangan
@@ -28,20 +26,22 @@
 4803 Brain Control
 5432 Book of Moon
 5432 Book of Moon
-6130 Hammer Shot
 5505 Enemy Controller
 5114 Torrential Tribute
 4887 Mirror Force
 7400 Dimensional Prison
 7400 Dimensional Prison
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
 4861 Solemn Judgment
 7349 Dark Bribe
+4667 Crush Card Virus
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4844 Pot of Greed
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

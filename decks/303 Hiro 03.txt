@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6602 Doom Dozer
 6602 Doom Dozer
-6602 Doom Dozer
-7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 6117 Howling Insect
 6117 Howling Insect
@@ -17,8 +15,6 @@
 6599 Chainsaw Insect
 5418 Swarm of Scarabs
 5418 Swarm of Scarabs
-5418 Swarm of Scarabs
-5419 Swarm of Locusts
 5419 Swarm of Locusts
 6939 Card Trooper
 4054 Sangan
@@ -42,6 +38,10 @@
 5005 Ring of Destruction
 4667 Crush Card Virus
 4988 Dust Tornado
+4901 Delinquent Duo
+4860 Change of Heart
+4812 Graceful Charity
+4984 Time Seal
 
 [extra]  # 0 cards
 

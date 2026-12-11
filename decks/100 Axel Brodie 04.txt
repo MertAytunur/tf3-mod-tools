@@ -11,7 +11,6 @@
 7578 Volcanic Queen
 7426 Shadowpriestess of Ohm
 7426 Shadowpriestess of Ohm
-7426 Shadowpriestess of Ohm
 4518 Cannon Soldier
 4518 Cannon Soldier
 6390 Cyber Dragon
@@ -27,13 +26,11 @@
 4803 Brain Control
 5432 Book of Moon
 5432 Book of Moon
-6231 Owner's Seal
 4354 Swords of Revealing Light
 5162 Creature Swap
 5005 Ring of Destruction
 6054 Level Limit - Area B
 5905 Smashing Ground
-5682 Remove Brainwashing
 5682 Remove Brainwashing
 4887 Mirror Force
 5114 Torrential Tribute
@@ -41,7 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5134 Gravity Bind
-6441 Spiritual Fire Art - Kurenai
+4844 Pot of Greed
+4812 Graceful Charity
+4898 Snatch Steal
+5433 Mirage of Nightmare
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

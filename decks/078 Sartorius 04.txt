@@ -8,14 +8,11 @@
 7589 Arcana Force XXI - The World
 7589 Arcana Force XXI - The World
 7571 Athena
-7571 Athena
-7347 Splendid Venus
 7587 Arcana Force XIV - Temperance
 7587 Arcana Force XIV - Temperance
 7572 Hecatrice
 7572 Hecatrice
 7572 Hecatrice
-7052 Gellenduo
 7052 Gellenduo
 7052 Gellenduo
 4924 Shining Angel
@@ -28,7 +25,6 @@
 7573 Valhalla, Hall of the Fallen
 7248 Trade-In
 7248 Trade-In
-7623 Cup of Ace
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial
@@ -42,6 +38,10 @@
 4812 Graceful Charity
 4861 Solemn Judgment
 4861 Solemn Judgment
+4907 The Forceful Sentry
+4678 Harpie's Feather Duster
+4898 Snatch Steal
+4885 Last Will
 
 [extra]  # 0 cards
 

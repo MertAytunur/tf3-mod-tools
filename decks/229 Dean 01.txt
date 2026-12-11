@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6410 Van'Dalgyon the Dark Dragon Lord
 6410 Van'Dalgyon the Dark Dragon Lord
-6410 Van'Dalgyon the Dark Dragon Lord
 6696 Voltanis the Adjudicator
 6690 Bountiful Artemis
 6690 Bountiful Artemis
@@ -32,16 +31,17 @@
 7349 Dark Bribe
 7349 Dark Bribe
 7349 Dark Bribe
-6217 Divine Wrath
-6217 Divine Wrath
 6918 Black Horn of Heaven
-6918 Black Horn of Heaven
-4804 Negate Attack
-4804 Negate Attack
-5133 Magic Drain
-5133 Magic Drain
 4887 Mirror Force
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4891 Heavy Storm
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4343 Raigeki
+4901 Delinquent Duo
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

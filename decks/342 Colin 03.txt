@@ -20,10 +20,8 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 7208 Crystal Seer
 5031 Injection Fairy Lily
-7916 Secret Village of the Spellcasters
 7916 Secret Village of the Spellcasters
 7916 Secret Village of the Spellcasters
 5537 Terraforming
@@ -34,14 +32,16 @@
 5905 Smashing Ground
 4835 Fissure
 5432 Book of Moon
-5752 Magical Dimension
 5114 Torrential Tribute
 4887 Mirror Force
 4844 Pot of Greed
 6168 Magician's Circle
-6168 Magician's Circle
 7534 Flamvell Magical
 7534 Flamvell Magical
+4343 Raigeki
+4911 Painful Choice
+4342 Dark Hole
+4812 Graceful Charity
 
 [extra]  # 9 cards
 7734 Stardust Dragon

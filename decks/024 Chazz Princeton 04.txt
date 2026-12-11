@@ -13,10 +13,7 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 7208 Crystal Seer
-7208 Crystal Seer
-7246 Herald of Creation
 7246 Herald of Creation
 6603 Treeborn Frog
 4054 Sangan
@@ -37,11 +34,14 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5655 Breaker the Magical Warrior
 4861 Solemn Judgment
 7400 Dimensional Prison
 7534 Flamvell Magical
 7534 Flamvell Magical
+4812 Graceful Charity
+4844 Pot of Greed
+4984 Time Seal
+5005 Ring of Destruction
 
 [extra]  # 9 cards
 7736 Goyo Guardian

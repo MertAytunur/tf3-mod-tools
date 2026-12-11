@@ -11,16 +11,12 @@
 6390 Cyber Dragon
 6201 Dekoichi the Battlechanted Locomotive
 6201 Dekoichi the Battlechanted Locomotive
-6201 Dekoichi the Battlechanted Locomotive
 7413 Cyber Valley
 7413 Cyber Valley
-7413 Cyber Valley
-6663 Cyber Phoenix
 6663 Cyber Phoenix
 5526 Spirit Reaper
 6000 Marshmallon
 6939 Card Trooper
-4597 Morphing Jar
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+5433 Mirage of Nightmare
+5005 Ring of Destruction
+4907 The Forceful Sentry
+5833 Chaos Sorcerer
 
 [extra]  # 7 cards
 6264 Gatling Dragon

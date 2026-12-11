@@ -12,12 +12,10 @@
 6605 Princess Pikeru
 5869 Magician's Valkyria
 5869 Magician's Valkyria
-5869 Magician's Valkyria
 5650 Apprentice Magician
 5650 Apprentice Magician
 6000 Marshmallon
 5526 Spirit Reaper
-5031 Injection Fairy Lily
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
@@ -29,7 +27,6 @@
 5432 Book of Moon
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4818 Scapegoat
 5905 Smashing Ground
 5134 Gravity Bind
@@ -38,10 +35,13 @@
 7400 Dimensional Prison
 5005 Ring of Destruction
 4861 Solemn Judgment
-4861 Solemn Judgment
 5124 Magic Cylinder
 4956 Ceasefire
 5400 Bottomless Trap Hole
+4844 Pot of Greed
+5835 Black Luster Soldier - Envoy of the Beginning
+4342 Dark Hole
+4343 Raigeki
 
 [extra]  # 0 cards
 

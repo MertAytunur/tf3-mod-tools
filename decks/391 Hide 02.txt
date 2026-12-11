@@ -4,16 +4,12 @@
 [main]  # 40 cards
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6599 Chainsaw Insect
 6599 Chainsaw Insect
-6599 Chainsaw Insect
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
-5586 Giant Orc
 5586 Giant Orc
 5586 Giant Orc
 5145 Goblin Attack Force
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4343 Raigeki
+5660 Tribe-Infecting Virus
+4481 Sinister Serpent
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

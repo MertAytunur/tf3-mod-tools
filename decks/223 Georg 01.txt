@@ -4,16 +4,12 @@
 [main]  # 40 cards
 6239 Granmarg the Rock Monarch
 6239 Granmarg the Rock Monarch
-6239 Granmarg the Rock Monarch
-5831 Gigantes
 5831 Gigantes
 5831 Gigantes
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
 5810 Chiron the Mage
-5810 Chiron the Mage
-6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 5323 Exiled Force
 5932 D.D. Assailant
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4898 Snatch Steal
 4988 Dust Tornado
+4812 Graceful Charity
+4901 Delinquent Duo
+5660 Tribe-Infecting Virus
+4343 Raigeki
 
 [extra]  # 0 cards
 

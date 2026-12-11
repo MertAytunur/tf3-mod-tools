@@ -5,8 +5,6 @@
 7419 The Dark Creator
 7419 The Dark Creator
 7418 Dark Horus
-7418 Dark Horus
-7420 Dark Nephthys
 7420 Dark Nephthys
 7561 Dark Grepher
 7561 Dark Grepher
@@ -14,7 +12,6 @@
 7423 Armageddon Knight
 7423 Armageddon Knight
 7423 Armageddon Knight
-7351 Phantom of Chaos
 7351 Phantom of Chaos
 4930 Mystic Tomato
 4930 Mystic Tomato
@@ -39,9 +36,12 @@
 4887 Mirror Force
 4667 Crush Card Virus
 7471 Escape from the Dark Dimension
-7471 Escape from the Dark Dimension
 4861 Solemn Judgment
 4678 Harpie's Feather Duster
+5005 Ring of Destruction
+4860 Change of Heart
+4481 Sinister Serpent
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

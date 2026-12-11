@@ -12,11 +12,8 @@
 5965 Zaborg the Thunder Monarch
 6040 Double Coston
 6040 Double Coston
-6040 Double Coston
 4762 Reflect Bounder
 4762 Reflect Bounder
-4762 Reflect Bounder
-7116 Mei-Kou, Master of Barriers
 7116 Mei-Kou, Master of Barriers
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -32,7 +29,6 @@
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4842 Monster Reborn
-4966 Premature Burial
 5905 Smashing Ground
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4898 Snatch Steal
 4993 Mirror Wall
 4861 Solemn Judgment
+4901 Delinquent Duo
+4900 Confiscation
+4907 The Forceful Sentry
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

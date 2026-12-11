@@ -9,19 +9,15 @@
 4038 Two-Headed King Rex
 4038 Two-Headed King Rex
 6427 Tyranno Infinity
-6427 Tyranno Infinity
 6796 Sabersaurus
 6796 Sabersaurus
 6796 Sabersaurus
-5256 Gilasaurus
 5256 Gilasaurus
 5256 Gilasaurus
 6961 Frostosaurus
 6961 Frostosaurus
 6479 Hydrogeddon
 6479 Hydrogeddon
-7433 Black Veloci
-5276 Fusion Gate
 5276 Fusion Gate
 5276 Fusion Gate
 5537 Terraforming
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4844 Pot of Greed
 4861 Solemn Judgment
+5660 Tribe-Infecting Virus
+5433 Mirage of Nightmare
+4860 Change of Heart
+5005 Ring of Destruction
 
 [extra]  # 3 cards
 4515 Bracchio-raidus

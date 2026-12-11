@@ -19,21 +19,13 @@
 6390 Cyber Dragon
 6939 Card Trooper
 4054 Sangan
-4597 Morphing Jar
-7683 Geartown
-7683 Geartown
-7683 Geartown
 5537 Terraforming
 5537 Terraforming
-6578 Ancient Gear Castle
-6578 Ancient Gear Castle
-7248 Trade-In
 7248 Trade-In
 7248 Trade-In
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5129 Limiter Removal
 4803 Brain Control
 5905 Smashing Ground
@@ -42,6 +34,14 @@
 5114 Torrential Tribute
 4988 Dust Tornado
 4898 Snatch Steal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+5400 Bottomless Trap Hole
+4343 Raigeki
+4900 Confiscation
+4678 Harpie's Feather Duster
+4342 Dark Hole
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-6332 D.D. Survivor
 6332 D.D. Survivor
 6332 D.D. Survivor
 6001 Doomcaliber Knight
@@ -15,8 +13,6 @@
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 6881 Vanity's Fiend
-6881 Vanity's Fiend
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5799 Sakuretsu Armor
 4343 Raigeki
+4860 Change of Heart
+4812 Graceful Charity
+4898 Snatch Steal
+4984 Time Seal
 
 [extra]  # 0 cards
 

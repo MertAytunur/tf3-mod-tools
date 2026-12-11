@@ -5,8 +5,6 @@
 6847 Cyber Angel - Dakini
 6847 Cyber Angel - Dakini
 6847 Cyber Angel - Dakini
-6845 Cyber Angel - Benten
-6846 Cyber Angel - Idaten
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
@@ -17,8 +15,6 @@
 4929 Sonic Bird
 4786 Dunames Dark Witch
 4786 Dunames Dark Witch
-4786 Dunames Dark Witch
-7574 Honest
 7574 Honest
 7574 Honest
 5719 D.D. Warrior Lady
@@ -28,20 +24,24 @@
 6850 Machine Angel Ritual
 6850 Machine Angel Ritual
 6996 Advanced Ritual Art
-6272 Fulfillment of the Contract
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
-4861 Solemn Judgment
 7400 Dimensional Prison
 4898 Snatch Steal
 5400 Bottomless Trap Hole
+4844 Pot of Greed
+5433 Mirage of Nightmare
+4860 Change of Heart
+4342 Dark Hole
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+4786 Dunames Dark Witch
 
 [extra]  # 0 cards
 

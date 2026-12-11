@@ -7,10 +7,8 @@
 5496 Lava Golem
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
-5974 Solar Flare Dragon
 4917 UFO Turtle
 4917 UFO Turtle
-7103 Volcanic Slicer
 7103 Volcanic Slicer
 5882 Stealth Bird
 5882 Stealth Bird
@@ -29,19 +27,21 @@
 4909 Mystical Space Typhoon
 5134 Gravity Bind
 5298 Nightmare Wheel
-5298 Nightmare Wheel
 4956 Ceasefire
 5124 Magic Cylinder
-7349 Dark Bribe
 7349 Dark Bribe
 7349 Dark Bribe
 4861 Solemn Judgment
 4861 Solemn Judgment
 4911 Painful Choice
-6217 Divine Wrath
-6217 Divine Wrath
 4887 Mirror Force
-6448 Dimension Wall
+4803 Brain Control
+5114 Torrential Tribute
+4842 Monster Reborn
+5005 Ring of Destruction
+4885 Last Will
+4900 Confiscation
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

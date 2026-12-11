@@ -3,23 +3,19 @@
 
 [main]  # 40 cards
 5880 Dark Magician of Chaos
-6236 Sacred Phoenix of Nephthys
 6558 Gorz the Emissary of Darkness
 4758 Jinzo
 6114 Mobius the Frost Monarch
 7516 Caius the Shadow Monarch
-5410 Vampire Lord
 6390 Cyber Dragon
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
 5323 Exiled Force
-5248 Kycoo the Ghost Destroyer
 6879 Snipe Hunter
 4054 Sangan
 5526 Spirit Reaper
 6000 Marshmallon
 5650 Apprentice Magician
-5651 Old Vindictive Magician
 4597 Morphing Jar
 6939 Card Trooper
 7397 Thunder King Rai-Oh
@@ -42,6 +38,10 @@
 4667 Crush Card Virus
 4887 Mirror Force
 5400 Bottomless Trap Hole
+4900 Confiscation
+4898 Snatch Steal
+4812 Graceful Charity
+4342 Dark Hole
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

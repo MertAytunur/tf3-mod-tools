@@ -6,14 +6,11 @@
 5496 Lava Golem
 6500 Rapid-Fire Magician
 6500 Rapid-Fire Magician
-6500 Rapid-Fire Magician
 5882 Stealth Bird
 5882 Stealth Bird
 5882 Stealth Bird
-5477 Toon Cannon Soldier
 6000 Marshmallon
 5526 Spirit Reaper
-4597 Morphing Jar
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
@@ -25,8 +22,6 @@
 4352 Ookazi
 5216 Meteor of Destruction
 5216 Meteor of Destruction
-4351 Final Flame
-5474 Toon Table of Contents
 5474 Toon Table of Contents
 5474 Toon Table of Contents
 5120 Nightmare's Steelcage
@@ -38,10 +33,15 @@
 5134 Gravity Bind
 4956 Ceasefire
 5005 Ring of Destruction
-6448 Dimension Wall
-6448 Dimension Wall
 4865 Just Desserts
 4865 Just Desserts
+4842 Monster Reborn
+5114 Torrential Tribute
+4887 Mirror Force
+4343 Raigeki
+4907 The Forceful Sentry
+4984 Time Seal
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

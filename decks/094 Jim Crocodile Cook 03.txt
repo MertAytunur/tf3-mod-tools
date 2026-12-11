@@ -3,19 +3,15 @@
 
 [main]  # 40 cards
 7558 Earth Giant Gaia Plate
-7558 Earth Giant Gaia Plate
-5831 Gigantes
 5831 Gigantes
 5831 Gigantes
 7338 Fossil Tusker
 7338 Fossil Tusker
 7338 Fossil Tusker
 7706 Big Piece Golem
-7706 Big Piece Golem
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 6770 Neo-Spacian Grand Mole
 5323 Exiled Force
@@ -37,11 +33,15 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
+4481 Sinister Serpent
+4900 Confiscation
+4343 Raigeki
+4960 Imperial Order
 
 [extra]  # 12 cards
 3745 Cenozoic Fossil Knight - Skullger

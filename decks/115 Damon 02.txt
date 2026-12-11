@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6500 Rapid-Fire Magician
 6500 Rapid-Fire Magician
-6500 Rapid-Fire Magician
-6417 Cyber Archfiend
 6417 Cyber Archfiend
 6417 Cyber Archfiend
 4918 Flash Assailant
@@ -26,13 +24,11 @@
 5216 Meteor of Destruction
 5216 Meteor of Destruction
 3721 Slash Draw
-3721 Slash Draw
 6904 Chain Strike
 4354 Swords of Revealing Light
 5120 Nightmare's Steelcage
 5120 Nightmare's Steelcage
 6054 Level Limit - Area B
-6438 Fire Darts
 6438 Fire Darts
 6438 Fire Darts
 4844 Pot of Greed
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5620 Secret Barrel
 5620 Secret Barrel
+4901 Delinquent Duo
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4342 Dark Hole
 
 [extra]  # 0 cards
 

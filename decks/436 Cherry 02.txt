@@ -8,14 +8,10 @@
 6088 Sphinx Teleia
 6089 Theinen the Great Sphinx
 6244 Behemoth the King of All Animals
-6244 Behemoth the King of All Animals
-6380 Green Baboon, Defender of the Forest
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
 5823 Berserk Gorilla
-5823 Berserk Gorilla
-5713 Gyaku-Gire Panda
 5713 Gyaku-Gire Panda
 4922 Nimble Momonga
 4922 Nimble Momonga
@@ -42,6 +38,10 @@
 4343 Raigeki
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4481 Sinister Serpent
+4812 Graceful Charity
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

@@ -8,9 +8,6 @@
 4262 D.D. Warrior
 5323 Exiled Force
 5318 Marauding Captain
-5017 Command Knight
-5488 Blade Knight
-5426 Don Zaloog
 7431 Field-Commander Rahz
 7822 X-Saber Galahad
 7821 X-Saber Anapelera
@@ -23,7 +20,6 @@
 7824 X-Saber Passiul
 7895 Comrade Swordsman of Landstar
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4812 Graceful Charity
 4861 Solemn Judgment
 4988 Dust Tornado
+4898 Snatch Steal
+4343 Raigeki
+4907 The Forceful Sentry
+4844 Pot of Greed
 
 [extra]  # 7 cards
 7736 Goyo Guardian

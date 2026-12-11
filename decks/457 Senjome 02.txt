@@ -19,10 +19,7 @@
 6106 Armed Dragon LV5
 6107 Armed Dragon LV7
 6196 Mirage Dragon
-6196 Mirage Dragon
-6547 Axe Dragonute
 4054 Sangan
-6133 Level Up!
 6133 Level Up!
 6133 Level Up!
 4891 Heavy Storm
@@ -31,7 +28,6 @@
 4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-6433 Dragon's Mirror
 6782 Future Fusion
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7689 Magna Drago
 7689 Magna Drago
+4678 Harpie's Feather Duster
+4911 Painful Choice
+4907 The Forceful Sentry
+4343 Raigeki
 
 [extra]  # 11 cards
 5502 F.G.D.

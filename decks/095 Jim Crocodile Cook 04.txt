@@ -4,18 +4,15 @@
 [main]  # 40 cards
 7558 Earth Giant Gaia Plate
 7558 Earth Giant Gaia Plate
-7558 Earth Giant Gaia Plate
-5831 Gigantes
 5831 Gigantes
 7338 Fossil Tusker
 7338 Fossil Tusker
 7338 Fossil Tusker
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
-5961 Legendary Jujitsu Master
-6254 Golem Sentry
 6254 Golem Sentry
 5422 Guardian Sphinx
+6331 Medusa Worm
 6331 Medusa Worm
 4915 Giant Rat
 4915 Giant Rat
@@ -39,9 +36,12 @@
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-4343 Raigeki
 5400 Bottomless Trap Hole
-6331 Medusa Worm
+4343 Raigeki
+4898 Snatch Steal
+4844 Pot of Greed
+5945 Sixth Sense
+4901 Delinquent Duo
 
 [extra]  # 12 cards
 3745 Cenozoic Fossil Knight - Skullger

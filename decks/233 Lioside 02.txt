@@ -15,11 +15,8 @@
 4916 Senju of the Thousand Hands
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5762 Archfiend Soldier
 5702 Battle Footballer
 5702 Battle Footballer
-5702 Battle Footballer
-5813 Soul Tiger
 5813 Soul Tiger
 6617 End of the World
 6617 End of the World
@@ -27,9 +24,6 @@
 6996 Advanced Ritual Art
 7248 Trade-In
 7248 Trade-In
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
-6272 Fulfillment of the Contract
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -40,8 +34,14 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5833 Chaos Sorcerer
 7400 Dimensional Prison
+4901 Delinquent Duo
+4812 Graceful Charity
+4580 Witch of the Black Forest
+4984 Time Seal
 
 [extra]  # 0 cards
 

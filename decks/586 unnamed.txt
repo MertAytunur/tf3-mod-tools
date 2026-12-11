@@ -12,10 +12,7 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 7208 Crystal Seer
-7208 Crystal Seer
-5410 Vampire Lord
 5410 Vampire Lord
 4054 Sangan
 5526 Spirit Reaper
@@ -39,9 +36,12 @@
 5544 Raigeki Break
 5544 Raigeki Break
 5400 Bottomless Trap Hole
-5655 Breaker the Magical Warrior
 7534 Flamvell Magical
 7534 Flamvell Magical
+4898 Snatch Steal
+4907 The Forceful Sentry
+5660 Tribe-Infecting Virus
+4844 Pot of Greed
 
 [extra]  # 9 cards
 7736 Goyo Guardian

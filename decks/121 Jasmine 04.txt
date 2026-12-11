@@ -28,11 +28,8 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-5432 Book of Moon
-6709 Icarus Attack
 6709 Icarus Attack
 6722 Hysteric Party
 6722 Hysteric Party
@@ -41,7 +38,10 @@
 7400 Dimensional Prison
 4860 Change of Heart
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+4901 Delinquent Duo
+4844 Pot of Greed
 
 [extra]  # 11 cards
 7734 Stardust Dragon

@@ -28,20 +28,20 @@
 6054 Level Limit - Area B
 6161 Gold Sarcophagus
 4818 Scapegoat
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
 4909 Mystical Space Typhoon
-4895 Upstart Goblin
 4895 Upstart Goblin
 5134 Gravity Bind
 4887 Mirror Force
-4953 Backup Soldier
-4953 Backup Soldier
 6278 Threatening Roar
 4844 Pot of Greed
-5210 Jar of Greed
-5210 Jar of Greed
-5210 Jar of Greed
+4803 Brain Control
+4842 Monster Reborn
+5400 Bottomless Trap Hole
+5114 Torrential Tribute
+4901 Delinquent Duo
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

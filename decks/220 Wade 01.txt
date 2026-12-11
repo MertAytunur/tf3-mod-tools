@@ -10,7 +10,6 @@
 5661 Des Koala
 6249 Mecha-Dog Marron
 6249 Mecha-Dog Marron
-6249 Mecha-Dog Marron
 6000 Marshmallon
 5526 Spirit Reaper
 4054 Sangan
@@ -28,7 +27,6 @@
 6054 Level Limit - Area B
 4354 Swords of Revealing Light
 5120 Nightmare's Steelcage
-4818 Scapegoat
 4865 Just Desserts
 4865 Just Desserts
 4865 Just Desserts
@@ -38,10 +36,12 @@
 4956 Ceasefire
 5005 Ring of Destruction
 5134 Gravity Bind
-4887 Mirror Force
-6448 Dimension Wall
-6448 Dimension Wall
-5738 Ojama Trio
+4842 Monster Reborn
+5114 Torrential Tribute
+4844 Pot of Greed
+4900 Confiscation
+4343 Raigeki
+5945 Sixth Sense
 
 [extra]  # 0 cards
 

@@ -97,7 +97,7 @@ def cmd_set(i, note):
     if len(new['extra']) > 15: errs.append(f'extra deck has {len(new["extra"])} cards (max 15)')
     if len(new['side']) > 15: errs.append('side deck over 15')
     for c, k in collections.Counter(new['main'] + new['extra'] + new['side']).items():
-        if k > lim(c): errs.append(f'{C[c]}: {k} copies, limit is {lim(c)}' + (' (FORBIDDEN)' if lim(c) == 0 else ''))
+        if 0 < lim(c) < k: errs.append(f'{C[c]}: {k} copies, limit is {lim(c)}')   # forbidden cards are not flagged (owner, 2026-12-12)
     for c in set(new['main'] + new['side']):
         if P[c]['kind'] in EXTRA: errs.append(f'{C[c]} is a Fusion/Synchro: must be in Extra')
     for c in set(new['extra']):

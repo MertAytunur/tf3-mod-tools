@@ -12,9 +12,6 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7208 Crystal Seer
-5810 Chiron the Mage
 5810 Chiron the Mage
 5810 Chiron the Mage
 4927 Flying Kamakiri #1
@@ -29,7 +26,6 @@
 4803 Brain Control
 5905 Smashing Ground
 5162 Creature Swap
-4989 Call of the Haunted
 4818 Scapegoat
 5432 Book of Moon
 5432 Book of Moon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4861 Solemn Judgment
 4861 Solemn Judgment
+4860 Change of Heart
+4580 Witch of the Black Forest
+4984 Time Seal
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

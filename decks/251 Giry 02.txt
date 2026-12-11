@@ -15,17 +15,14 @@
 6891 Queen's Bodyguard
 6891 Queen's Bodyguard
 5901 Getsu Fuhma
-5901 Getsu Fuhma
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
 5932 D.D. Assailant
 5323 Exiled Force
 4054 Sangan
 7872 Wall of Ivy
-7872 Wall of Ivy
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 4842 Monster Reborn
 4966 Premature Burial
 4891 Heavy Storm
@@ -41,7 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
+4812 Graceful Charity
+4898 Snatch Steal
+5005 Ring of Destruction
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

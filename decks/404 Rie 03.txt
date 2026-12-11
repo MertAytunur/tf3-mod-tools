@@ -11,7 +11,6 @@
 6319 Ultimate Insect LV7
 6319 Ultimate Insect LV7
 5016 King Tiger Wanghu
-5016 King Tiger Wanghu
 6599 Chainsaw Insect
 6599 Chainsaw Insect
 6599 Chainsaw Insect
@@ -21,8 +20,6 @@
 6117 Howling Insect
 6117 Howling Insect
 6117 Howling Insect
-6602 Doom Dozer
-6133 Level Up!
 6133 Level Up!
 6133 Level Up!
 4891 Heavy Storm
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
+4901 Delinquent Duo
+4343 Raigeki
+4860 Change of Heart
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

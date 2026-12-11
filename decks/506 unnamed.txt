@@ -4,13 +4,11 @@
 [main]  # 40 cards
 6332 D.D. Survivor
 6332 D.D. Survivor
-6332 D.D. Survivor
 5834 Gren Maju Da Eiza
 5834 Gren Maju Da Eiza
 5834 Gren Maju Da Eiza
 6075 Necroface
 6075 Necroface
-6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 4914 Banisher of the Light
@@ -22,8 +20,6 @@
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 5850 Soul Absorption
-5850 Soul Absorption
-4893 Gravekeeper's Servant
 4893 Gravekeeper's Servant
 4893 Gravekeeper's Servant
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 7400 Dimensional Prison
 4844 Pot of Greed
+4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4860 Change of Heart
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

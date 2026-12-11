@@ -20,28 +20,28 @@
 6967 The Six Samurai - Kamon
 7298 Spirit of the Six Samurai
 7298 Spirit of the Six Samurai
-5530 Reasoning
-5530 Reasoning
-5530 Reasoning
 7458 Six Samurai United
 7458 Six Samurai United
 7458 Six Samurai United
-5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-4861 Solemn Judgment
 4861 Solemn Judgment
 4844 Pot of Greed
 4887 Mirror Force
 5114 Torrential Tribute
 6279 Phoenix Wing Wind Blast
-6279 Phoenix Wing Wind Blast
 7007 Return of the Six Samurai
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
+5005 Ring of Destruction
+4860 Change of Heart
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

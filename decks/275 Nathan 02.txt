@@ -26,7 +26,6 @@
 5099 Soul Exchange
 5099 Soul Exchange
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5129 Limiter Removal
 4909 Mystical Space Typhoon
@@ -37,11 +36,12 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
-4861 Solemn Judgment
+4900 Confiscation
+4812 Graceful Charity
+4342 Dark Hole
+5005 Ring of Destruction
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

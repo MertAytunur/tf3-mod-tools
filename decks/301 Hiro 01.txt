@@ -4,8 +4,6 @@
 [main]  # 40 cards
 5033 Arsenal Bug
 5033 Arsenal Bug
-5033 Arsenal Bug
-7019 Des Mosquito
 7019 Des Mosquito
 7019 Des Mosquito
 6117 Howling Insect
@@ -21,7 +19,6 @@
 4507 Man-Eater Bug
 5663 Magical Merchant
 5663 Magical Merchant
-4832 Insect Barrier
 4832 Insect Barrier
 4832 Insect Barrier
 6054 Level Limit - Area B
@@ -34,7 +31,6 @@
 5432 Book of Moon
 4951 DNA Surgery
 4951 DNA Surgery
-4951 DNA Surgery
 5134 Gravity Bind
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4844 Pot of Greed
+4898 Snatch Steal
+4343 Raigeki
 
 [extra]  # 0 cards
 

@@ -28,10 +28,7 @@
 7270 Summon Cloud
 7270 Summon Cloud
 5908 Salvage
-5908 Salvage
 7304 Fog Control
-7269 Diamond-Dust Cyclone
-4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
 4909 Mystical Space Typhoon
@@ -41,7 +38,10 @@
 4887 Mirror Force
 5114 Torrential Tribute
 7273 Rain Storm
-7400 Dimensional Prison
+4860 Change of Heart
+4844 Pot of Greed
+4900 Confiscation
+4343 Raigeki
 
 [extra]  # 0 cards
 

@@ -10,16 +10,13 @@
 6832 Cyberdark Keel
 7193 Hunter Dragon
 7193 Hunter Dragon
-7193 Hunter Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 6118 Masked Dragon
-7094 Exploder Dragon
 7094 Exploder Dragon
 5030 Twin-Headed Behemoth
 5334 Spear Dragon
 5334 Spear Dragon
-6196 Mirage Dragon
 6196 Mirage Dragon
 4054 Sangan
 4891 Heavy Storm
@@ -29,7 +26,6 @@
 5236 Foolish Burial
 5236 Foolish Burial
 6782 Future Fusion
-6433 Dragon's Mirror
 6433 Dragon's Mirror
 7217 Cyberdark Impact!
 6783 Overload Fusion
@@ -42,6 +38,10 @@
 4343 Raigeki
 4861 Solemn Judgment
 4861 Solemn Judgment
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4901 Delinquent Duo
+5005 Ring of Destruction
 
 [extra]  # 5 cards
 5502 F.G.D.

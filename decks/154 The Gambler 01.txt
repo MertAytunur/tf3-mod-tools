@@ -11,14 +11,11 @@
 7675 Twin-Barrel Dragon
 7675 Twin-Barrel Dragon
 6185 Sasuke Samurai #4
-6185 Sasuke Samurai #4
 6879 Snipe Hunter
-4373 Jirai Gumo
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
 6939 Card Trooper
-4022 Time Wizard
 7296 Gambler of Legend
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -26,9 +23,6 @@
 4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-5391 Second Coin Toss
-5391 Second Coin Toss
-7623 Cup of Ace
 7623 Cup of Ace
 5129 Limiter Removal
 6783 Overload Fusion
@@ -39,9 +33,15 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
+7400 Dimensional Prison
 7400 Dimensional Prison
 4898 Snatch Steal
 5799 Sakuretsu Armor
+4907 The Forceful Sentry
+4844 Pot of Greed
+4860 Change of Heart
+4900 Confiscation
 
 [extra]  # 5 cards
 6264 Gatling Dragon

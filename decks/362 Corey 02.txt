@@ -17,14 +17,9 @@
 5788 Final Countdown
 5788 Final Countdown
 5788 Final Countdown
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
-5225 The Dark Door
-5225 The Dark Door
 5120 Nightmare's Steelcage
 5120 Nightmare's Steelcage
 4354 Swords of Revealing Light
@@ -37,11 +32,16 @@
 7349 Dark Bribe
 4861 Solemn Judgment
 4861 Solemn Judgment
-5232 Judgment of Anubis
 6278 Threatening Roar
 4812 Graceful Charity
-4886 Waboku
-4886 Waboku
+4842 Monster Reborn
+4887 Mirror Force
+5114 Torrential Tribute
+4803 Brain Control
+5005 Ring of Destruction
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4342 Dark Hole
 
 [extra]  # 0 cards
 

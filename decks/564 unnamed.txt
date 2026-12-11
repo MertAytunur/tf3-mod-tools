@@ -18,11 +18,8 @@
 6238 Ultimate Insect LV5
 6319 Ultimate Insect LV7
 6602 Doom Dozer
-6602 Doom Dozer
 7569 Aztekipede, the Worm Warrior
 4507 Man-Eater Bug
-4507 Man-Eater Bug
-6133 Level Up!
 6133 Level Up!
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -40,8 +37,11 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
 4988 Dust Tornado
+5945 Sixth Sense
+4960 Imperial Order
+4481 Sinister Serpent
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

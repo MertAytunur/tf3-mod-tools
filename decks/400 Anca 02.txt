@@ -12,13 +12,9 @@
 4915 Giant Rat
 5017 Command Knight
 5017 Command Knight
-5017 Command Knight
-5318 Marauding Captain
 5318 Marauding Captain
 5318 Marauding Captain
 5898 Mataza the Zapper
-5898 Mataza the Zapper
-5426 Don Zaloog
 5323 Exiled Force
 5323 Exiled Force
 5719 D.D. Warrior Lady
@@ -42,6 +38,10 @@
 4678 Harpie's Feather Duster
 4866 Royal Decree
 4866 Royal Decree
+4898 Snatch Steal
+4481 Sinister Serpent
+4860 Change of Heart
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

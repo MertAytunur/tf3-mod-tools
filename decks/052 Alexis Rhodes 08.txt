@@ -5,8 +5,6 @@
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
-7984 White Night Queen
-7017 Blizzard Dragon
 7017 Blizzard Dragon
 7017 Blizzard Dragon
 5927 Abyss Soldier
@@ -25,13 +23,11 @@
 7812 Ice Blast User Rice
 5099 Soul Exchange
 5099 Soul Exchange
-5908 Salvage
 5908 Salvage
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial
 4803 Brain Control
-5008 Anti-Spell Fragrance
 5008 Anti-Spell Fragrance
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4988 Dust Tornado
+4481 Sinister Serpent
+5433 Mirage of Nightmare
+4343 Raigeki
+4342 Dark Hole
 
 [extra]  # 12 cards
 7548 Brionac, Dragon of the Ice Barrier

@@ -6,10 +6,7 @@
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 7346 Beast King Barbaros
-7346 Beast King Barbaros
 5881 Manticore of Darkness
-5881 Manticore of Darkness
-5452 Exarion Universe
 5452 Exarion Universe
 5810 Chiron the Mage
 5810 Chiron the Mage
@@ -36,12 +33,15 @@
 5217 Lightning Vortex
 4963 Nobleman of Crossout
 4910 Giant Trunade
-6130 Hammer Shot
-5743 Soul Taker
 4866 Royal Decree
 4866 Royal Decree
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
+5505 Enemy Controller
+4812 Graceful Charity
+4901 Delinquent Duo
+4844 Pot of Greed
+4860 Change of Heart
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

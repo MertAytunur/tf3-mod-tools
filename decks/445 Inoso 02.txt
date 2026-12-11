@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5831 Gigantes
 5831 Gigantes
-5831 Gigantes
 7558 Earth Giant Gaia Plate
 7558 Earth Giant Gaia Plate
 6324 Megarock Dragon
@@ -14,10 +13,8 @@
 4915 Giant Rat
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
-5961 Legendary Jujitsu Master
 6610 Sand Moth
 6610 Sand Moth
-7706 Big Piece Golem
 7706 Big Piece Golem
 6770 Neo-Spacian Grand Mole
 5323 Exiled Force
@@ -34,7 +31,6 @@
 5432 Book of Moon
 5432 Book of Moon
 6362 Rock Bombardment
-6362 Rock Bombardment
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4678 Harpie's Feather Duster
 4861 Solemn Judgment
+4900 Confiscation
+4960 Imperial Order
+5433 Mirage of Nightmare
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

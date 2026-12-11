@@ -9,11 +9,8 @@
 7532 Soldier of Mist Valley
 4980 Harpie's Brother
 4980 Harpie's Brother
-4980 Harpie's Brother
 5522 Winged Sage Falcos
 5522 Winged Sage Falcos
-5522 Winged Sage Falcos
-5643 Sonic Duck
 5643 Sonic Duck
 5643 Sonic Duck
 4927 Flying Kamakiri #1
@@ -34,7 +31,6 @@
 5432 Book of Moon
 6709 Icarus Attack
 6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
+4343 Raigeki
+5660 Tribe-Infecting Virus
+4342 Dark Hole
+4901 Delinquent Duo
 
 [extra]  # 11 cards
 7734 Stardust Dragon

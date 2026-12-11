@@ -5,8 +5,6 @@
 5880 Dark Magician of Chaos
 5477 Toon Cannon Soldier
 4518 Cannon Soldier
-4518 Cannon Soldier
-7413 Cyber Valley
 7413 Cyber Valley
 7413 Cyber Valley
 4930 Mystic Tomato
@@ -25,9 +23,7 @@
 7570 Allure of Darkness
 7570 Allure of Darkness
 6051 Spell Economics
-6051 Spell Economics
 5906 Dimension Fusion
-7519 D.D.R. - Different Dimension Reincarnation
 5236 Foolish Burial
 5236 Foolish Burial
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4898 Snatch Steal
 4887 Mirror Force
 5114 Torrential Tribute
+4860 Change of Heart
+4342 Dark Hole
+5660 Tribe-Infecting Virus
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

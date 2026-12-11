@@ -10,7 +10,6 @@
 6960 Gene-Warped Warwolf
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
-5872 Mad Dog of Darkness
 5004 Vorse Raider
 5004 Vorse Raider
 5004 Vorse Raider
@@ -22,7 +21,6 @@
 7365 Gladiator Beast Andal
 7365 Gladiator Beast Andal
 5704 Nin-Ken Dog
-5704 Nin-Ken Dog
 6998 Emblem of the Awakening
 6998 Emblem of the Awakening
 6998 Emblem of the Awakening
@@ -30,18 +28,20 @@
 4837 Polymerization
 5837 Heart of the Underdog
 5837 Heart of the Underdog
-5837 Heart of the Underdog
-6129 Dark Factory of Mass Production
 4842 Monster Reborn
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4812 Graceful Charity
 4887 Mirror Force
 5114 Torrential Tribute
-6912 Justi-Break
-6912 Justi-Break
-7013 Birthright
-7013 Birthright
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4803 Brain Control
+4898 Snatch Steal
+4342 Dark Hole
+4343 Raigeki
+4678 Harpie's Feather Duster
 
 [extra]  # 3 cards
 4098 Rabid Horseman

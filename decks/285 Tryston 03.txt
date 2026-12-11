@@ -16,20 +16,12 @@
 5307 Ryu-Kishin Clown
 5307 Ryu-Kishin Clown
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 5586 Giant Orc
 5526 Spirit Reaper
 4054 Sangan
 6070 Labyrinth of Nightmare
 6070 Labyrinth of Nightmare
 6070 Labyrinth of Nightmare
-5264 Skull Lair
-5264 Skull Lair
-4823 Tragedy
-4823 Tragedy
-6067 Curse of Anubis
-5857 Zero Gravity
-5857 Zero Gravity
 5114 Torrential Tribute
 4667 Crush Card Virus
 4887 Mirror Force
@@ -39,9 +31,17 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
 7400 Dimensional Prison
 4343 Raigeki
 6078 Return from the Different Dimension
+4842 Monster Reborn
+4803 Brain Control
+4909 Mystical Space Typhoon
+5433 Mirage of Nightmare
+5660 Tribe-Infecting Virus
+4885 Last Will
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

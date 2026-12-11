@@ -7,14 +7,11 @@
 6960 Gene-Warped Warwolf
 5823 Berserk Gorilla
 5823 Berserk Gorilla
-5823 Berserk Gorilla
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-6881 Vanity's Fiend
 6881 Vanity's Fiend
 5323 Exiled Force
 6558 Gorz the Emissary of Darkness
@@ -38,10 +35,13 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5799 Sakuretsu Armor
-4989 Call of the Haunted
 5544 Raigeki Break
 5740 Skill Drain
 5740 Skill Drain
+4812 Graceful Charity
+4580 Witch of the Black Forest
+4342 Dark Hole
+4860 Change of Heart
 
 [extra]  # 0 cards
 

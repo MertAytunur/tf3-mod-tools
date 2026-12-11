@@ -1,0 +1,56 @@
+# Staple step on the hand-edited NPC decks
+
+- 012 Syrus Truesdale 02: no weak off-theme cards to swap
+- 014 Syrus Truesdale 04: no weak off-theme cards to swap
+- 015 Syrus Truesdale 05: no weak off-theme cards to swap
+- 016 Syrus Truesdale 06: no weak off-theme cards to swap
+- 017 Syrus Truesdale 07: no weak off-theme cards to swap
+- 021 Chazz Princeton 01: no weak off-theme cards to swap
+- 022 Chazz Princeton 02: no weak off-theme cards to swap
+- 023 Chazz Princeton 03: no weak off-theme cards to swap
+- 026 Chazz Princeton 06: no weak off-theme cards to swap
+- 027 Chazz Princeton 07: no weak off-theme cards to swap
+- 030 Zane Truesdale 02: no weak off-theme cards to swap
+- 031 Zane Truesdale 03: no weak off-theme cards to swap
+- 034 Zane Truesdale 06: no weak off-theme cards to swap
+- 035 Zane Truesdale 07: no weak off-theme cards to swap
+- 037 Blair Flannigan 01: no weak off-theme cards to swap
+- 040 Blair Flannigan 04: no weak off-theme cards to swap
+- 062 Bastion Misawa 10: no weak off-theme cards to swap
+- 067 Aster Phoenix 01: no weak off-theme cards to swap
+- 068 Aster Phoenix 02: no weak off-theme cards to swap
+- 070 Aster Phoenix 04:; staples Hand Destruction -> Brain Control
+- 081 Sarina 02: no weak off-theme cards to swap
+- 082 Sarina 03: no weak off-theme cards to swap
+- 083 Sarina 04: no weak off-theme cards to swap
+- 086 Vice Chancellor Bonaparte 03: no weak off-theme cards to swap
+- 092 Jim Crocodile Cook 01: no weak off-theme cards to swap
+- 093 Jim Crocodile Cook 02: no weak off-theme cards to swap
+- 094 Jim Crocodile Cook 03: no weak off-theme cards to swap
+- 095 Jim Crocodile Cook 04: no weak off-theme cards to swap
+- 124 Mindy 03: no weak off-theme cards to swap
+- 126 Dark Magician Girl 01: no weak off-theme cards to swap
+- 127 Dark Magician Girl 02: no weak off-theme cards to swap
+- 128 Dark Magician Girl 03:; staples Ancient Rules -> Bottomless Trap Hole
+- 131 Jinzo 02: no weak off-theme cards to swap
+- 132 Jinzo 03: no weak off-theme cards to swap
+- 133 Jinzo 04: no weak off-theme cards to swap
+- 138 Dorothy 01: no weak off-theme cards to swap
+- 140 Dorothy 03: no weak off-theme cards to swap
+- 199 Kagemaru 04:; staples Fires of Doomsday -> Bottomless Trap Hole
+- 227 Hose 02: no weak off-theme cards to swap
+- 228 Hose 03: no weak off-theme cards to swap
+- 238 KENYoU 01: no weak off-theme cards to swap
+- 239 KENYoU 02: no weak off-theme cards to swap
+- 242 Moses 02: no weak off-theme cards to swap
+- 244 Terence 01: no weak off-theme cards to swap
+- 256 Taku 01: no weak off-theme cards to swap
+- 257 Taku 02: no weak off-theme cards to swap
+- 307 Khadim 01:; staples Dark Snake Syndrome -> Torrential Tribute, Dimension Wall -> Brain Control, Dark Snake Syndrome -> Bottomless Trap Hole, Dimension Wall -> Bottomless Trap Hole
+- 308 Khadim 02:; staples Dark Snake Syndrome -> Mirror Force, Dimension Wall -> Torrential Tribute, Dark Snake Syndrome -> Monster Reborn, Dimension Wall -> Brain Control
+- 309 Khadim 03:; staples Negate Attack -> Torrential Tribute, The Dark Door -> Brain Control, Waboku -> Mystical Space Typhoon, Negate Attack -> Bottomless Trap Hole
+- 386 Seydina 03: no weak off-theme cards to swap
+- 389 Woody 03: no weak off-theme cards to swap
+- 393 Jaime 01:; staples Offering to the Snake Deity -> Bottomless Trap Hole
+- 394 Jaime 02:; staples Offering to the Snake Deity -> Bottomless Trap Hole
+- 395 Jaime 03:; staples Offering to the Snake Deity -> Bottomless Trap Hole, Offering to the Snake Deity -> Solemn Judgment

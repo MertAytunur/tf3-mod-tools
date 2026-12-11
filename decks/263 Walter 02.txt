@@ -28,20 +28,20 @@
 4835 Fissure
 4803 Brain Control
 5432 Book of Moon
-5432 Book of Moon
-4966 Premature Burial
 5217 Lightning Vortex
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
-7400 Dimensional Prison
 7400 Dimensional Prison
 5799 Sakuretsu Armor
 4844 Pot of Greed
+4812 Graceful Charity
+4860 Change of Heart
+4342 Dark Hole
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

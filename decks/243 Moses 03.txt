@@ -3,8 +3,6 @@
 
 [main]  # 40 cards
 7035 Angel O7
-7035 Angel O7
-7347 Splendid Venus
 7571 Athena
 6688 Majestic Mech - Ohka
 6688 Majestic Mech - Ohka
@@ -23,8 +21,6 @@
 5381 Asura Priest
 5381 Asura Priest
 6000 Marshmallon
-5409 Kaiser Sea Horse
-7573 Valhalla, Hall of the Fallen
 7573 Valhalla, Hall of the Fallen
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 5505 Enemy Controller
 4866 Royal Decree
 4866 Royal Decree
+5660 Tribe-Infecting Virus
+4343 Raigeki
+4860 Change of Heart
+4885 Last Will
 
 [extra]  # 0 cards
 

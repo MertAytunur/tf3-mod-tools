@@ -18,11 +18,6 @@
 6939 Card Trooper
 4054 Sangan
 6044 King of the Swamp
-4597 Morphing Jar
-7683 Geartown
-7683 Geartown
-7683 Geartown
-5537 Terraforming
 5537 Terraforming
 7248 Trade-In
 7248 Trade-In
@@ -31,17 +26,22 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5129 Limiter Removal
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
 5432 Book of Moon
-5432 Book of Moon
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4860 Change of Heart
+4861 Solemn Judgment
+5660 Tribe-Infecting Virus
+4911 Painful Choice
+4900 Confiscation
+5945 Sixth Sense
 
 [extra]  # 5 cards
 7616 Ultimate Ancient Gear Golem

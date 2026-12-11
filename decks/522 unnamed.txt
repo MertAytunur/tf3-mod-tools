@@ -20,13 +20,10 @@
 4926 Mother Grizzly
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
 4054 Sangan
 6435 Des Croaking
-6435 Des Croaking
-5908 Salvage
 5908 Salvage
 5236 Foolish Burial
 5236 Foolish Burial
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
+4901 Delinquent Duo
+4844 Pot of Greed
+4343 Raigeki
+4860 Change of Heart
 
 [extra]  # 0 cards
 

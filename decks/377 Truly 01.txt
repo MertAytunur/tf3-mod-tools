@@ -14,8 +14,6 @@
 6114 Mobius the Frost Monarch
 6114 Mobius the Frost Monarch
 7017 Blizzard Dragon
-7017 Blizzard Dragon
-5830 Fenrir
 5830 Fenrir
 5253 Aqua Spirit
 6603 Treeborn Frog
@@ -30,7 +28,6 @@
 5905 Smashing Ground
 4835 Fissure
 5908 Salvage
-5908 Salvage
 5432 Book of Moon
 5217 Lightning Vortex
 4887 Mirror Force
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4860 Change of Heart
-6440 Spiritual Water Art - Aoi
+4812 Graceful Charity
+4844 Pot of Greed
+4907 The Forceful Sentry
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

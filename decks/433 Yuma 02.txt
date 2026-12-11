@@ -3,8 +3,6 @@
 
 [main]  # 40 cards
 6794 Zeta Reticulant
-6794 Zeta Reticulant
-6869 Greed Quasar
 6374 Divine Knight Ishzark
 6374 Divine Knight Ishzark
 7516 Caius the Shadow Monarch
@@ -15,7 +13,6 @@
 5932 D.D. Assailant
 5932 D.D. Assailant
 5932 D.D. Assailant
-4262 D.D. Warrior
 4262 D.D. Warrior
 5719 D.D. Warrior Lady
 4054 Sangan
@@ -39,9 +36,12 @@
 4844 Pot of Greed
 4887 Mirror Force
 5114 Torrential Tribute
-6619 Karma Cut
 4667 Crush Card Virus
 4861 Solemn Judgment
+4812 Graceful Charity
+4860 Change of Heart
+5433 Mirage of Nightmare
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

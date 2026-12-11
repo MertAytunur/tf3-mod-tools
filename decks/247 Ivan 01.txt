@@ -10,13 +10,10 @@
 4917 UFO Turtle
 6189 Raging Flame Sprite
 6189 Raging Flame Sprite
-6189 Raging Flame Sprite
-5252 Spirit of Flames
 5252 Spirit of Flames
 5252 Spirit of Flames
 5254 The Rock Spirit
 5254 The Rock Spirit
-5831 Gigantes
 5831 Gigantes
 5831 Gigantes
 5323 Exiled Force
@@ -25,7 +22,6 @@
 5213 Mage Power
 5213 Mage Power
 5212 United We Stand
-5732 Fairy of the Spring
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4343 Raigeki
+4342 Dark Hole
+4898 Snatch Steal
+4812 Graceful Charity
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

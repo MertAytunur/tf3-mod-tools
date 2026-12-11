@@ -13,7 +13,6 @@
 6832 Cyberdark Keel
 7193 Hunter Dragon
 7193 Hunter Dragon
-7193 Hunter Dragon
 7423 Armageddon Knight
 7423 Armageddon Knight
 6118 Masked Dragon
@@ -24,10 +23,7 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5236 Foolish Burial
-5236 Foolish Burial
-7570 Allure of Darkness
 7570 Allure of Darkness
 7570 Allure of Darkness
 7217 Cyberdark Impact!
@@ -42,6 +38,10 @@
 4580 Witch of the Black Forest
 7421 Dark Armed Dragon
 7421 Dark Armed Dragon
+4343 Raigeki
+4812 Graceful Charity
+4898 Snatch Steal
+4911 Painful Choice
 
 [extra]  # 5 cards
 6833 Cyberdark Dragon

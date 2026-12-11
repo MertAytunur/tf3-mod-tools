@@ -7,14 +7,11 @@
 5871 Giga Gagagigo
 5759 Gagagigo
 5759 Gagagigo
-5759 Gagagigo
 7107 Warrior of Atlantis
 7107 Warrior of Atlantis
 7107 Warrior of Atlantis
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
-5874 Sea Serpent Warrior of Darkness
 5874 Sea Serpent Warrior of Darkness
 5803 Nightmare Penguin
 5803 Nightmare Penguin
@@ -26,7 +23,6 @@
 5387 A Legendary Ocean
 5387 A Legendary Ocean
 5537 Terraforming
-5908 Salvage
 5908 Salvage
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 5505 Enemy Controller
 4866 Royal Decree
 4866 Royal Decree
+4343 Raigeki
+4898 Snatch Steal
+4580 Witch of the Black Forest
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

@@ -2,7 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-6380 Green Baboon, Defender of the Forest
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
@@ -13,8 +12,6 @@
 7537 X-Saber Airbellum
 7537 X-Saber Airbellum
 6340 Des Wombat
-6340 Des Wombat
-5661 Des Koala
 5661 Des Koala
 4922 Nimble Momonga
 4922 Nimble Momonga
@@ -33,7 +30,6 @@
 4817 Mind Control
 4817 Mind Control
 4803 Brain Control
-4966 Premature Burial
 5432 Book of Moon
 5114 Torrential Tribute
 4887 Mirror Force
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
+4901 Delinquent Duo
+4342 Dark Hole
+4812 Graceful Charity
+4898 Snatch Steal
 
 [extra]  # 15 cards
 7736 Goyo Guardian

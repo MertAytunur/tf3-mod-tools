@@ -7,7 +7,6 @@
 6390 Cyber Dragon
 6332 D.D. Survivor
 6332 D.D. Survivor
-6332 D.D. Survivor
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 5719 D.D. Warrior Lady
@@ -16,7 +15,6 @@
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
 5323 Exiled Force
-6707 Dimensional Fissure
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 4909 Mystical Space Typhoon
@@ -38,10 +36,12 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
-6695 Banisher of the Radiance
 5906 Dimension Fusion
 5834 Gren Maju Da Eiza
-5834 Gren Maju Da Eiza
+5005 Ring of Destruction
+4984 Time Seal
+4898 Snatch Steal
+5945 Sixth Sense
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

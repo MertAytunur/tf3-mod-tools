@@ -18,18 +18,13 @@
 6118 Masked Dragon
 6118 Masked Dragon
 6547 Axe Dragonute
-6547 Axe Dragonute
-7094 Exploder Dragon
 5030 Twin-Headed Behemoth
-7557 Red-Eyes Darkness Metal Dragon
 4837 Polymerization
 4837 Polymerization
 4837 Polymerization
-6433 Dragon's Mirror
 6433 Dragon's Mirror
 4830 Dark Magic Curtain
 5673 Emblem of Dragon Destroyer
-6995 Ancient Rules
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -40,8 +35,13 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4343 Raigeki
 7400 Dimensional Prison
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4900 Confiscation
+4984 Time Seal
 
 [extra]  # 5 cards
 5628 Dark Paladin

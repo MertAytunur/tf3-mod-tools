@@ -16,11 +16,9 @@
 7180 Venom Snake
 7180 Venom Snake
 7180 Venom Snake
-4597 Morphing Jar
 7164 Venom Swamp
 7164 Venom Swamp
 7164 Venom Swamp
-5537 Terraforming
 5537 Terraforming
 4938 Messenger of Peace
 4938 Messenger of Peace
@@ -31,17 +29,19 @@
 7166 Snake Rain
 4354 Swords of Revealing Light
 4842 Monster Reborn
-4966 Premature Burial
 4909 Mystical Space Typhoon
 7169 Rise of the Snake Deity
 7169 Rise of the Snake Deity
 7168 Snake Deity's Command
 7168 Snake Deity's Command
-4887 Mirror Force
 5114 Torrential Tribute
 5990 Wall of Revealing Light
 6278 Threatening Roar
 4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4900 Confiscation
+4343 Raigeki
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

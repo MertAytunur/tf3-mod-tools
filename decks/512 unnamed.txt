@@ -4,20 +4,16 @@
 [main]  # 40 cards
 6886 Barrier Statue of the Drought
 6886 Barrier Statue of the Drought
-6886 Barrier Statue of the Drought
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-5831 Gigantes
 5831 Gigantes
 5831 Gigantes
 5254 The Rock Spirit
 5254 The Rock Spirit
-6239 Granmarg the Rock Monarch
 6239 Granmarg the Rock Monarch
 6324 Megarock Dragon
 7558 Earth Giant Gaia Plate
-7338 Fossil Tusker
 7338 Fossil Tusker
 7338 Fossil Tusker
 6770 Neo-Spacian Grand Mole
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+4900 Confiscation
+4860 Change of Heart
+4885 Last Will
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

@@ -15,11 +15,8 @@
 6117 Howling Insect
 6117 Howling Insect
 4772 Pinch Hopper
-4772 Pinch Hopper
 5418 Swarm of Scarabs
 5418 Swarm of Scarabs
-5418 Swarm of Scarabs
-5419 Swarm of Locusts
 5419 Swarm of Locusts
 4054 Sangan
 4832 Insect Barrier
@@ -33,7 +30,6 @@
 5432 Book of Moon
 4951 DNA Surgery
 4951 DNA Surgery
-4951 DNA Surgery
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4898 Snatch Steal
+5660 Tribe-Infecting Virus
+4984 Time Seal
+4844 Pot of Greed
+4911 Painful Choice
 
 [extra]  # 0 cards
 

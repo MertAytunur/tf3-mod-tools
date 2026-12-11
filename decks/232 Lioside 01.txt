@@ -7,7 +7,6 @@
 6613 Demise, King of Armageddon
 6612 Ruin, Queen of Oblivion
 6612 Ruin, Queen of Oblivion
-5782 Dark Master - Zorc
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
@@ -18,16 +17,13 @@
 4929 Sonic Bird
 4929 Sonic Bird
 4054 Sangan
-5719 D.D. Warrior Lady
 5323 Exiled Force
 6617 End of the World
 6617 End of the World
 6617 End of the World
 5784 Contract with the Abyss
-5784 Contract with the Abyss
 7248 Trade-In
 7248 Trade-In
-6272 Fulfillment of the Contract
 6272 Fulfillment of the Contract
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4898 Snatch Steal
+4911 Painful Choice
+4678 Harpie's Feather Duster
+5005 Ring of Destruction
+5833 Chaos Sorcerer
 
 [extra]  # 0 cards
 

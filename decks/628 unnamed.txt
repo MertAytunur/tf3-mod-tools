@@ -4,14 +4,12 @@
 [main]  # 40 cards
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
 7107 Warrior of Atlantis
 7107 Warrior of Atlantis
 7107 Warrior of Atlantis
 5967 Mermaid Knight
 5967 Mermaid Knight
 5967 Mermaid Knight
-6412 Mad Lobster
 6412 Mad Lobster
 4926 Mother Grizzly
 4926 Mother Grizzly
@@ -21,12 +19,10 @@
 5895 Levia-Dragon - Daedalus
 5895 Levia-Dragon - Daedalus
 4054 Sangan
-4608 Penguin Soldier
 5387 A Legendary Ocean
 5387 A Legendary Ocean
 5387 A Legendary Ocean
 5537 Terraforming
-5908 Salvage
 5908 Salvage
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7529 Practitioner of the Ice Barrier
 7529 Practitioner of the Ice Barrier
+4343 Raigeki
+4342 Dark Hole
+4911 Painful Choice
+5660 Tribe-Infecting Virus
 
 [extra]  # 9 cards
 7736 Goyo Guardian

@@ -17,8 +17,6 @@
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 7094 Exploder Dragon
-7094 Exploder Dragon
-7557 Red-Eyes Darkness Metal Dragon
 4054 Sangan
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -26,9 +24,6 @@
 4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-6133 Level Up!
-6133 Level Up!
-6133 Level Up!
 5355 Shrink
 4898 Snatch Steal
 5162 Creature Swap
@@ -42,7 +37,15 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
+6782 Future Fusion
+4812 Graceful Charity
+5945 Sixth Sense
+4900 Confiscation
+4343 Raigeki
 
-[extra]  # 0 cards
+[extra]  # 3 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
 
 [side]  # 0 cards

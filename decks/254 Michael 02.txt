@@ -7,11 +7,8 @@
 5323 Exiled Force
 5484 Newdoria
 5484 Newdoria
-5484 Newdoria
 5521 Yomi Ship
 5521 Yomi Ship
-5521 Yomi Ship
-4507 Man-Eater Bug
 4507 Man-Eater Bug
 4507 Man-Eater Bug
 5651 Old Vindictive Magician
@@ -40,8 +37,11 @@
 5400 Bottomless Trap Hole
 4667 Crush Card Virus
 5799 Sakuretsu Armor
-4989 Call of the Haunted
 7400 Dimensional Prison
+4860 Change of Heart
+4342 Dark Hole
+4960 Imperial Order
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

@@ -7,12 +7,8 @@
 6237 Hand of Nephthys
 6237 Hand of Nephthys
 5880 Dark Magician of Chaos
-6176 The Creator
-5333 Tyrant Dragon
 6558 Gorz the Emissary of Darkness
-7516 Caius the Shadow Monarch
 6114 Mobius the Frost Monarch
-5964 Blowback Dragon
 5023 Airknight Parshath
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5835 Black Luster Soldier - Envoy of the Beginning
 4988 Dust Tornado
+4481 Sinister Serpent
+4860 Change of Heart
+5660 Tribe-Infecting Virus
+4984 Time Seal
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

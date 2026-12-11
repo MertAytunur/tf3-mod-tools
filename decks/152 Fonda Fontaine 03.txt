@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5197 Fire Princess
 5197 Fire Princess
-5197 Fire Princess
 5209 Marie the Fallen One
 5209 Marie the Fallen One
 5207 The Forgiving Maiden
@@ -13,10 +12,7 @@
 6044 King of the Swamp
 5204 Cure Mermaid
 5204 Cure Mermaid
-5204 Cure Mermaid
 5975 White Magician Pikeru
-5975 White Magician Pikeru
-5031 Injection Fairy Lily
 5031 Injection Fairy Lily
 4054 Sangan
 5526 Spirit Reaper
@@ -37,11 +33,15 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5124 Magic Cylinder
-5994 Draining Shield
-5994 Draining Shield
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4812 Graceful Charity
+4580 Witch of the Black Forest
+4901 Delinquent Duo
+4481 Sinister Serpent
+4898 Snatch Steal
 
 [extra]  # 3 cards
 5208 St. Joan

@@ -7,7 +7,6 @@
 6796 Sabersaurus
 7433 Black Veloci
 7433 Black Veloci
-7433 Black Veloci
 7108 Destroyersaurus
 7108 Destroyersaurus
 7108 Destroyersaurus
@@ -19,8 +18,6 @@
 5256 Gilasaurus
 5256 Gilasaurus
 5323 Exiled Force
-5507 Kabazauls
-6816 Super Conductor Tyranno
 5887 Dark Driceratops
 6823 Jurassic World
 6823 Jurassic World
@@ -34,7 +31,6 @@
 4835 Fissure
 5217 Lightning Vortex
 6811 Fossil Excavation
-6811 Fossil Excavation
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4900 Confiscation
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

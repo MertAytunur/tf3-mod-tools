@@ -12,8 +12,6 @@
 5559 Jack's Knight
 5318 Marauding Captain
 5318 Marauding Captain
-5318 Marauding Captain
-5059 Gearfried the Iron Knight
 5059 Gearfried the Iron Knight
 5059 Gearfried the Iron Knight
 5017 Command Knight
@@ -21,11 +19,10 @@
 5323 Exiled Force
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
+5932 D.D. Assailant
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 5276 Fusion Gate
-5276 Fusion Gate
-7219 Double Summon
 7219 Double Summon
 5906 Dimension Fusion
 5330 The Warrior Returning Alive
@@ -41,7 +38,10 @@
 4866 Royal Decree
 7837 Chaos-End Master
 7837 Chaos-End Master
-5932 D.D. Assailant
+4678 Harpie's Feather Duster
+5660 Tribe-Infecting Virus
+4812 Graceful Charity
+4481 Sinister Serpent
 
 [extra]  # 10 cards
 6454 Alkana Knight Joker

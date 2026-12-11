@@ -26,8 +26,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
-5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 6432 Miracle Fusion
 6432 Miracle Fusion
@@ -36,12 +34,14 @@
 4837 Polymerization
 4837 Polymerization
 6431 Fusion Recovery
-4803 Brain Control
 4887 Mirror Force
 5114 Torrential Tribute
-5400 Bottomless Trap Hole
 4678 Harpie's Feather Duster
 4861 Solemn Judgment
+4812 Graceful Charity
+4898 Snatch Steal
+4911 Painful Choice
+4984 Time Seal
 
 [extra]  # 14 cards
 6467 Elemental Hero Shining Flare Wingman

@@ -3,7 +3,6 @@
 
 [main]  # 40 cards
 5899 Guardian Angel Joan
-5899 Guardian Angel Joan
 5209 Marie the Fallen One
 5209 Marie the Fallen One
 5207 The Forgiving Maiden
@@ -17,7 +16,6 @@
 4924 Shining Angel
 4924 Shining Angel
 4924 Shining Angel
-7052 Gellenduo
 7052 Gellenduo
 7574 Honest
 7574 Honest
@@ -27,11 +25,9 @@
 4837 Polymerization
 5217 Lightning Vortex
 5432 Book of Moon
-5432 Book of Moon
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4887 Mirror Force
@@ -42,6 +38,10 @@
 4343 Raigeki
 4861 Solemn Judgment
 6511 Pot of Avarice
+4812 Graceful Charity
+4481 Sinister Serpent
+4844 Pot of Greed
+4678 Harpie's Feather Duster
 
 [extra]  # 3 cards
 5208 St. Joan

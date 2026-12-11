@@ -19,11 +19,9 @@
 4926 Mother Grizzly
 4926 Mother Grizzly
 5927 Abyss Soldier
-5927 Abyss Soldier
 5387 A Legendary Ocean
 5387 A Legendary Ocean
 5387 A Legendary Ocean
-5537 Terraforming
 5537 Terraforming
 7305 Cloudian Squall
 7305 Cloudian Squall
@@ -31,8 +29,6 @@
 7270 Summon Cloud
 7270 Summon Cloud
 5908 Salvage
-5908 Salvage
-4938 Messenger of Peace
 4938 Messenger of Peace
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5134 Gravity Bind
 4844 Pot of Greed
+4984 Time Seal
+4885 Last Will
+4678 Harpie's Feather Duster
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

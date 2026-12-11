@@ -25,8 +25,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
-4803 Brain Control
 5905 Smashing Ground
 4837 Polymerization
 4837 Polymerization
@@ -38,10 +36,12 @@
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
-7400 Dimensional Prison
 7400 Dimensional Prison
 4861 Solemn Judgment
+5005 Ring of Destruction
+4907 The Forceful Sentry
+4343 Raigeki
+5433 Mirage of Nightmare
 
 [extra]  # 9 cards
 6395 UFOroid Fighter

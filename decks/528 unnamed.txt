@@ -16,15 +16,12 @@
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5410 Vampire Lord
-5410 Vampire Lord
-5869 Magician's Valkyria
 5869 Magician's Valkyria
 6044 King of the Swamp
 6044 King of the Swamp
 4054 Sangan
 4837 Polymerization
 4837 Polymerization
-5752 Magical Dimension
 5752 Magical Dimension
 4909 Mystical Space Typhoon
 4891 Heavy Storm
@@ -39,9 +36,12 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
-6168 Magician's Circle
 7534 Flamvell Magical
 7534 Flamvell Magical
+4907 The Forceful Sentry
+5433 Mirage of Nightmare
+4580 Witch of the Black Forest
+5005 Ring of Destruction
 
 [extra]  # 10 cards
 5628 Dark Paladin

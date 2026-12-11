@@ -6,13 +6,11 @@
 6324 Megarock Dragon
 5831 Gigantes
 5831 Gigantes
-5831 Gigantes
 7338 Fossil Tusker
 7338 Fossil Tusker
 7338 Fossil Tusker
 5422 Guardian Sphinx
 5422 Guardian Sphinx
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 4915 Giant Rat
@@ -40,8 +38,10 @@
 4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
-6324 Megarock Dragon
-5422 Guardian Sphinx
+5660 Tribe-Infecting Virus
+4907 The Forceful Sentry
+5005 Ring of Destruction
+4901 Delinquent Duo
 
 [extra]  # 12 cards
 3745 Cenozoic Fossil Knight - Skullger

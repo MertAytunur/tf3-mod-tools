@@ -4,12 +4,9 @@
 [main]  # 40 cards
 5418 Swarm of Scarabs
 5418 Swarm of Scarabs
-5418 Swarm of Scarabs
 5419 Swarm of Locusts
 5419 Swarm of Locusts
 6331 Medusa Worm
-6331 Medusa Worm
-4507 Man-Eater Bug
 4507 Man-Eater Bug
 5651 Old Vindictive Magician
 5651 Old Vindictive Magician
@@ -18,7 +15,6 @@
 5323 Exiled Force
 5484 Newdoria
 5484 Newdoria
-5521 Yomi Ship
 5521 Yomi Ship
 4054 Sangan
 5526 Spirit Reaper
@@ -42,6 +38,10 @@
 4844 Pot of Greed
 4861 Solemn Judgment
 4861 Solemn Judgment
+4678 Harpie's Feather Duster
+4898 Snatch Steal
+4481 Sinister Serpent
+4860 Change of Heart
 
 [extra]  # 0 cards
 

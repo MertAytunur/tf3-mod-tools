@@ -3,11 +3,9 @@
 
 [main]  # 40 cards
 6794 Zeta Reticulant
-6794 Zeta Reticulant
 5932 D.D. Assailant
 5932 D.D. Assailant
 5932 D.D. Assailant
-4262 D.D. Warrior
 4262 D.D. Warrior
 4262 D.D. Warrior
 5719 D.D. Warrior Lady
@@ -17,7 +15,6 @@
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
 6374 Divine Knight Ishzark
-5451 Gilford the Lightning
 4054 Sangan
 5323 Exiled Force
 4891 Heavy Storm
@@ -30,7 +27,7 @@
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 5905 Smashing Ground
-5609 Dark Core
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4898 Snatch Steal
@@ -38,10 +35,13 @@
 4887 Mirror Force
 5114 Torrential Tribute
 6619 Karma Cut
-6619 Karma Cut
 4861 Solemn Judgment
 7684 Tune Warrior
 7684 Tune Warrior
+4960 Imperial Order
+4984 Time Seal
+4812 Graceful Charity
+4900 Confiscation
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

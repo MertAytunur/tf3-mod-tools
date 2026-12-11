@@ -9,8 +9,6 @@
 6190 Thestalos the Firestorm Monarch
 6197 Gaia Soul the Combustible Collective
 6197 Gaia Soul the Combustible Collective
-6197 Gaia Soul the Combustible Collective
-6595 Tenkabito Shien
 6595 Tenkabito Shien
 6595 Tenkabito Shien
 4917 UFO Turtle
@@ -18,13 +16,11 @@
 4917 UFO Turtle
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
-6478 Elemental Hero Wildheart
 6478 Elemental Hero Wildheart
 4054 Sangan
 5526 Spirit Reaper
 4891 Heavy Storm
 4909 Mystical Space Typhoon
-6759 Mausoleum of the Emperor
 6759 Mausoleum of the Emperor
 6759 Mausoleum of the Emperor
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4812 Graceful Charity
 7819 Flamvell Archer
 7819 Flamvell Archer
+4342 Dark Hole
+4343 Raigeki
+4900 Confiscation
+4678 Harpie's Feather Duster
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

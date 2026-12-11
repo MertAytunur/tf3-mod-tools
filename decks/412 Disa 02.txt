@@ -25,12 +25,9 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5099 Soul Exchange
 5099 Soul Exchange
-5099 Soul Exchange
-5432 Book of Moon
 5432 Book of Moon
 5905 Smashing Ground
 5505 Enemy Controller
@@ -40,8 +37,11 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 7400 Dimensional Prison
+4898 Snatch Steal
+4984 Time Seal
+4911 Painful Choice
+5433 Mirage of Nightmare
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

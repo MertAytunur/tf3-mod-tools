@@ -6,11 +6,8 @@
 6259 Whirlwind Prodigy
 6259 Whirlwind Prodigy
 6885 Barrier Statue of the Stormwinds
-6885 Barrier Statue of the Stormwinds
 6510 Familiar-Possessed - Wynn
 6510 Familiar-Possessed - Wynn
-6510 Familiar-Possessed - Wynn
-5037 Slate Warrior
 5037 Slate Warrior
 5037 Slate Warrior
 5644 Luster Dragon
@@ -18,7 +15,6 @@
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
-5255 Garuda the Wind Spirit
 5255 Garuda the Wind Spirit
 5832 Silpheed
 6784 Elemental Hero Stratos
@@ -42,6 +38,10 @@
 4988 Dust Tornado
 4860 Change of Heart
 7400 Dimensional Prison
+5433 Mirage of Nightmare
+4678 Harpie's Feather Duster
+4900 Confiscation
+4984 Time Seal
 
 [extra]  # 0 cards
 

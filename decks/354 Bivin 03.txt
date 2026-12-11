@@ -11,15 +11,11 @@
 5146 Island Turtle
 5146 Island Turtle
 7436 The Calculator
-7436 The Calculator
 6869 Greed Quasar
-6869 Greed Quasar
-6040 Double Coston
 6040 Double Coston
 6040 Double Coston
 5423 Pyramid Turtle
 5423 Pyramid Turtle
-5902 Ryu Kokki
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4860 Change of Heart
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4907 The Forceful Sentry
+4481 Sinister Serpent
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

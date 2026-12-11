@@ -12,16 +12,12 @@
 6479 Hydrogeddon
 6479 Hydrogeddon
 7433 Black Veloci
-7433 Black Veloci
 5888 Hyper Hammerhead
-5888 Hyper Hammerhead
-5256 Gilasaurus
 5256 Gilasaurus
 5256 Gilasaurus
 6961 Frostosaurus
 6961 Frostosaurus
 5887 Dark Driceratops
-6816 Super Conductor Tyranno
 6823 Jurassic World
 6823 Jurassic World
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4844 Pot of Greed
+4885 Last Will
+4343 Raigeki
+4907 The Forceful Sentry
+4580 Witch of the Black Forest
 
 [extra]  # 0 cards
 

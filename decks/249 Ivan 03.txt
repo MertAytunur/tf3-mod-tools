@@ -4,8 +4,6 @@
 [main]  # 40 cards
 5891 Prickle Fairy
 5891 Prickle Fairy
-5891 Prickle Fairy
-6189 Raging Flame Sprite
 6189 Raging Flame Sprite
 6189 Raging Flame Sprite
 4917 UFO Turtle
@@ -18,7 +16,6 @@
 6000 Marshmallon
 5526 Spirit Reaper
 4054 Sangan
-4832 Insect Barrier
 4832 Insect Barrier
 6054 Level Limit - Area B
 4354 Swords of Revealing Light
@@ -33,7 +30,6 @@
 5432 Book of Moon
 4951 DNA Surgery
 4951 DNA Surgery
-4951 DNA Surgery
 5134 Gravity Bind
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 4812 Graceful Charity
+5005 Ring of Destruction
+4901 Delinquent Duo
+4343 Raigeki
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

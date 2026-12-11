@@ -8,9 +8,6 @@
 6237 Hand of Nephthys
 5410 Vampire Lord
 5410 Vampire Lord
-5410 Vampire Lord
-6287 Vampire's Curse
-5902 Ryu Kokki
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5423 Pyramid Turtle
@@ -38,10 +35,13 @@
 5544 Raigeki Break
 5544 Raigeki Break
 5400 Bottomless Trap Hole
-4989 Call of the Haunted
 4861 Solemn Judgment
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie
+4343 Raigeki
+4907 The Forceful Sentry
+4885 Last Will
+5660 Tribe-Infecting Virus
 
 [extra]  # 9 cards
 7848 Doomkaiser Dragon

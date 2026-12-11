@@ -4,17 +4,13 @@
 [main]  # 40 cards
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
 6421 Indomitable Fighter Lei Lei
 6421 Indomitable Fighter Lei Lei
-6421 Indomitable Fighter Lei Lei
-4751 Panther Warrior
 4751 Panther Warrior
 4751 Panther Warrior
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-5881 Manticore of Darkness
 5881 Manticore of Darkness
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
+4900 Confiscation
+4907 The Forceful Sentry
+4342 Dark Hole
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

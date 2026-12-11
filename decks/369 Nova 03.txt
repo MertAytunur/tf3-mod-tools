@@ -4,13 +4,11 @@
 [main]  # 40 cards
 5834 Gren Maju Da Eiza
 5834 Gren Maju Da Eiza
-5834 Gren Maju Da Eiza
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 4914 Banisher of the Light
 4914 Banisher of the Light
-6075 Necroface
 6075 Necroface
 5526 Spirit Reaper
 6000 Marshmallon
@@ -22,8 +20,6 @@
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 5850 Soul Absorption
-5850 Soul Absorption
-4893 Gravekeeper's Servant
 4893 Gravekeeper's Servant
 4893 Gravekeeper's Servant
 4821 Card Destruction
@@ -42,6 +38,10 @@
 6078 Return from the Different Dimension
 4861 Solemn Judgment
 4861 Solemn Judgment
+4901 Delinquent Duo
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

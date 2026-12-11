@@ -11,14 +11,11 @@
 4980 Harpie's Brother
 5522 Winged Sage Falcos
 5522 Winged Sage Falcos
-5522 Winged Sage Falcos
-5643 Sonic Duck
 5643 Sonic Duck
 5643 Sonic Duck
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
-6259 Whirlwind Prodigy
 6259 Whirlwind Prodigy
 7038 Hunter Owl
 7038 Hunter Owl
@@ -34,7 +31,6 @@
 5432 Book of Moon
 6709 Icarus Attack
 6709 Icarus Attack
-6709 Icarus Attack
 4988 Dust Tornado
 4898 Snatch Steal
 4887 Mirror Force
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
+4844 Pot of Greed
+5945 Sixth Sense
+4678 Harpie's Feather Duster
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

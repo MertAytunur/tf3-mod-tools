@@ -16,7 +16,6 @@
 6422 Protective Soul Ailin
 6422 Protective Soul Ailin
 5017 Command Knight
-5017 Command Knight
 5318 Marauding Captain
 5318 Marauding Captain
 5323 Exiled Force
@@ -25,8 +24,6 @@
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 5602 Frontline Base
-5602 Frontline Base
-5604 Combination Attack
 5604 Combination Attack
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -35,13 +32,16 @@
 5905 Smashing Ground
 5355 Shrink
 6521 Roll Out!
-6521 Roll Out!
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4812 Graceful Charity
+4860 Change of Heart
+4342 Dark Hole
+5005 Ring of Destruction
+4343 Raigeki
 
 [extra]  # 0 cards
 

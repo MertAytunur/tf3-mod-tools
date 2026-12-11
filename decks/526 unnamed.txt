@@ -4,10 +4,7 @@
 [main]  # 40 cards
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
 7149 Mist Archfiend
-7149 Mist Archfiend
-5248 Kycoo the Ghost Destroyer
 5248 Kycoo the Ghost Destroyer
 7421 Dark Armed Dragon
 7421 Dark Armed Dragon
@@ -18,7 +15,6 @@
 5526 Spirit Reaper
 7423 Armageddon Knight
 7423 Armageddon Knight
-5484 Newdoria
 6980 D.D. Crow
 6558 Gorz the Emissary of Darkness
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4580 Witch of the Black Forest
 5799 Sakuretsu Armor
+4343 Raigeki
+4844 Pot of Greed
+4911 Painful Choice
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

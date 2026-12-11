@@ -4,11 +4,9 @@
 [main]  # 40 cards
 5771 Mefist the Infernal General
 5771 Mefist the Infernal General
-5771 Mefist the Infernal General
 6190 Thestalos the Firestorm Monarch
 6190 Thestalos the Firestorm Monarch
 6190 Thestalos the Firestorm Monarch
-5426 Don Zaloog
 5426 Don Zaloog
 5426 Don Zaloog
 5526 Spirit Reaper
@@ -33,8 +31,6 @@
 5905 Smashing Ground
 7473 Drastic Drop Off
 7473 Drastic Drop Off
-7473 Drastic Drop Off
-5404 Drop Off
 5446 Trap Dustshoot
 4667 Crush Card Virus
 4887 Mirror Force
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
+5660 Tribe-Infecting Virus
+4901 Delinquent Duo
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

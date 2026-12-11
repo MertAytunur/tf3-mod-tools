@@ -5,7 +5,6 @@
 6613 Demise, King of Armageddon
 6613 Demise, King of Armageddon
 6613 Demise, King of Armageddon
-7113 Sky Scourge Norleras
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
 5900 Manju of the Ten Thousand Hands
@@ -15,7 +14,6 @@
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-5762 Archfiend Soldier
 5762 Archfiend Soldier
 5762 Archfiend Soldier
 6390 Cyber Dragon
@@ -24,12 +22,10 @@
 6617 End of the World
 6617 End of the World
 6617 End of the World
-5784 Contract with the Abyss
 6996 Advanced Ritual Art
 7248 Trade-In
 7248 Trade-In
 4663 Megamorph
-6272 Fulfillment of the Contract
 4910 Giant Trunade
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4860 Change of Heart
+5835 Black Luster Soldier - Envoy of the Beginning
+4900 Confiscation
+5833 Chaos Sorcerer
+4678 Harpie's Feather Duster
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

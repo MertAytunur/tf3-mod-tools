@@ -4,20 +4,16 @@
 [main]  # 40 cards
 6254 Golem Sentry
 6254 Golem Sentry
-6254 Golem Sentry
 6330 Guardian Statue
 6330 Guardian Statue
-5422 Guardian Sphinx
 5422 Guardian Sphinx
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 6331 Medusa Worm
 6331 Medusa Worm
-6331 Medusa Worm
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-5831 Gigantes
 5831 Gigantes
 7558 Earth Giant Gaia Plate
 6239 Granmarg the Rock Monarch
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4844 Pot of Greed
 4988 Dust Tornado
+5945 Sixth Sense
+4678 Harpie's Feather Duster
+4900 Confiscation
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

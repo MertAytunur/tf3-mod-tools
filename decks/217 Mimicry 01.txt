@@ -10,17 +10,12 @@
 6156 Yellow Gadget
 7405 Fossil Dyna Pachycephalo
 7405 Fossil Dyna Pachycephalo
-7405 Fossil Dyna Pachycephalo
 6695 Banisher of the Radiance
-6695 Banisher of the Radiance
-5248 Kycoo the Ghost Destroyer
 5248 Kycoo the Ghost Destroyer
 6770 Neo-Spacian Grand Mole
-5719 D.D. Warrior Lady
 5323 Exiled Force
 5905 Smashing Ground
 4835 Fissure
-6130 Hammer Shot
 4909 Mystical Space Typhoon
 5355 Shrink
 4812 Graceful Charity
@@ -42,6 +37,11 @@
 7400 Dimensional Prison
 4887 Mirror Force
 5114 Torrential Tribute
+4803 Brain Control
+5660 Tribe-Infecting Virus
+4844 Pot of Greed
+4984 Time Seal
+4860 Change of Heart
 
 [extra]  # 0 cards
 

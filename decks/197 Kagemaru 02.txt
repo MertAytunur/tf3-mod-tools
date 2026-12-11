@@ -28,20 +28,20 @@
 5432 Book of Moon
 5935 Zoma the Spirit
 5935 Zoma the Spirit
-5935 Zoma the Spirit
 5234 Embodiment of Apophis
 5234 Embodiment of Apophis
-5234 Embodiment of Apophis
-5686 Metal Reflect Slime
-5686 Metal Reflect Slime
 5298 Nightmare Wheel
-5298 Nightmare Wheel
-5008 Anti-Spell Fragrance
 5008 Anti-Spell Fragrance
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 4343 Raigeki
+5005 Ring of Destruction
+4907 The Forceful Sentry
+4678 Harpie's Feather Duster
+4860 Change of Heart
 
 [extra]  # 0 cards
 

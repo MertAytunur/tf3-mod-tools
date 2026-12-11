@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
-5974 Solar Flare Dragon
 4917 UFO Turtle
 4917 UFO Turtle
 4917 UFO Turtle
@@ -30,18 +29,19 @@
 4818 Scapegoat
 5986 Backfire
 5986 Backfire
-5986 Backfire
 5134 Gravity Bind
-4887 Mirror Force
 5114 Torrential Tribute
 5124 Magic Cylinder
 4956 Ceasefire
-6448 Dimension Wall
-6448 Dimension Wall
 4861 Solemn Judgment
 5005 Ring of Destruction
 6441 Spiritual Fire Art - Kurenai
-6441 Spiritual Fire Art - Kurenai
+4803 Brain Control
+4842 Monster Reborn
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+4901 Delinquent Duo
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

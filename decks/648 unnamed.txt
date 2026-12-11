@@ -22,10 +22,7 @@
 4930 Mystic Tomato
 5663 Magical Merchant
 5663 Magical Merchant
-5663 Magical Merchant
-5827 Chaos Necromancer
 4860 Change of Heart
-4507 Man-Eater Bug
 4507 Man-Eater Bug
 4054 Sangan
 5526 Spirit Reaper
@@ -34,7 +31,6 @@
 5323 Exiled Force
 6939 Card Trooper
 6879 Snipe Hunter
-5031 Injection Fairy Lily
 4597 Morphing Jar
 6654 Dandylion
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4803 Brain Control
 5099 Soul Exchange
 5099 Soul Exchange
+4678 Harpie's Feather Duster
+5833 Chaos Sorcerer
+5660 Tribe-Infecting Virus
+4481 Sinister Serpent
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

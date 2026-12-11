@@ -12,14 +12,10 @@
 5649 Skilled Dark Magician
 5869 Magician's Valkyria
 5869 Magician's Valkyria
-5869 Magician's Valkyria
-5248 Kycoo the Ghost Destroyer
 5248 Kycoo the Ghost Destroyer
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7208 Crystal Seer
 4054 Sangan
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -32,16 +28,20 @@
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-4861 Solemn Judgment
-7534 Flamvell Magical
-7534 Flamvell Magical
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
+4861 Solemn Judgment
+7534 Flamvell Magical
+7534 Flamvell Magical
 6603 Treeborn Frog
 5099 Soul Exchange
 5099 Soul Exchange
 7117 Raiza the Storm Monarch
 7516 Caius the Shadow Monarch
+4898 Snatch Steal
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+5945 Sixth Sense
 
 [extra]  # 9 cards
 7734 Stardust Dragon

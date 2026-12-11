@@ -4,14 +4,11 @@
 [main]  # 40 cards
 6882 Barrier Statue of the Abyss
 6882 Barrier Statue of the Abyss
-6882 Barrier Statue of the Abyss
 4930 Mystic Tomato
 4930 Mystic Tomato
 4930 Mystic Tomato
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
-5248 Kycoo the Ghost Destroyer
 5248 Kycoo the Ghost Destroyer
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
@@ -21,7 +18,6 @@
 4054 Sangan
 5526 Spirit Reaper
 6558 Gorz the Emissary of Darkness
-5484 Newdoria
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4844 Pot of Greed
+4911 Painful Choice
+5005 Ring of Destruction
+4678 Harpie's Feather Duster
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

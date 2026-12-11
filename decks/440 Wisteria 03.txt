@@ -4,14 +4,11 @@
 [main]  # 40 cards
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
 7258 Evil Hero Malicious Edge
 7258 Evil Hero Malicious Edge
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
 6390 Cyber Dragon
 6390 Cyber Dragon
-7782 Divine Fowl King Alector
 6558 Gorz the Emissary of Darkness
 6236 Sacred Phoenix of Nephthys
 6237 Hand of Nephthys
@@ -27,7 +24,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 7400 Dimensional Prison
+4844 Pot of Greed
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4901 Delinquent Duo
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

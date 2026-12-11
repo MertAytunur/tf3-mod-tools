@@ -4,14 +4,11 @@
 [main]  # 40 cards
 5888 Hyper Hammerhead
 5888 Hyper Hammerhead
-5888 Hyper Hammerhead
-5361 Kelbek
 5361 Kelbek
 5361 Kelbek
 4608 Penguin Soldier
 4608 Penguin Soldier
 4608 Penguin Soldier
-5511 Gravekeeper's Guard
 5511 Gravekeeper's Guard
 5511 Gravekeeper's Guard
 6254 Golem Sentry
@@ -23,7 +20,6 @@
 6770 Neo-Spacian Grand Mole
 7117 Raiza the Storm Monarch
 5526 Spirit Reaper
-6908 Degenerate Circuit
 6908 Degenerate Circuit
 6908 Degenerate Circuit
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4678 Harpie's Feather Duster
 7400 Dimensional Prison
+4343 Raigeki
+4960 Imperial Order
+4860 Change of Heart
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

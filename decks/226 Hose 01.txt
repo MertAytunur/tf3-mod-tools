@@ -12,8 +12,6 @@
 5813 Soul Tiger
 5702 Battle Footballer
 5702 Battle Footballer
-5702 Battle Footballer
-4080 Giant Soldier of Stone
 4080 Giant Soldier of Stone
 4080 Giant Soldier of Stone
 4008 Mystical Elf
@@ -26,22 +24,24 @@
 6000 Marshmallon
 5837 Heart of the Underdog
 5837 Heart of the Underdog
-5837 Heart of the Underdog
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
-6129 Dark Factory of Mass Production
 4354 Swords of Revealing Light
 6054 Level Limit - Area B
 4938 Messenger of Peace
 4938 Messenger of Peace
 4909 Mystical Space Typhoon
 5134 Gravity Bind
-4953 Backup Soldier
-4953 Backup Soldier
 4887 Mirror Force
 4861 Solemn Judgment
 4844 Pot of Greed
 7400 Dimensional Prison
+4803 Brain Control
+5114 Torrential Tribute
+5400 Bottomless Trap Hole
+4842 Monster Reborn
+4812 Graceful Charity
+5005 Ring of Destruction
+4900 Confiscation
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

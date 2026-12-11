@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
 5004 Vorse Raider
 5004 Vorse Raider
 5004 Vorse Raider
@@ -13,11 +12,6 @@
 6235 Insect Knight
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5643 Sonic Duck
-5643 Sonic Duck
-5643 Sonic Duck
-6412 Mad Lobster
-6412 Mad Lobster
 7684 Tune Warrior
 7684 Tune Warrior
 7684 Tune Warrior
@@ -26,7 +20,6 @@
 7807 Genex Controller
 7535 Guard of Flamvell
 7535 Guard of Flamvell
-5837 Heart of the Underdog
 5837 Heart of the Underdog
 5837 Heart of the Underdog
 4909 Mystical Space Typhoon
@@ -42,6 +35,13 @@
 4844 Pot of Greed
 4861 Solemn Judgment
 4851 Ultimate Offering
+4907 The Forceful Sentry
+4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4343 Raigeki
+7535 Guard of Flamvell
+5762 Archfiend Soldier
+5837 Heart of the Underdog
 
 [extra]  # 15 cards
 7734 Stardust Dragon

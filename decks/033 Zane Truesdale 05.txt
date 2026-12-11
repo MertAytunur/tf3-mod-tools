@@ -14,10 +14,7 @@
 6044 King of the Swamp
 6663 Cyber Phoenix
 6663 Cyber Phoenix
-6663 Cyber Phoenix
 4421 Mechanicalchaser
-4421 Mechanicalchaser
-7413 Cyber Valley
 7413 Cyber Valley
 6939 Card Trooper
 4054 Sangan
@@ -32,7 +29,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4887 Mirror Force
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4678 Harpie's Feather Duster
+5433 Mirage of Nightmare
+4812 Graceful Charity
+4900 Confiscation
+4860 Change of Heart
 
 [extra]  # 11 cards
 6856 Cyber Ogre 2

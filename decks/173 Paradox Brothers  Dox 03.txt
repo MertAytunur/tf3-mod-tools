@@ -4,8 +4,6 @@
 [main]  # 40 cards
 4377 Sanga of the Thunder
 4377 Sanga of the Thunder
-4377 Sanga of the Thunder
-4379 Suijin
 4379 Suijin
 6558 Gorz the Emissary of Darkness
 5409 Kaiser Sea Horse
@@ -22,10 +20,8 @@
 6390 Cyber Dragon
 4054 Sangan
 6759 Mausoleum of the Emperor
-6759 Mausoleum of the Emperor
 5099 Soul Exchange
 5099 Soul Exchange
-5613 Tribute Doll
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
+4900 Confiscation
+4812 Graceful Charity
+4907 The Forceful Sentry
+4898 Snatch Steal
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

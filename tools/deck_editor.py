@@ -46,7 +46,7 @@ def problems(d):
     if len(d['side']) > 15: out.append(f'side deck has {len(d["side"])} cards (max 15)')
     for cid, k in collections.Counter(d['main'] + d['extra'] + d['side']).items():
         lim = BAN.get(cid, 3)
-        if k > lim: out.append(f'{C[cid]}: {k} copies ({"forbidden" if lim == 0 else "limit " + str(lim)})')
+        if 0 < lim < k: out.append(f'{C[cid]}: {k} copies (limit {lim})')   # forbidden cards are not flagged (owner, 2026-12-12)
     for cid in set(d['main'] + d['side']):
         if KIND.get(cid) in EXTRA_KINDS and cid in d['main']: out.append(f'{C[cid]} is a Fusion/Synchro in the main deck')
     for cid in set(d['extra']):

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6816 Super Conductor Tyranno
 6816 Super Conductor Tyranno
-6816 Super Conductor Tyranno
-6777 Ultimate Tyranno
 6777 Ultimate Tyranno
 6796 Sabersaurus
 6796 Sabersaurus
@@ -26,7 +24,6 @@
 7248 Trade-In
 6823 Jurassic World
 6823 Jurassic World
-6819 Big Evolution Pill
 6819 Big Evolution Pill
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -35,13 +32,16 @@
 4803 Brain Control
 5905 Smashing Ground
 6811 Fossil Excavation
-6811 Fossil Excavation
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
 4898 Snatch Steal
 4861 Solemn Judgment
 7400 Dimensional Prison
+5433 Mirage of Nightmare
+4343 Raigeki
+4844 Pot of Greed
+4342 Dark Hole
 
 [extra]  # 0 cards
 

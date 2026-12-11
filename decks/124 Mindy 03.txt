@@ -10,38 +10,38 @@
 6262 Rescue Cat
 6340 Des Wombat
 6340 Des Wombat
-6340 Des Wombat
 5661 Des Koala
 5661 Des Koala
 5661 Des Koala
 6000 Marshmallon
 5526 Spirit Reaper
-5536 Dark Snake Syndrome
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
 6054 Level Limit - Area B
 4354 Swords of Revealing Light
 5120 Nightmare's Steelcage
-4909 Mystical Space Typhoon
 4818 Scapegoat
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 5134 Gravity Bind
-4887 Mirror Force
 5114 Torrential Tribute
 5124 Magic Cylinder
 4956 Ceasefire
 5620 Secret Barrel
 5620 Secret Barrel
+5620 Secret Barrel
+4865 Just Desserts
 4865 Just Desserts
 4865 Just Desserts
 6278 Threatening Roar
 4812 Graceful Charity
 7537 X-Saber Airbellum
-5620 Secret Barrel
-4865 Just Desserts
+4844 Pot of Greed
+4343 Raigeki
+5660 Tribe-Infecting Virus
+4678 Harpie's Feather Duster
 
 [extra]  # 15 cards
 7552 Ally of Justice - Catastor

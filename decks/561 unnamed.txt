@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6602 Doom Dozer
 6602 Doom Dozer
-6602 Doom Dozer
-7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 6599 Chainsaw Insect
@@ -19,7 +17,6 @@
 6117 Howling Insect
 6117 Howling Insect
 6117 Howling Insect
-4507 Man-Eater Bug
 4507 Man-Eater Bug
 6939 Card Trooper
 4891 Heavy Storm
@@ -41,7 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
-4989 Call of the Haunted
+5660 Tribe-Infecting Virus
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

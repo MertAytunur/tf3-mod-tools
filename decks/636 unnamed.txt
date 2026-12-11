@@ -6,11 +6,8 @@
 7421 Dark Armed Dragon
 7351 Phantom of Chaos
 7351 Phantom of Chaos
-7351 Phantom of Chaos
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6001 Doomcaliber Knight
 6001 Doomcaliber Knight
@@ -31,7 +28,6 @@
 7570 Allure of Darkness
 7570 Allure of Darkness
 5432 Book of Moon
-4989 Call of the Haunted
 4667 Crush Card Virus
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+5660 Tribe-Infecting Virus
+4984 Time Seal
+4678 Harpie's Feather Duster
+4812 Graceful Charity
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

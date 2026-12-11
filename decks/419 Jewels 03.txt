@@ -9,7 +9,6 @@
 6237 Hand of Nephthys
 5410 Vampire Lord
 5410 Vampire Lord
-5410 Vampire Lord
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5423 Pyramid Turtle
@@ -17,8 +16,6 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
-7208 Crystal Seer
 6654 Dandylion
 6603 Treeborn Frog
 5526 Spirit Reaper
@@ -26,7 +23,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5162 Creature Swap
 4898 Snatch Steal
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5544 Raigeki Break
 5544 Raigeki Break
+4901 Delinquent Duo
+4900 Confiscation
+4812 Graceful Charity
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

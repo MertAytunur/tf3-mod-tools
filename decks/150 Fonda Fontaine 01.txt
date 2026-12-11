@@ -14,12 +14,6 @@
 4054 Sangan
 6000 Marshmallon
 5526 Spirit Reaper
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
-5151 Rain of Mercy
-5151 Rain of Mercy
-5151 Rain of Mercy
 5743 Soul Taker
 5743 Soul Taker
 5743 Soul Taker
@@ -31,8 +25,6 @@
 4909 Mystical Space Typhoon
 4694 Bad Reaction to Simochi
 4694 Bad Reaction to Simochi
-4694 Bad Reaction to Simochi
-7234 Gift Card
 7234 Gift Card
 7234 Gift Card
 5134 Gravity Bind
@@ -42,6 +34,14 @@
 7349 Dark Bribe
 4887 Mirror Force
 5124 Magic Cylinder
+5400 Bottomless Trap Hole
+4842 Monster Reborn
+4803 Brain Control
+5114 Torrential Tribute
+4342 Dark Hole
+4343 Raigeki
+4885 Last Will
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

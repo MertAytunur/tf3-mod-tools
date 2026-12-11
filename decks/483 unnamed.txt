@@ -11,15 +11,11 @@
 5146 Island Turtle
 5146 Island Turtle
 7436 The Calculator
-7436 The Calculator
 6869 Greed Quasar
-6869 Greed Quasar
-6040 Double Coston
 6040 Double Coston
 6040 Double Coston
 5423 Pyramid Turtle
 5423 Pyramid Turtle
-5902 Ryu Kokki
 6390 Cyber Dragon
 6390 Cyber Dragon
 4054 Sangan
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5833 Chaos Sorcerer
+5835 Black Luster Soldier - Envoy of the Beginning
+4984 Time Seal
+4901 Delinquent Duo
+4860 Change of Heart
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

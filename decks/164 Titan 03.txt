@@ -28,20 +28,20 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
-4803 Brain Control
 5905 Smashing Ground
 5787 Checkmate
 5786 Falling Down
-5786 Falling Down
 5114 Torrential Tribute
 4887 Mirror Force
-5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4580 Witch of the Black Forest
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4901 Delinquent Duo
+4812 Graceful Charity
+4342 Dark Hole
+5945 Sixth Sense
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

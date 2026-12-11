@@ -10,8 +10,6 @@
 7566 Golden Flying Fish
 7336 Abyssal Kingshark
 7336 Abyssal Kingshark
-7336 Abyssal Kingshark
-7663 Oyster Meister
 7663 Oyster Meister
 7663 Oyster Meister
 6120 Unshaven Angler
@@ -30,8 +28,6 @@
 5905 Smashing Ground
 4835 Fissure
 6137 Big Wave Small Wave
-6137 Big Wave Small Wave
-5908 Salvage
 5908 Salvage
 6511 Pot of Avarice
 7768 Fish Depth Charge
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4678 Harpie's Feather Duster
 7400 Dimensional Prison
+4343 Raigeki
+4812 Graceful Charity
+4860 Change of Heart
+4900 Confiscation
 
 [extra]  # 0 cards
 

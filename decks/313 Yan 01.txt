@@ -19,7 +19,6 @@
 7574 Honest
 7050 Nova Summoner
 7050 Nova Summoner
-5719 D.D. Warrior Lady
 6000 Marshmallon
 4054 Sangan
 5982 The Sanctuary in the Sky
@@ -30,18 +29,19 @@
 5537 Terraforming
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 4842 Monster Reborn
-4966 Premature Burial
 4909 Mystical Space Typhoon
 4891 Heavy Storm
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 7400 Dimensional Prison
 5835 Black Luster Soldier - Envoy of the Beginning
 4861 Solemn Judgment
+5005 Ring of Destruction
+4860 Change of Heart
+5833 Chaos Sorcerer
+4885 Last Will
 
 [extra]  # 0 cards
 

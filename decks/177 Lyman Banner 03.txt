@@ -6,13 +6,11 @@
 6645 Golden Homunculus
 6645 Golden Homunculus
 5834 Gren Maju Da Eiza
-5834 Gren Maju Da Eiza
 6332 D.D. Survivor
 6332 D.D. Survivor
 6332 D.D. Survivor
 7837 Chaos-End Master
 7837 Chaos-End Master
-6695 Banisher of the Radiance
 6695 Banisher of the Radiance
 6203 Homunculus the Alchemic Being
 5932 D.D. Assailant
@@ -22,14 +20,12 @@
 4597 Morphing Jar
 5188 Alchemic Kettle - Chaos Distill
 5188 Alchemic Kettle - Chaos Distill
-5188 Alchemic Kettle - Chaos Distill
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
 6161 Gold Sarcophagus
 5906 Dimension Fusion
-7519 D.D.R. - Different Dimension Reincarnation
 4909 Mystical Space Typhoon
 4803 Brain Control
 5905 Smashing Ground
@@ -42,6 +38,10 @@
 4887 Mirror Force
 5400 Bottomless Trap Hole
 4860 Change of Heart
+4844 Pot of Greed
+5660 Tribe-Infecting Virus
+4901 Delinquent Duo
+4907 The Forceful Sentry
 
 [extra]  # 6 cards
 7734 Stardust Dragon

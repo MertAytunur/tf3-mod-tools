@@ -4,8 +4,6 @@
 [main]  # 40 cards
 6602 Doom Dozer
 6602 Doom Dozer
-6602 Doom Dozer
-7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 7569 Aztekipede, the Worm Warrior
 6599 Chainsaw Insect
@@ -15,11 +13,9 @@
 6235 Insect Knight
 6235 Insect Knight
 5873 Neo Bug
-5873 Neo Bug
 6117 Howling Insect
 6117 Howling Insect
 6117 Howling Insect
-4507 Man-Eater Bug
 4507 Man-Eater Bug
 6939 Card Trooper
 4891 Heavy Storm
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4860 Change of Heart
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+4844 Pot of Greed
+4343 Raigeki
 
 [extra]  # 0 cards
 

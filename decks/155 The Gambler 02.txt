@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6255 Abare Ushioni
 6255 Abare Ushioni
-6255 Abare Ushioni
 4373 Jirai Gumo
 4373 Jirai Gumo
 4373 Jirai Gumo
@@ -20,13 +19,8 @@
 5943 Maximum Six
 4022 Time Wizard
 4054 Sangan
-5391 Second Coin Toss
-5391 Second Coin Toss
-5391 Second Coin Toss
 7623 Cup of Ace
 7623 Cup of Ace
-7623 Cup of Ace
-5944 Dangerous Machine Type-6
 5944 Dangerous Machine Type-6
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -35,13 +29,19 @@
 4887 Mirror Force
 5114 Torrential Tribute
 7651 Lucky Chance
-7651 Lucky Chance
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4989 Call of the Haunted
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
+5905 Smashing Ground
+4900 Confiscation
+4860 Change of Heart
+4580 Witch of the Black Forest
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 5197 Fire Princess
 5197 Fire Princess
-5197 Fire Princess
-5204 Cure Mermaid
 5204 Cure Mermaid
 5204 Cure Mermaid
 5975 White Magician Pikeru
@@ -27,7 +25,6 @@
 5607 Poison of the Old Man
 5607 Poison of the Old Man
 5630 Spell Absorption
-5630 Spell Absorption
 5125 Solemn Wishes
 5125 Solemn Wishes
 5125 Solemn Wishes
@@ -35,13 +32,16 @@
 4861 Solemn Judgment
 5005 Ring of Destruction
 7349 Dark Bribe
-7349 Dark Bribe
-5994 Draining Shield
-5994 Draining Shield
-5994 Draining Shield
 4887 Mirror Force
 5124 Magic Cylinder
 4956 Ceasefire
+4803 Brain Control
+4842 Monster Reborn
+5114 Torrential Tribute
+5945 Sixth Sense
+4898 Snatch Steal
+4911 Painful Choice
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

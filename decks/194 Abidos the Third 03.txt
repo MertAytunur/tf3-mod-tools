@@ -10,16 +10,13 @@
 7215 Zombie Master
 7215 Zombie Master
 5902 Ryu Kokki
-5902 Ryu Kokki
 7359 Mezuki
 7359 Mezuki
 5561 Goblin Zombie
 5561 Goblin Zombie
 5956 Soul-Absorbing Bone Tower
-5956 Soul-Absorbing Bone Tower
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie
-7340 Il Blud
 5526 Spirit Reaper
 6062 The Second Sarcophagus
 6061 The Third Sarcophagus
@@ -32,7 +29,6 @@
 5236 Foolish Burial
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 6063 The First Sarcophagus
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5005 Ring of Destruction
 4861 Solemn Judgment
+4907 The Forceful Sentry
+4678 Harpie's Feather Duster
+4898 Snatch Steal
+4900 Confiscation
 
 [extra]  # 12 cards
 7848 Doomkaiser Dragon

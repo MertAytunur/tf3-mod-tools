@@ -13,14 +13,11 @@
 4915 Giant Rat
 5888 Hyper Hammerhead
 5888 Hyper Hammerhead
-5888 Hyper Hammerhead
 5256 Gilasaurus
 5256 Gilasaurus
 7433 Black Veloci
 5887 Dark Driceratops
 5887 Dark Driceratops
-5889 Black Tyranno
-6816 Super Conductor Tyranno
 5323 Exiled Force
 6823 Jurassic World
 6823 Jurassic World
@@ -34,7 +31,6 @@
 4835 Fissure
 5432 Book of Moon
 6811 Fossil Excavation
-6811 Fossil Excavation
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4860 Change of Heart
+4343 Raigeki
+4898 Snatch Steal
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

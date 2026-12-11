@@ -3,12 +3,9 @@
 
 [main]  # 40 cards
 5301 Dark Ruler Ha Des
-5301 Dark Ruler Ha Des
 7516 Caius the Shadow Monarch
 7516 Caius the Shadow Monarch
 7149 Mist Archfiend
-7149 Mist Archfiend
-5586 Giant Orc
 5586 Giant Orc
 5586 Giant Orc
 4930 Mystic Tomato
@@ -21,7 +18,6 @@
 4054 Sangan
 5526 Spirit Reaper
 6558 Gorz the Emissary of Darkness
-3743 Scab Scar Knight
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4907 The Forceful Sentry
+4342 Dark Hole
+4901 Delinquent Duo
+4580 Witch of the Black Forest
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

@@ -4,11 +4,9 @@
 [main]  # 40 cards
 7896 Tiger Dragon
 7896 Tiger Dragon
-7896 Tiger Dragon
 5644 Luster Dragon
 5644 Luster Dragon
 5644 Luster Dragon
-5334 Spear Dragon
 5334 Spear Dragon
 5334 Spear Dragon
 6118 Masked Dragon
@@ -23,25 +21,27 @@
 7094 Exploder Dragon
 4054 Sangan
 6433 Dragon's Mirror
-6433 Dragon's Mirror
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
-5345 Stamping Destruction
-5345 Stamping Destruction
 5217 Lightning Vortex
-5347 Dragon's Rage
 5347 Dragon's Rage
 4887 Mirror Force
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4343 Raigeki
 4861 Solemn Judgment
 7689 Magna Drago
 7689 Magna Drago
+4960 Imperial Order
+5945 Sixth Sense
+4860 Change of Heart
+4911 Painful Choice
 
 [extra]  # 15 cards
 5502 F.G.D.

@@ -9,13 +9,12 @@
 6588 Proto-Cyber Dragon
 7413 Cyber Valley
 7413 Cyber Valley
-7413 Cyber Valley
 4924 Shining Angel
 4924 Shining Angel
 4924 Shining Angel
 7574 Honest
 7574 Honest
-6663 Cyber Phoenix
+7574 Honest
 6663 Cyber Phoenix
 5719 D.D. Warrior Lady
 6939 Card Trooper
@@ -27,12 +26,10 @@
 4837 Polymerization
 6782 Future Fusion
 3755 Battle Fusion
-4663 Megamorph
 5129 Limiter Removal
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 4887 Mirror Force
 5114 Torrential Tribute
@@ -40,8 +37,11 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 4812 Graceful Charity
-7574 Honest
 6783 Overload Fusion
+4900 Confiscation
+4898 Snatch Steal
+4342 Dark Hole
+4860 Change of Heart
 
 [extra]  # 8 cards
 6396 Cyber Twin Dragon

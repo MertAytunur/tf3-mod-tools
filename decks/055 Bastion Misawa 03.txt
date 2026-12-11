@@ -18,11 +18,8 @@
 7531 Shaman of Mist Valley
 7531 Shaman of Mist Valley
 5255 Garuda the Wind Spirit
-5255 Garuda the Wind Spirit
 7117 Raiza the Storm Monarch
 7782 Divine Fowl King Alector
-7782 Divine Fowl King Alector
-7612 Simorgh, Bird of Ancestry
 6207 Harpies' Hunting Ground
 6207 Harpies' Hunting Ground
 4891 Heavy Storm
@@ -34,7 +31,6 @@
 5432 Book of Moon
 6709 Icarus Attack
 6709 Icarus Attack
-6709 Icarus Attack
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4907 The Forceful Sentry
+4911 Painful Choice
+5005 Ring of Destruction
+4900 Confiscation
 
 [extra]  # 9 cards
 7734 Stardust Dragon

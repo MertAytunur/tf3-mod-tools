@@ -9,13 +9,10 @@
 5335 Spirit Ryu
 5644 Luster Dragon
 5644 Luster Dragon
-5644 Luster Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 5349 Luster Dragon #2
-5349 Luster Dragon #2
-7094 Exploder Dragon
 7094 Exploder Dragon
 5323 Exiled Force
 5719 D.D. Warrior Lady
@@ -24,8 +21,6 @@
 4837 Polymerization
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5345 Stamping Destruction
-5345 Stamping Destruction
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -38,10 +33,15 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
+4678 Harpie's Feather Duster
+4343 Raigeki
+4898 Snatch Steal
+5433 Mirage of Nightmare
 
 [extra]  # 3 cards
 5319 Ryu Senshi

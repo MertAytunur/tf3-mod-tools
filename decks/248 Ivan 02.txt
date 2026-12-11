@@ -13,17 +13,13 @@
 5255 Garuda the Wind Spirit
 5832 Silpheed
 5832 Silpheed
-5832 Silpheed
 5253 Aqua Spirit
 5253 Aqua Spirit
 5253 Aqua Spirit
 5201 Dancing Fairy
 5201 Dancing Fairy
-5201 Dancing Fairy
-5024 Fairy King Truesdale
 7117 Raiza the Storm Monarch
 5200 Spirit of the Breeze
-5213 Mage Power
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 7400 Dimensional Prison
 5005 Ring of Destruction
+4860 Change of Heart
+4481 Sinister Serpent
+4901 Delinquent Duo
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

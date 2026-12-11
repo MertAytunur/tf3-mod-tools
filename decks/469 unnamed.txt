@@ -4,14 +4,10 @@
 [main]  # 40 cards
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
-5004 Vorse Raider
 5004 Vorse Raider
 5004 Vorse Raider
 4538 Gemini Elf
 4538 Gemini Elf
-4538 Gemini Elf
-4421 Mechanicalchaser
 4421 Mechanicalchaser
 4421 Mechanicalchaser
 4028 Summoned Skull
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5799 Sakuretsu Armor
 4898 Snatch Steal
+4900 Confiscation
+5660 Tribe-Infecting Virus
+4885 Last Will
+4960 Imperial Order
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

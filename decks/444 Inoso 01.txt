@@ -8,10 +8,8 @@
 6321 Hieracosphinx
 6254 Golem Sentry
 6254 Golem Sentry
-6254 Golem Sentry
 6330 Guardian Statue
 6330 Guardian Statue
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 4754 Stone Statue of the Aztecs
@@ -19,7 +17,6 @@
 5831 Gigantes
 5831 Gigantes
 6324 Megarock Dragon
-7558 Earth Giant Gaia Plate
 7558 Earth Giant Gaia Plate
 6770 Neo-Spacian Grand Mole
 4597 Morphing Jar
@@ -41,7 +38,10 @@
 7400 Dimensional Prison
 4844 Pot of Greed
 5124 Magic Cylinder
-6362 Rock Bombardment
+4343 Raigeki
+4898 Snatch Steal
+4860 Change of Heart
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

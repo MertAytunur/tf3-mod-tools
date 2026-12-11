@@ -3,17 +3,13 @@
 
 [main]  # 40 cards
 5222 Dark Necrofear
-5222 Dark Necrofear
-5094 The Masked Beast
 5762 Archfiend Soldier
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5491 Gilgarth
 5491 Gilgarth
 5491 Gilgarth
 5309 Opticlops
 5309 Opticlops
-5586 Giant Orc
 5586 Giant Orc
 5586 Giant Orc
 5484 Newdoria
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4988 Dust Tornado
 4860 Change of Heart
+5660 Tribe-Infecting Virus
+4898 Snatch Steal
+4343 Raigeki
+5005 Ring of Destruction
 
 [extra]  # 0 cards
 

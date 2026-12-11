@@ -18,7 +18,6 @@
 6974 Kahkki, Guerilla of Dark World
 6975 Gren, Tactician of Dark World
 5044 Rigorous Reaver
-5044 Rigorous Reaver
 4054 Sangan
 4597 Morphing Jar
 7002 Dark World Dealings
@@ -27,21 +26,22 @@
 6512 Dark World Lightning
 6512 Dark World Lightning
 5352 Dragged Down into the Grave
-5352 Dragged Down into the Grave
 4821 Card Destruction
 5123 Card of Safe Return
 5123 Card of Safe Return
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
-6284 Deck Devastation Virus
-6284 Deck Devastation Virus
 4861 Solemn Judgment
-4989 Call of the Haunted
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4343 Raigeki
+4844 Pot of Greed
+4481 Sinister Serpent
+5945 Sixth Sense
 
 [extra]  # 0 cards
 

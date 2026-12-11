@@ -28,20 +28,20 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5217 Lightning Vortex
-5162 Creature Swap
-4803 Brain Control
 5905 Smashing Ground
 6722 Hysteric Party
 6722 Hysteric Party
 6722 Hysteric Party
 5914 Compulsory Evacuation Device
-5914 Compulsory Evacuation Device
 4887 Mirror Force
 5114 Torrential Tribute
 7400 Dimensional Prison
 4812 Graceful Charity
+5433 Mirage of Nightmare
+4885 Last Will
+4580 Witch of the Black Forest
+4481 Sinister Serpent
 
 [extra]  # 0 cards
 

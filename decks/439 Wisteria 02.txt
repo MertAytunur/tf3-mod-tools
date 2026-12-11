@@ -6,12 +6,10 @@
 5023 Airknight Parshath
 7046 Neo-Parshath, the Sky Paladin
 5964 Blowback Dragon
-5964 Blowback Dragon
 7516 Caius the Shadow Monarch
 6114 Mobius the Frost Monarch
 5965 Zaborg the Thunder Monarch
 7117 Raiza the Storm Monarch
-5880 Dark Magician of Chaos
 6236 Sacred Phoenix of Nephthys
 6237 Hand of Nephthys
 6558 Gorz the Emissary of Darkness
@@ -25,7 +23,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 5099 Soul Exchange
@@ -37,11 +34,14 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 4898 Snatch Steal
+4343 Raigeki
+5835 Black Luster Soldier - Envoy of the Beginning
+4678 Harpie's Feather Duster
+4844 Pot of Greed
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

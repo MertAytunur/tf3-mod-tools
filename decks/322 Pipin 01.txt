@@ -10,16 +10,13 @@
 6329 Master Monk
 5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
-5961 Legendary Jujitsu Master
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-5831 Gigantes
 5831 Gigantes
 6390 Cyber Dragon
 6390 Cyber Dragon
 5323 Exiled Force
-5719 D.D. Warrior Lady
 4054 Sangan
 5526 Spirit Reaper
 6352 Legendary Black Belt
@@ -28,7 +25,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
+4860 Change of Heart
+4342 Dark Hole
+5433 Mirage of Nightmare
+4580 Witch of the Black Forest
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

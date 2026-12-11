@@ -23,7 +23,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4910 Giant Trunade
 6782 Future Fusion
 6398 Power Bond
@@ -35,13 +34,14 @@
 4887 Mirror Force
 5124 Magic Cylinder
 5400 Bottomless Trap Hole
-5400 Bottomless Trap Hole
 4861 Solemn Judgment
-4861 Solemn Judgment
-7400 Dimensional Prison
 7400 Dimensional Prison
 4343 Raigeki
 6783 Overload Fusion
+5005 Ring of Destruction
+4812 Graceful Charity
+4900 Confiscation
+4678 Harpie's Feather Duster
 
 [extra]  # 13 cards
 6835 Super Vehicroid - Stealth Union

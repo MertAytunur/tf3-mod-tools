@@ -15,16 +15,12 @@
 4915 Giant Rat
 4915 Giant Rat
 6254 Golem Sentry
-6254 Golem Sentry
 4922 Nimble Momonga
 4922 Nimble Momonga
 4922 Nimble Momonga
-6380 Green Baboon, Defender of the Forest
-5823 Berserk Gorilla
 5823 Berserk Gorilla
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4898 Snatch Steal
+4907 The Forceful Sentry
+4343 Raigeki
+4844 Pot of Greed
+4860 Change of Heart
 
 [extra]  # 0 cards
 

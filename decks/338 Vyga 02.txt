@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5759 Gagagigo
 5759 Gagagigo
-5759 Gagagigo
 5871 Giga Gagagigo
 5316 Freed the Matchless General
 5316 Freed the Matchless General
@@ -13,14 +12,12 @@
 5323 Exiled Force
 5318 Marauding Captain
 5318 Marauding Captain
-5318 Marauding Captain
 5719 D.D. Warrior Lady
 5932 D.D. Assailant
 5932 D.D. Assailant
 5932 D.D. Assailant
 7431 Field-Commander Rahz
 7431 Field-Commander Rahz
-5426 Don Zaloog
 5426 Don Zaloog
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -31,7 +28,6 @@
 4803 Brain Control
 5328 Reinforcement of the Army
 5328 Reinforcement of the Army
-5330 The Warrior Returning Alive
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7684 Tune Warrior
 7684 Tune Warrior
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4812 Graceful Charity
+5005 Ring of Destruction
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

@@ -7,11 +7,8 @@
 6613 Demise, King of Armageddon
 6602 Doom Dozer
 6602 Doom Dozer
-6602 Doom Dozer
 6235 Insect Knight
 6235 Insect Knight
-6235 Insect Knight
-5873 Neo Bug
 5873 Neo Bug
 5873 Neo Bug
 5900 Manju of the Ten Thousand Hands
@@ -22,7 +19,6 @@
 4929 Sonic Bird
 4929 Sonic Bird
 4054 Sangan
-6558 Gorz the Emissary of Darkness
 6996 Advanced Ritual Art
 6617 End of the World
 6617 End of the World
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 5833 Chaos Sorcerer
 4861 Solemn Judgment
+4343 Raigeki
+4860 Change of Heart
+4901 Delinquent Duo
+5835 Black Luster Soldier - Envoy of the Beginning
 
 [extra]  # 0 cards
 

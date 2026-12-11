@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5059 Gearfried the Iron Knight
 5059 Gearfried the Iron Knight
-5059 Gearfried the Iron Knight
 5503 Queen's Knight
 5503 Queen's Knight
 5503 Queen's Knight
@@ -13,7 +12,6 @@
 5558 King's Knight
 5559 Jack's Knight
 5559 Jack's Knight
-5318 Marauding Captain
 5318 Marauding Captain
 5318 Marauding Captain
 5323 Exiled Force
@@ -22,7 +20,6 @@
 5328 Reinforcement of the Army
 5110 Lightning Blade
 5110 Lightning Blade
-6458 Divine Sword - Phoenix Blade
 6458 Divine Sword - Phoenix Blade
 5213 Mage Power
 5213 Mage Power
@@ -39,9 +36,12 @@
 4866 Royal Decree
 5137 Hayabusa Knight
 5137 Hayabusa Knight
-5137 Hayabusa Knight
 5898 Mataza the Zapper
 5898 Mataza the Zapper
+4844 Pot of Greed
+5660 Tribe-Infecting Virus
+4812 Graceful Charity
+4580 Witch of the Black Forest
 
 [extra]  # 3 cards
 6454 Alkana Knight Joker

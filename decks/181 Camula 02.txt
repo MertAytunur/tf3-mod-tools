@@ -8,7 +8,6 @@
 5410 Vampire Lord
 5410 Vampire Lord
 6287 Vampire's Curse
-6287 Vampire's Curse
 5958 Vampire Lady
 5958 Vampire Lady
 5423 Pyramid Turtle
@@ -24,8 +23,6 @@
 5526 Spirit Reaper
 5430 Book of Life
 5430 Book of Life
-5430 Book of Life
-5435 Call of the Mummy
 5435 Call of the Mummy
 5162 Creature Swap
 4580 Witch of the Black Forest
@@ -34,7 +31,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
 4861 Solemn Judgment
+5945 Sixth Sense
+4860 Change of Heart
+4678 Harpie's Feather Duster
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

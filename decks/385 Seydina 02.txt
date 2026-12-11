@@ -10,10 +10,7 @@
 6177 The Creator Incarnate
 7246 Herald of Creation
 7246 Herald of Creation
-7246 Herald of Creation
 5409 Kaiser Sea Horse
-5409 Kaiser Sea Horse
-5883 Sacred Crane
 5883 Sacred Crane
 7574 Honest
 7574 Honest
@@ -22,7 +19,6 @@
 6390 Cyber Dragon
 5719 D.D. Warrior Lady
 5965 Zaborg the Thunder Monarch
-5824 Freed the Brave Wanderer
 7248 Trade-In
 7248 Trade-In
 7248 Trade-In
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4900 Confiscation
+5945 Sixth Sense
+4860 Change of Heart
+4481 Sinister Serpent
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

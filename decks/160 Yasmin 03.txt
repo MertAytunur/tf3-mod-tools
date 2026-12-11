@@ -27,7 +27,6 @@
 5540 Royal Tribute
 4909 Mystical Space Typhoon
 5432 Book of Moon
-5432 Book of Moon
 5905 Smashing Ground
 4803 Brain Control
 5355 Shrink
@@ -38,10 +37,11 @@
 5548 Rite of Spirit
 5548 Rite of Spirit
 4861 Solemn Judgment
-4861 Solemn Judgment
 7400 Dimensional Prison
-7400 Dimensional Prison
-5400 Bottomless Trap Hole
+4898 Snatch Steal
+5005 Ring of Destruction
+4342 Dark Hole
+4911 Painful Choice
 
 [extra]  # 0 cards
 

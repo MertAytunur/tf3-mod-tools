@@ -204,7 +204,7 @@ function problems() {
   if (deck.main.length < 40 || deck.main.length > 80) out.push(`Main deck has ${deck.main.length} cards (needs 40–80)`);
   if (deck.side.length > 15) out.push(`Side deck has ${deck.side.length} cards (max 15)`);
   const cnt = {}; for (const s of ['main','extra','side']) for (const id of deck[s]) cnt[id] = (cnt[id]||0) + 1;
-  for (const id in cnt) { const c = BY[id]; if (cnt[id] > c.lim) out.push(`${c.name}: ${cnt[id]} copies (${c.lim===0?'forbidden':'limit '+c.lim})`); }
+  for (const id in cnt) { const c = BY[id]; if (c.lim > 0 && cnt[id] > c.lim) out.push(`${c.name}: ${cnt[id]} copies (limit ${c.lim})`); }   // forbidden cards: no warning (owner, 2026-12-12)
   for (const id of new Set(deck.main)) if (EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is a Fusion/Synchro in the main deck`);
   for (const id of new Set(deck.extra)) if (!EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is not a Fusion/Synchro but is in the extra deck`);
   return out;
@@ -219,7 +219,7 @@ function renderDeck() {
   $('title').textContent = `${String(cur).padStart(3,'0')} · ${d.name}`;
   const p = problems();
   $('problems').className = p.length ? '' : 'ok';
-  $('problems').innerHTML = p.length ? p.map(x => `<div>⚠ ${esc(x)}</div>`).join('') : '✓ Legal under the in-game Forbidden/Limited list';
+  $('problems').innerHTML = p.length ? p.map(x => `<div>⚠ ${esc(x)}</div>`).join('') : '✓ Within the in-game limits (forbidden cards are not flagged)';
   $('unsaved').textContent = dirty() ? '● unsaved' : '';
   for (const b of ['btnOrig','btnImport','btnExport']) $(b).disabled = false;
   $('btnSave').disabled = $('btnUndo').disabled = !dirty();
@@ -227,10 +227,10 @@ function renderDeck() {
     const g = group(deck[s]);
     return `<div class="sec"><h2>${label} <span class="cnt">${deck[s].length}</span><span class="br">${s==='extra'?'':breakdown(deck[s])}</span>
       <button data-sort="${s}" title="Sort: monsters by level, then spells, then traps">Sort</button><button data-clear="${s}">Clear</button></h2>` +
-      (gallery ? (g.length ? '<div class="grid">' + g.map(([id,n]) => { const c = BY[id]; const over = total(id) > c.lim;
+      (gallery ? (g.length ? '<div class="grid">' + g.map(([id,n]) => { const c = BY[id]; const over = c.lim > 0 && total(id) > c.lim;
         return `<div class="tile ${kcls(c)}${over?' over':''}" data-pv="${id}"><img loading="lazy" src="/art/${id}.png"><span class="tq">×${n}</span><span class="tl">${c.lim<3?limBadge(c):''}</span>
           <span class="tb"><button data-a="dec" data-s="${s}" data-id="${id}">−</button><button data-a="inc" data-s="${s}" data-id="${id}">+</button>${EXTRA.has(c.kind)?'':`<button data-a="mv" data-s="${s}" data-id="${id}">${s==='side'?'↑':'↓'}</button>`}</span></div>`; }).join('') + '</div>' : '<div class="empty">Empty</div>') :
-      g.map(([id,n]) => { const c = BY[id]; const over = total(id) > c.lim;
+      g.map(([id,n]) => { const c = BY[id]; const over = c.lim > 0 && total(id) > c.lim;
         return `<div class="row"><span class="q${over?' over':''}">×${n}</span><img class="art ${kcls(c)}" loading="lazy" src="/art/${id}.png" data-pv="${id}">
           <div class="nm2"><div class="nm2${over?' over':''}">${esc(c.name)}</div><div class="sub">${subline(c)}</div></div>
           <span class="stat">${stat(c)}</span>${limBadge(c)}
@@ -245,7 +245,7 @@ function add(id, sec) {
   if (!sec) sec = EXTRA.has(c.kind) ? 'extra' : 'main';
   if (total(id) >= 3) return toast(`Already 3 copies of ${c.name}`);
   deck[sec].push(id);
-  if (total(id) > c.lim) toast(`${c.name} is ${c.lim===0?'FORBIDDEN':'limited to '+c.lim} in-game`);
+  if (c.lim > 0 && total(id) > c.lim) toast(`${c.name} is limited to ${c.lim} in-game`);
   renderDeck(); renderCards(true);
 }
 function removeOne(id, sec) { const i = deck[sec].lastIndexOf(id); if (i >= 0) deck[sec].splice(i, 1); }

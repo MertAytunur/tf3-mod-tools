@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6427 Tyranno Infinity
 6427 Tyranno Infinity
-6427 Tyranno Infinity
 6796 Sabersaurus
 6796 Sabersaurus
 6796 Sabersaurus
@@ -12,10 +11,7 @@
 6479 Hydrogeddon
 6479 Hydrogeddon
 7433 Black Veloci
-7433 Black Veloci
 5888 Hyper Hammerhead
-5888 Hyper Hammerhead
-5256 Gilasaurus
 5256 Gilasaurus
 5256 Gilasaurus
 6961 Frostosaurus
@@ -35,13 +31,17 @@
 6078 Return from the Different Dimension
 6682 Macro Cosmos
 6682 Macro Cosmos
-6818 Survival Instinct
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 7400 Dimensional Prison
 7400 Dimensional Prison
+5945 Sixth Sense
+4678 Harpie's Feather Duster
+4960 Imperial Order
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

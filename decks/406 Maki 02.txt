@@ -3,20 +3,16 @@
 
 [main]  # 40 cards
 5222 Dark Necrofear
-5222 Dark Necrofear
 6558 Gorz the Emissary of Darkness
 7421 Dark Armed Dragon
-5301 Dark Ruler Ha Des
 5301 Dark Ruler Ha Des
 5301 Dark Ruler Ha Des
 7516 Caius the Shadow Monarch
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
 5762 Archfiend Soldier
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5484 Newdoria
 5484 Newdoria
 5484 Newdoria
 4921 Giant Germ
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4860 Change of Heart
+4343 Raigeki
+4844 Pot of Greed
+4812 Graceful Charity
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

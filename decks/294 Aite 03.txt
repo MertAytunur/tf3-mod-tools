@@ -10,19 +10,15 @@
 6418 Goblin Elite Attack Force
 5586 Giant Orc
 5586 Giant Orc
-5586 Giant Orc
 5478 Toon Goblin Attack Force
 5478 Toon Goblin Attack Force
 5714 Blindly Loyal Goblin
 5714 Blindly Loyal Goblin
 6599 Chainsaw Insect
-6599 Chainsaw Insect
-5823 Berserk Gorilla
 5823 Berserk Gorilla
 4054 Sangan
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4988 Dust Tornado
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+4984 Time Seal
 
 [extra]  # 0 cards
 

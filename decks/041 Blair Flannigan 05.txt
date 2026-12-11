@@ -13,7 +13,6 @@
 5650 Apprentice Magician
 5650 Apprentice Magician
 5651 Old Vindictive Magician
-5651 Old Vindictive Magician
 7208 Crystal Seer
 4924 Shining Angel
 4924 Shining Angel
@@ -23,8 +22,6 @@
 5719 D.D. Warrior Lady
 6000 Marshmallon
 5178 Cupid Kiss
-5178 Cupid Kiss
-6133 Level Up!
 6133 Level Up!
 5162 Creature Swap
 5655 Breaker the Magical Warrior
@@ -32,7 +29,6 @@
 4842 Monster Reborn
 4966 Premature Burial
 4803 Brain Control
-5180 Happy Marriage
 4887 Mirror Force
 5114 Torrential Tribute
 5179 Defense Maiden
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 7534 Flamvell Magical
 7534 Flamvell Magical
+4898 Snatch Steal
+5433 Mirage of Nightmare
+5660 Tribe-Infecting Virus
+4860 Change of Heart
 
 [extra]  # 9 cards
 7734 Stardust Dragon

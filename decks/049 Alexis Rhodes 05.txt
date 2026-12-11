@@ -14,19 +14,11 @@
 4530 Star Boy
 7017 Blizzard Dragon
 7017 Blizzard Dragon
-7017 Blizzard Dragon
 4926 Mother Grizzly
 4926 Mother Grizzly
 4926 Mother Grizzly
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
-7627 Wetlands
-7627 Wetlands
-7627 Wetlands
-5537 Terraforming
-5537 Terraforming
-5908 Salvage
 5908 Salvage
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -42,6 +34,14 @@
 4343 Raigeki
 4861 Solemn Judgment
 4861 Solemn Judgment
+4901 Delinquent Duo
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4342 Dark Hole
+5908 Salvage
+5908 Salvage
+4608 Penguin Soldier
+7017 Blizzard Dragon
 
 [extra]  # 12 cards
 7548 Brionac, Dragon of the Ice Barrier

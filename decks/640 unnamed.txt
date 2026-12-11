@@ -26,8 +26,6 @@
 5236 Foolish Burial
 5236 Foolish Burial
 5430 Book of Life
-5430 Book of Life
-7570 Allure of Darkness
 7570 Allure of Darkness
 6941 Burial from a Different Dimension
 4842 Monster Reborn
@@ -37,11 +35,13 @@
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
-4861 Solemn Judgment
-5400 Bottomless Trap Hole
 4812 Graceful Charity
 4667 Crush Card Virus
 7400 Dimensional Prison
+4900 Confiscation
+4885 Last Will
+5005 Ring of Destruction
+4342 Dark Hole
 
 [extra]  # 0 cards
 

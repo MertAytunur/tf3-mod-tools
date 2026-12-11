@@ -20,28 +20,28 @@
 6974 Kahkki, Guerilla of Dark World
 6975 Gren, Tactician of Dark World
 4054 Sangan
-4597 Morphing Jar
 7002 Dark World Dealings
 7002 Dark World Dealings
 7002 Dark World Dealings
 6512 Dark World Lightning
 6512 Dark World Lightning
-5352 Dragged Down into the Grave
 5352 Dragged Down into the Grave
 4821 Card Destruction
 6515 Gateway to Dark World
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5114 Torrential Tribute
 4887 Mirror Force
 4861 Solemn Judgment
 4860 Change of Heart
-5400 Bottomless Trap Hole
 7400 Dimensional Prison
 6516 The Forces of Darkness
+4580 Witch of the Black Forest
+4885 Last Will
+5660 Tribe-Infecting Virus
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

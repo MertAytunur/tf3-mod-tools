@@ -20,7 +20,6 @@
 7077 Crystal Beast Cobalt Eagle
 7073 Crystal Beacon
 7073 Crystal Beacon
-7073 Crystal Beacon
 7124 Crystal Promise
 7124 Crystal Promise
 7124 Crystal Promise
@@ -35,13 +34,14 @@
 4860 Change of Heart
 7122 Crystal Blessing
 7122 Crystal Blessing
-4909 Mystical Space Typhoon
-4842 Monster Reborn
-4966 Premature Burial
-4887 Mirror Force
 5114 Torrential Tribute
 7130 Crystal Raigeki
 7130 Crystal Raigeki
+4342 Dark Hole
+4678 Harpie's Feather Duster
+4898 Snatch Steal
+4907 The Forceful Sentry
+4911 Painful Choice
 
 [extra]  # 0 cards
 

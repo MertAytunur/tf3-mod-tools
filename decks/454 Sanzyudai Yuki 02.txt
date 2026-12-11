@@ -7,11 +7,9 @@
 4930 Mystic Tomato
 7351 Phantom of Chaos
 7351 Phantom of Chaos
-7351 Phantom of Chaos
 5827 Chaos Necromancer
 5827 Chaos Necromancer
 4580 Witch of the Black Forest
-5663 Magical Merchant
 5663 Magical Merchant
 5663 Magical Merchant
 6001 Doomcaliber Knight
@@ -25,13 +23,11 @@
 7421 Dark Armed Dragon
 6558 Gorz the Emissary of Darkness
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
 6939 Card Trooper
 4054 Sangan
 5526 Spirit Reaper
 6879 Snipe Hunter
 5719 D.D. Warrior Lady
-5651 Old Vindictive Magician
 5651 Old Vindictive Magician
 7423 Armageddon Knight
 7423 Armageddon Knight
@@ -42,6 +38,10 @@
 4842 Monster Reborn
 4966 Premature Burial
 4803 Brain Control
+4900 Confiscation
+4860 Change of Heart
+5660 Tribe-Infecting Virus
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

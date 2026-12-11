@@ -10,19 +10,12 @@
 4921 Giant Germ
 4921 Giant Germ
 7384 Phantom Skyblaster
-7384 Phantom Skyblaster
 4930 Mystic Tomato
 4930 Mystic Tomato
 4930 Mystic Tomato
 4054 Sangan
 5526 Spirit Reaper
-7399 Burden of the Mighty
-7399 Burden of the Mighty
-7399 Burden of the Mighty
 5225 The Dark Door
-5225 The Dark Door
-7001 Card Trader
-7001 Card Trader
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 3720 Fallen Paradise
@@ -38,10 +31,17 @@
 5234 Embodiment of Apophis
 5234 Embodiment of Apophis
 5686 Metal Reflect Slime
-5686 Metal Reflect Slime
 5298 Nightmare Wheel
 4887 Mirror Force
 5114 Torrential Tribute
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4861 Solemn Judgment
+4678 Harpie's Feather Duster
+4984 Time Seal
+4900 Confiscation
+5660 Tribe-Infecting Virus
 
 [extra]  # 1 cards
 7342 Armityle the Chaos Phantom

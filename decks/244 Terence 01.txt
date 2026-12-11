@@ -4,7 +4,6 @@
 [main]  # 40 cards
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-6960 Gene-Warped Warwolf
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
@@ -14,7 +13,6 @@
 7365 Gladiator Beast Andal
 7365 Gladiator Beast Andal
 7365 Gladiator Beast Andal
-5704 Nin-Ken Dog
 5704 Nin-Ken Dog
 6996 Advanced Ritual Art
 4909 Mystical Space Typhoon
@@ -26,7 +24,6 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4844 Pot of Greed
-6613 Demise, King of Armageddon
 6613 Demise, King of Armageddon
 6613 Demise, King of Armageddon
 5900 Manju of the Ten Thousand Hands
@@ -41,7 +38,10 @@
 5784 Contract with the Abyss
 5784 Contract with the Abyss
 4663 Megamorph
-5784 Contract with the Abyss
+5833 Chaos Sorcerer
+5005 Ring of Destruction
+4481 Sinister Serpent
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

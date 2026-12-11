@@ -10,16 +10,12 @@
 6001 Doomcaliber Knight
 6881 Vanity's Fiend
 6881 Vanity's Fiend
-6881 Vanity's Fiend
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
 6960 Gene-Warped Warwolf
-5823 Berserk Gorilla
 5823 Berserk Gorilla
 5823 Berserk Gorilla
 6200 Fusilier Dragon, the Dual-Mode Beast
-6200 Fusilier Dragon, the Dual-Mode Beast
-7405 Fossil Dyna Pachycephalo
 4909 Mystical Space Typhoon
 4803 Brain Control
 5905 Smashing Ground
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 4898 Snatch Steal
 5544 Raigeki Break
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+4911 Painful Choice
 
 [extra]  # 0 cards
 

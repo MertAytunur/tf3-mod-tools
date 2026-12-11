@@ -7,8 +7,6 @@
 6558 Gorz the Emissary of Darkness
 4742 Blast Sphere
 4742 Blast Sphere
-4742 Blast Sphere
-4762 Reflect Bounder
 4762 Reflect Bounder
 4762 Reflect Bounder
 5284 Amazoness Swords Woman
@@ -29,19 +27,21 @@
 5432 Book of Moon
 5935 Zoma the Spirit
 5935 Zoma the Spirit
-5935 Zoma the Spirit
-6448 Dimension Wall
-6448 Dimension Wall
-6448 Dimension Wall
 5124 Magic Cylinder
 4956 Ceasefire
 4887 Mirror Force
 5114 Torrential Tribute
-5232 Judgment of Anubis
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
 4812 Graceful Charity
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5835 Black Luster Soldier - Envoy of the Beginning
+4900 Confiscation
+4844 Pot of Greed
+4678 Harpie's Feather Duster
 
 [extra]  # 0 cards
 

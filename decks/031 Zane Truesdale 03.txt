@@ -2,10 +2,8 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-4758 Jinzo
 6390 Cyber Dragon
 6390 Cyber Dragon
-7574 Honest
 7574 Honest
 6588 Proto-Cyber Dragon
 6588 Proto-Cyber Dragon
@@ -13,15 +11,14 @@
 4054 Sangan
 6256 The Light - Hex-Sealed Fusion
 6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
 6939 Card Trooper
-7413 Cyber Valley
 7413 Cyber Valley
 7413 Cyber Valley
 4803 Brain Control
 6782 Future Fusion
 4891 Heavy Storm
 5129 Limiter Removal
-5498 Machine Duplication
 4842 Monster Reborn
 4909 Mystical Space Typhoon
 6783 Overload Fusion
@@ -38,10 +35,13 @@
 5114 Torrential Tribute
 5906 Dimension Fusion
 6511 Pot of Avarice
-6256 The Light - Hex-Sealed Fusion
 7840 Ally of Justice - Cyclone Creator
 7840 Ally of Justice - Cyclone Creator
 7840 Ally of Justice - Cyclone Creator
+4678 Harpie's Feather Duster
+4911 Painful Choice
+5835 Black Luster Soldier - Envoy of the Beginning
+4580 Witch of the Black Forest
 
 [extra]  # 15 cards
 6734 Chimeratech Overdragon

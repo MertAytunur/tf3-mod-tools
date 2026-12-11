@@ -9,6 +9,7 @@
 6054 Level Limit - Area B
 4938 Messenger of Peace
 4938 Messenger of Peace
+4938 Messenger of Peace
 4909 Mystical Space Typhoon
 4842 Monster Reborn
 5905 Smashing Ground
@@ -19,29 +20,28 @@
 7400 Dimensional Prison
 4844 Pot of Greed
 4861 Solemn Judgment
-4861 Solemn Judgment
-4938 Messenger of Peace
 6904 Chain Strike
 5661 Des Koala
 5661 Des Koala
 5661 Des Koala
-6448 Dimension Wall
-6448 Dimension Wall
-6448 Dimension Wall
 4921 Giant Germ
 4921 Giant Germ
 4921 Giant Germ
 6558 Gorz the Emissary of Darkness
-5536 Dark Snake Syndrome
-5536 Dark Snake Syndrome
-5536 Dark Snake Syndrome
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
 5531 Dark Room of Nightmare
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
 5614 Wave-Motion Cannon
-5126 Burning Land
+4812 Graceful Charity
+4580 Witch of the Black Forest
+4901 Delinquent Duo
+5005 Ring of Destruction
+5400 Bottomless Trap Hole
+4803 Brain Control
+5400 Bottomless Trap Hole
+5114 Torrential Tribute
 
 [extra]  # 0 cards
 

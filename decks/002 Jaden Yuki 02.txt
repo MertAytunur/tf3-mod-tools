@@ -2,9 +2,6 @@
 # Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
 
 [main]  # 40 cards
-7171 Rainbow Dragon
-7409 Yubel
-7409 Yubel
 6653 Elemental Hero Neos
 6653 Elemental Hero Neos
 7195 Elemental Hero Neos Alius
@@ -13,13 +10,6 @@
 7491 Elemental Hero Prisma
 7491 Elemental Hero Prisma
 7574 Honest
-7423 Armageddon Knight
-7423 Armageddon Knight
-7423 Armageddon Knight
-7351 Phantom of Chaos
-7351 Phantom of Chaos
-7351 Phantom of Chaos
-4597 Morphing Jar
 6673 R - Righteous Justice
 6673 R - Righteous Justice
 6672 E - Emergency Call
@@ -38,14 +28,24 @@
 4887 Mirror Force
 5799 Sakuretsu Armor
 5799 Sakuretsu Armor
-7636 Limit Reverse
-7636 Limit Reverse
-6432 Miracle Fusion
 4898 Snatch Steal
+7574 Honest
+7574 Honest
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+4901 Delinquent Duo
+4343 Raigeki
+4844 Pot of Greed
+6770 Neo-Spacian Grand Mole
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5217 Lightning Vortex
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
 
 [extra]  # 3 cards
-7443 Rainbow Neos
-7443 Rainbow Neos
-7443 Rainbow Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
 
 [side]  # 0 cards

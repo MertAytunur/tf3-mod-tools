@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5834 Gren Maju Da Eiza
 5834 Gren Maju Da Eiza
-5834 Gren Maju Da Eiza
 6075 Necroface
 6075 Necroface
 6695 Banisher of the Radiance
@@ -23,9 +22,6 @@
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 5850 Soul Absorption
-5850 Soul Absorption
-5841 Chaos End
-5842 Chaos Greed
 6161 Gold Sarcophagus
 4821 Card Destruction
 6054 Level Limit - Area B
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 4887 Mirror Force
+4342 Dark Hole
+4984 Time Seal
+5005 Ring of Destruction
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

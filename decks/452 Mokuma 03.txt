@@ -16,10 +16,7 @@
 6503 Brron, Mad King of Dark World
 6503 Brron, Mad King of Dark World
 6418 Goblin Elite Attack Force
-6418 Goblin Elite Attack Force
 5145 Goblin Attack Force
-5145 Goblin Attack Force
-4597 Morphing Jar
 4054 Sangan
 7002 Dark World Dealings
 7002 Dark World Dealings
@@ -30,7 +27,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7708 Dark Resonator
 7708 Dark Resonator
+4860 Change of Heart
+5005 Ring of Destruction
+4898 Snatch Steal
+4580 Witch of the Black Forest
 
 [extra]  # 9 cards
 7898 Black Rose Dragon

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 5426 Don Zaloog
 5426 Don Zaloog
-5426 Don Zaloog
-5932 D.D. Assailant
 5932 D.D. Assailant
 5719 D.D. Warrior Lady
 5323 Exiled Force
@@ -15,8 +13,6 @@
 5662 Cliff the Trap Remover
 5718 Dark Scorpion - Chick the Yellow
 5318 Marauding Captain
-5318 Marauding Captain
-5017 Command Knight
 5017 Command Knight
 4054 Sangan
 4930 Mystic Tomato
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7684 Tune Warrior
 7684 Tune Warrior
+4860 Change of Heart
+4984 Time Seal
+4342 Dark Hole
+4481 Sinister Serpent
 
 [extra]  # 7 cards
 7898 Black Rose Dragon

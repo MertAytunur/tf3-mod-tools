@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5831 Gigantes
 5831 Gigantes
-5831 Gigantes
 5254 The Rock Spirit
 5254 The Rock Spirit
 4915 Giant Rat
@@ -12,14 +11,11 @@
 4915 Giant Rat
 6324 Megarock Dragon
 6324 Megarock Dragon
-7558 Earth Giant Gaia Plate
 7558 Earth Giant Gaia Plate
 6239 Granmarg the Rock Monarch
 6770 Neo-Spacian Grand Mole
 7338 Fossil Tusker
 7338 Fossil Tusker
-7338 Fossil Tusker
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 6939 Card Trooper
 5323 Exiled Force
@@ -42,6 +38,10 @@
 4898 Snatch Steal
 6362 Rock Bombardment
 6362 Rock Bombardment
+4844 Pot of Greed
+4342 Dark Hole
+4860 Change of Heart
+4907 The Forceful Sentry
 
 [extra]  # 0 cards
 

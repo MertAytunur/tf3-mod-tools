@@ -4,15 +4,12 @@
 [main]  # 40 cards
 6892 Combo Fighter
 6892 Combo Fighter
-6892 Combo Fighter
-6893 Combo Master
 6893 Combo Master
 6328 Monk Fighter
 6328 Monk Fighter
 6328 Monk Fighter
 6329 Master Monk
 6329 Master Monk
-5961 Legendary Jujitsu Master
 5961 Legendary Jujitsu Master
 6390 Cyber Dragon
 6390 Cyber Dragon
@@ -40,8 +37,11 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
 4861 Solemn Judgment
+4678 Harpie's Feather Duster
+4860 Change of Heart
+4343 Raigeki
+4907 The Forceful Sentry
 
 [extra]  # 1 cards
 7403 Chimeratech Fortress Dragon

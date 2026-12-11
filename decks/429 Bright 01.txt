@@ -24,24 +24,24 @@
 5620 Secret Barrel
 5620 Secret Barrel
 5620 Secret Barrel
-5738 Ojama Trio
 4956 Ceasefire
 5124 Magic Cylinder
-6448 Dimension Wall
-6448 Dimension Wall
-6448 Dimension Wall
-6278 Threatening Roar
 6278 Threatening Roar
 4844 Pot of Greed
-4886 Waboku
-5210 Jar of Greed
-5210 Jar of Greed
 5210 Jar of Greed
 6916 Accumulated Fortune
 6916 Accumulated Fortune
 5448 Reckless Greed
 5448 Reckless Greed
 5134 Gravity Bind
+4842 Monster Reborn
+4887 Mirror Force
+4803 Brain Control
+5114 Torrential Tribute
+5005 Ring of Destruction
+4812 Graceful Charity
+5433 Mirage of Nightmare
+4900 Confiscation
 
 [extra]  # 0 cards
 

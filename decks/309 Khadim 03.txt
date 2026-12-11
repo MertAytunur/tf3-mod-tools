@@ -12,36 +12,36 @@
 6054 Level Limit - Area B
 4842 Monster Reborn
 4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
 5134 Gravity Bind
 5298 Nightmare Wheel
 5298 Nightmare Wheel
 6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
 4844 Pot of Greed
 4887 Mirror Force
-4938 Messenger of Peace
-4938 Messenger of Peace
-6278 Threatening Roar
-6278 Threatening Roar
-4804 Negate Attack
-4804 Negate Attack
-4804 Negate Attack
 5788 Final Countdown
 5788 Final Countdown
 5788 Final Countdown
-5225 The Dark Door
-5225 The Dark Door
 5225 The Dark Door
 7694 Scrap-Iron Scarecrow
 7694 Scrap-Iron Scarecrow
 7694 Scrap-Iron Scarecrow
 4886 Waboku
-4886 Waboku
-4886 Waboku
-5298 Nightmare Wheel
 7400 Dimensional Prison
 7400 Dimensional Prison
 7400 Dimensional Prison
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4984 Time Seal
+4342 Dark Hole
+5114 Torrential Tribute
+4803 Brain Control
+4909 Mystical Space Typhoon
 
 [extra]  # 0 cards
 

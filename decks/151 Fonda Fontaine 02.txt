@@ -7,7 +7,6 @@
 7352 Nurse Reficule the Fallen One
 5031 Injection Fairy Lily
 5031 Injection Fairy Lily
-5031 Injection Fairy Lily
 6249 Mecha-Dog Marron
 6249 Mecha-Dog Marron
 5877 Burning Algae
@@ -26,22 +25,23 @@
 4966 Premature Burial
 5743 Soul Taker
 5743 Soul Taker
-5743 Soul Taker
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
 4803 Brain Control
 4354 Swords of Revealing Light
 5432 Book of Moon
 7234 Gift Card
 7234 Gift Card
-7234 Gift Card
-4694 Bad Reaction to Simochi
 4694 Bad Reaction to Simochi
 4694 Bad Reaction to Simochi
 4887 Mirror Force
 5114 Torrential Tribute
 5005 Ring of Destruction
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4860 Change of Heart
+4844 Pot of Greed
+4481 Sinister Serpent
+4901 Delinquent Duo
 
 [extra]  # 0 cards
 

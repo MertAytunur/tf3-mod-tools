@@ -4,14 +4,11 @@
 [main]  # 40 cards
 5876 Blazing Inpachi
 5876 Blazing Inpachi
-5876 Blazing Inpachi
-5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 5974 Solar Flare Dragon
 4917 UFO Turtle
 4917 UFO Turtle
 4917 UFO Turtle
-6260 Flame Ruler
 6260 Flame Ruler
 6368 Infernal Flame Emperor
 6190 Thestalos the Firestorm Monarch
@@ -21,10 +18,6 @@
 7103 Volcanic Slicer
 7487 Royal Firestorm Guards
 7487 Royal Firestorm Guards
-4604 Little Chimera
-4934 Molten Destruction
-4934 Molten Destruction
-4934 Molten Destruction
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -36,12 +29,19 @@
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7400 Dimensional Prison
 7400 Dimensional Prison
 4911 Painful Choice
 4861 Solemn Judgment
 4861 Solemn Judgment
+4861 Solemn Judgment
 7819 Flamvell Archer
 7819 Flamvell Archer
+4812 Graceful Charity
+5660 Tribe-Infecting Virus
+4678 Harpie's Feather Duster
+4860 Change of Heart
 
 [extra]  # 5 cards
 7898 Black Rose Dragon

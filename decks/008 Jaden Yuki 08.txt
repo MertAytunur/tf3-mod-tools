@@ -34,14 +34,14 @@
 6432 Miracle Fusion
 4837 Polymerization
 4837 Polymerization
-5327 The A. Forces
 5114 Torrential Tribute
 4887 Mirror Force
-6356 Hero Signal
 6312 Elemental Hero Clayman
 6733 Elemental Hero Ocean
-5327 The A. Forces
 4678 Harpie's Feather Duster
+4844 Pot of Greed
+4343 Raigeki
+4812 Graceful Charity
 
 [extra]  # 15 cards
 6731 Elemental Hero Terra Firma

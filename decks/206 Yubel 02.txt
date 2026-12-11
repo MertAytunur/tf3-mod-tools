@@ -21,20 +21,14 @@
 6879 Snipe Hunter
 7570 Allure of Darkness
 7570 Allure of Darkness
-7570 Allure of Darkness
 5236 Foolish Burial
 5236 Foolish Burial
-7454 Fires of Doomsday
-7454 Fires of Doomsday
 4842 Monster Reborn
-4966 Premature Burial
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4803 Brain Control
 7636 Limit Reverse
 7636 Limit Reverse
-7636 Limit Reverse
-7918 Battle Mania
 7918 Battle Mania
 7918 Battle Mania
 4860 Change of Heart
@@ -42,6 +36,12 @@
 4887 Mirror Force
 5544 Raigeki Break
 5544 Raigeki Break
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4678 Harpie's Feather Duster
+4580 Witch of the Black Forest
+4812 Graceful Charity
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

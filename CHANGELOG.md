@@ -3,7 +3,101 @@
 All changes to the mod (tools, decks, game files) are recorded here, newest first.
 Original ISO is never modified; output is `TF3_mod.iso`.
 
+## 2026-12-12
+
+- 00:36 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161968/162032 bytes
+
+- 00:21 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161952/162032 bytes
+
+- 00:14 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161936/162032 bytes
+
+### Deck edits (deck editor)
+- 00:36 deck 076 Sartorius 02 (40/0/0) — main: -1 Makyura the Destructor, +1 Painful Choice
+- 00:36 deck 074 Jesse Andersen 04 (40/0/0) — main: -1 Ancient City - Rainbow Ruins, +1 Painful Choice
+- 00:36 deck 073 Jesse Andersen 03 (40/0/0) — main: -1 Fiber Jar, +1 Foolish Burial
+- 00:36 deck 073 Jesse Andersen 03 (40/0/0) — main: -1 Crystal Beast Cobalt Eagle, +1 Painful Choice
+- 00:36 deck 072 Jesse Andersen 02 (40/0/0) — main: -1 Crystal Beacon, +1 Painful Choice
+- 00:36 deck 071 Jesse Andersen 01 (40/0/0) — main: -1 Rainbow Gravity, +1 Painful Choice
+- 00:35 deck 069 Aster Phoenix 03 (40/10/0) — main: -1 Destiny Hero - Disk Commander, -2 Destiny Hero - Defender, -1 Destiny Hero - Dasher, -1 Dandylion, -1 Fusion Gate, +1 Reinforcement of the Army, +2 Krebons, +3 Emergency Teleport
+- 00:34 deck 069 Aster Phoenix 03 (40/10/0) — extra: -1 Destiny End Dragoon, +1 Black Rose Dragon, +1 Ally of Justice - Catastor, +2 Goyo Guardian, +1 Mist Wurm, +2 Stardust Dragon, +1 Thought Ruler Archfiend
+- 00:34 deck 069 Aster Phoenix 03 (40/3/0) — main: -1 Polymerization, +1 Destiny Hero - Malicious
+- 00:33 deck 068 Aster Phoenix 02 (40/9/0) — main: -3 Destiny Hero - Dread Servant, -1 Destiny Hero - Dasher, -1 Destiny Hero - Doom Lord, -3 Eternal Dread, -2 Tune Warrior, +1 Destiny Hero - Malicious, +1 Reinforcement of the Army, +2 Krebons, +3 Emergency Teleport, +2 Dark Grepher, +1 Bottomless Trap Hole
+- 00:32 deck 067 Aster Phoenix 01 (40/0/0) — main: -2 Destiny Hero - Doom Lord, +1 Destiny Hero - Dogma
+- 00:32 deck 067 Aster Phoenix 01 (41/0/0) — main: +1 Destiny Hero - Malicious
+- 00:32 deck 065 Tyranno Hassleberry 03 (40/0/0) — main: -1 Makyura the Destructor, +1 Dark Hole
+- 00:32 deck 064 Tyranno Hassleberry 02 (40/0/0) — main: -1 Fiber Jar, +1 Dark Hole
+- 00:31 deck 062 Bastion Misawa 10 (40/15/0) — main: -2 Sonic Duck, -1 Mad Lobster, +1 Archfiend Soldier, +1 Guard of Flamvell, +1 Heart of the Underdog
+- 00:31 deck 052 Alexis Rhodes 08 (40/12/0) — main: -1 Fiber Jar, +1 Dark Hole
+- 00:30 deck 051 Alexis Rhodes 07 (40/11/0) — main: -1 Fiber Jar, +1 Dark Hole
+- 00:30 deck 049 Alexis Rhodes 05 (40/12/0) — main: -2 Wetlands, -2 Terraforming, +1 Penguin Soldier, +1 Blizzard Dragon, +2 Salvage
+- 00:30 deck 049 Alexis Rhodes 05 (40/12/0) — main: -1 Ring of Destruction, -1 Fiber Jar, +1 Harpie's Feather Duster, +1 Dark Hole
+- 00:29 deck 048 Alexis Rhodes 04 (40/0/0) — main: -1 Smashing Ground, -1 Witch of the Black Forest, +1 Black Luster Soldier - Envoy of the Beginning, +1 Chaos Emperor Dragon - Envoy of the End
+- 00:28 deck 046 Alexis Rhodes 02 (40/10/0) — main: -3 Blade Skater, -3 Etoile Cyber, -1 Cyber Tutu, -3 Polymerization, -1 Fusion Recovery, +1 Warrior Lady of the Wasteland, +2 Command Knight, +1 Exiled Force, +3 D.D. Survivor, +3 Elemental Hero Neos Alius, +1 Elemental Hero Stratos
+- 00:26 deck 045 Alexis Rhodes 01 (40/0/0) — main: -1 Honest, +1 Dunames Dark Witch
+- 00:26 deck 045 Alexis Rhodes 01 (40/0/0) — main: -1 Cyber Angel - Benten, -1 Cyber Angel - Idaten, +2 Demise, King of Armageddon
+- 00:21 deck 011 Syrus Truesdale 01 (40/12/0) — main: -2 Expressroid, -1 Stealthroid, +1 Confiscation, +1 Raigeki, +1 Painful Choice
+- 00:20 deck 010 Jaden Yuki 10 (40/9/0) — main: -1 Evil Hero Malicious Edge, -1 Caius the Shadow Monarch, -1 Elemental Hero Clayman, +1 Call of the Haunted, +1 Delinquent Duo, +1 Harpie's Feather Duster
+- 00:20 deck 009 Jaden Yuki 09 (40/15/0) — main: -1 Elemental Hero Wildheart, -1 Dark Fusion, -1 Giant Trunade, +1 Graceful Charity, +1 Delinquent Duo, +1 Harpie's Feather Duster
+- 00:19 deck 008 Jaden Yuki 08 (40/15/0) — main: -2 The A. Forces, -1 Hero Signal, +1 Pot of Greed, +1 Raigeki, +1 Graceful Charity
+- 00:19 deck 007 Jaden Yuki 07 (40/15/0) — main: -1 King of the Swamp, -1 R - Righteous Justice, -2 Hero Signal, +1 Graceful Charity, +1 Harpie's Feather Duster, +1 Pot of Greed, +1 Snatch Steal
+- 00:18 deck 006 Jaden Yuki 06 (41/9/0) — main: -1 Armor Breaker, -1 Hero Signal, +1 Change of Heart, +1 Dark Hole, +1 Harpie's Feather Duster
+- 00:18 deck 005 Jaden Yuki 05 (40/15/0) — main: -1 R - Righteous Justice, -1 The Warrior Returning Alive, -1 Fusion Recovery, -1 Hero Signal, -1 Hero Blast, +1 Elemental Hero Clayman, +1 Elemental Hero Avian, +1 Dark Hole, +1 Graceful Charity, +1 Call of the Haunted
+- 00:17 deck 004 Jaden Yuki 04 (40/3/0) — main: -1 Wrath of Neos, -3 Birthright, +1 Graceful Charity, +1 Dark Hole, +1 Raigeki, +1 Painful Choice
+- 00:17 deck 003 Jaden Yuki 03 (40/3/0) — main: -1 Wrath of Neos, -2 The A. Forces, -1 Birthright, +1 Breaker the Magical Warrior, +1 Harpie's Feather Duster, +1 Graceful Charity, +1 Pot of Greed
+- 00:14 deck 002 Jaden Yuki 02 (40/3/0) — main: -1 Rainbow Dragon, -2 Yubel, -3 Armageddon Knight, -3 Phantom of Chaos, -1 Morphing Jar, -2 Limit Reverse, -1 Miracle Fusion, +2 Elemental Hero Neos Alius, +2 Honest, +1 Lightning Vortex, +1 Delinquent Duo, +1 Raigeki, +1 Pot of Greed, +1 Neo-Spacian Grand Mole, +2 Reinforcement of the Army, +2 Bottomless Trap Hole; extra: -3 Rainbow Neos, +3 Elemental Hero Grand Neos
+- 00:12 deck 001 Jaden Yuki 01 (40/5/0) — main: -1 Honest, -1 The Warrior Returning Alive, -1 Miracle Fusion, -1 Foolish Burial, -1 Bottomless Trap Hole, +1 Graceful Charity, +1 Pot of Greed, +1 Harpie's Feather Duster, +1 Delinquent Duo, +1 Confiscation; extra: -2 Elemental Hero Magma Neos, -2 Elemental Hero Aqua Neos, -2 Elemental Hero Glow Neos, -2 Elemental Hero Dark Neos, -2 Elemental Hero Flare Neos
+
+### Harder NPC decks: 4 more forbidden cards each and a staple pass (test build only)
+- Owner: "lets make the game a lot harder can we add 4 more forbidden cards to each npc and do not warn me for forbiddens",
+  then "use my custom banlist for it and do once over for the decks to make them harder".
+- New `tools/harden_decks.py`, run on all 649 NPC decks (012–660; 000–011 untouched). Limits come from
+  `custom_banlist.txt` (36 forbidden), not the built-in list.
+  1. Strengthening: up to 4 weak, off-theme cards per deck (Dimension Wall, Waboku, Stamping Destruction, Ancient Rules, weak
+     Normal Monsters …) swapped for staples within the custom limits: 332 swaps. The 54 NPC decks the owner edited in the
+     deck editor skip this step.
+  2. Forbidden: 4 different custom-forbidden cards per deck that suit it (2,596 in total; mostly Pot of Greed, Raigeki,
+     Harpie's Feather Duster, Change of Heart, Graceful Charity, Snatch Steal; BLS / Chaos Sorcerer / CED for LIGHT+DARK
+     decks). Each replaces the weakest same-kind card that is not part of the theme. Archetype members, Tuners in Synchro
+     decks, searchers and recruiters are protected, and at most one copy of a card is cut. In lean decks the cut falls on
+     the weakest staple (Premature Burial 209×, Bottomless Trap Hole 70×, Call of the Haunted 60×).
+  Result: every NPC deck has 4–5 different custom-forbidden cards (the 74 with 4 had a card that is only limited on the
+  custom list). Every deck is still 40 cards, so the deck archive is unchanged (161,952/162,032 bytes).
+  Full list: `changes/2026-12-12_harden_pass.md`.
+- Deck editor (`deck_editor.py`, `deck_editor.html`) and `dk.py` no longer warn about forbidden cards: no problem line,
+  no toast, no red highlight. Warnings about limited and semi-limited copies stay.
+- Test ISO rebuilt. Not play-tested. Stable unchanged.
+- Owner: "this is gonna take so much time manually can you do the swaps for manually edited decks". New option
+  `harden_decks.py --manual --apply`: the staple step only, on the 54 hand-edited NPC decks (no extra forbidden cards). Only 19
+  swaps: those decks have little filler left (Dark Snake Syndrome, Dimension Wall, Offering to the Snake Deity, Negate Attack …
+  out; Bottomless Trap Hole, Brain Control, Torrential Tribute … in). List: `changes/2026-12-12_harden_pass_manual.md`.
+  Test ISO rebuilt (archive 161,936/162,032 bytes; size changes come from the owner's own edits, deck 001 extra 15 → 5 and deck 006 main 41, with 16-byte padding).
+  Not play-tested.
+- Owner: "you put in mystic scientist or cyber stein with no fusion monster thats not ok they do nothing please replcae
+  those", then "replace it all the ai messes it up". All 8 copies replaced with another forbidden card that suits the deck:
+  029 Cyber-Stein → Mirage of Nightmare, 034 Cyber-Stein → Harpie's Feather Duster, 042 Magical Scientist → Time Seal,
+  087 Cyber-Stein → Last Will, 126 Magical Scientist → Harpie's Feather Duster, 269 Cyber-Stein → The Forceful Sentry,
+  325 and 586 Magical Scientist → The Forceful Sentry. `harden_decks.py` never picks these two again (`NEVER`).
+  Test ISO rebuilt (archive 161,952/162,032 bytes). Not play-tested.
+- Owner: "makyura is the same its a combo piece". Makyura the Destructor added to `NEVER` in `harden_decks.py`; all copies
+  in NPC decks (57 decks, all added by tonight's pass) replaced with another forbidden card that suits the deck (Raigeki 7,
+  Snatch Steal 4, Pot of Greed 4 …). List: `changes/2026-12-12_makyura.md`. The owner had already replaced it by hand in
+  decks 065 and 076. Test ISO rebuilt (archive 161,968/162,032 bytes; the growth is the owner's extra-deck edit of deck 069).
+  Not play-tested.
+- Owner: "yes replace fiber jar everywhere its not fun". Fiber Jar added to `NEVER`; all 82 copies in NPC decks (82 decks)
+  replaced with another forbidden card that suits the deck (Tribe-Infecting Virus 9, Change of Heart 8, Delinquent Duo 6 …).
+  None in decks 000–011. List: `changes/2026-12-12_fiber_jar.md`. No Fiber Jar, Makyura, Magical Scientist or Cyber-Stein
+  left in any deck. Test ISO rebuilt (archive 161,968/162,032 bytes). Not play-tested.
+
 ## 2026-12-09
+
+- 21:15 rebuilt `TF3_mod_stable.iso` from deck editor: 660 deck(s) changed; archive uses 161952/162032 bytes
+
+### Deck edits (deck editor)
+- 21:14 deck 027 Chazz Princeton 07 (40/0/0) — main: -1 Chaos Sorcerer, +1 Black Luster Soldier - Envoy of the Beginning
+- 21:14 deck 026 Chazz Princeton 06 (40/14/0) — main: -1 Frontline Base, +1 Creature Swap
+- 21:14 deck 023 Chazz Princeton 03 (40/3/0) — main: -2 Level Up!, +1 Future Fusion, +1 Dragon's Mirror; extra: +3 F.G.D.
+- 21:13 deck 022 Chazz Princeton 02 (40/14/0) — main: -2 Frontline Base, -1 Roll Out!, +1 Lightning Vortex, +1 Bottomless Trap Hole, +1 Solemn Judgment
+- 21:12 deck 021 Chazz Princeton 01 (40/15/0) — main: -3 Ojama Yellow, -3 Ojama Green, -3 Ojama Black, -2 King of the Swamp, -3 Ojamagic, -2 Polymerization, -1 Ojamandala, -1 Ojama Delta Hurricane!!, -2 Hand Destruction, -2 Dark Factory of Mass Production, -1 Ring of Destruction, -1 Ojama Trio, -2 Phoenix Wing Wind Blast, -2 The Light - Hex-Sealed Fusion, +1 D.D. Warrior Lady, +1 Rescue Cat, +3 X-Saber Airbellum, +3 Des Koala, +1 Card Trooper, +1 Dandylion, +1 Dimension Fusion, +1 Fissure, +1 Nobleman of Crossout, +1 Premature Burial, +1 Scapegoat, +1 Smashing Ground, +2 Bottomless Trap Hole, +1 Solemn Judgment, +1 Foolish Burial, +1 Snipe Hunter, +1 Spirit Reaper, +1 Raiza the Storm Monarch, +2 Dimensional Prison, +1 Pot of Greed, +1 Pot of Avarice, +1 Ryko, Lightsworn Hunter; extra: -3 Ojama King, -3 Ojama Knight, -1 Chimeratech Fortress Dragon, -2 Cyber Twin Dragon, -2 Cyber End Dragon, +1 Colossal Fighter, +2 Brionac, Dragon of the Ice Barrier, +1 Black Rose Dragon, +2 Ally of Justice - Catastor, +1 Mist Wurm, +1 Red Dragon Archfiend, +2 Stardust Dragon, +2 Goyo Guardian, +1 Flamvell Urquizas, +1 Thought Ruler Archfiend
 
 ### Public GitHub repository
 - Owner asked for a public GitHub repo; chose the name `tf3-mod-tools` and to publish everything "but add a disclaimer"

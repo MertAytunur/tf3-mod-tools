@@ -4,8 +4,6 @@
 [main]  # 40 cards
 7589 Arcana Force XXI - The World
 7589 Arcana Force XXI - The World
-7589 Arcana Force XXI - The World
-7052 Gellenduo
 7052 Gellenduo
 7052 Gellenduo
 5409 Kaiser Sea Horse
@@ -22,13 +20,11 @@
 6603 Treeborn Frog
 7407 Samsara Lotus
 7407 Samsara Lotus
-7407 Samsara Lotus
 5236 Foolish Burial
 5236 Foolish Burial
 7248 Trade-In
 7248 Trade-In
 7248 Trade-In
-7623 Cup of Ace
 7623 Cup of Ace
 5099 Soul Exchange
 5099 Soul Exchange
@@ -42,6 +38,10 @@
 5835 Black Luster Soldier - Envoy of the Beginning
 5114 Torrential Tribute
 4887 Mirror Force
+4860 Change of Heart
+4678 Harpie's Feather Duster
+4343 Raigeki
+4911 Painful Choice
 
 [extra]  # 0 cards
 

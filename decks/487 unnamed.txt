@@ -6,7 +6,6 @@
 5423 Pyramid Turtle
 5423 Pyramid Turtle
 5902 Ryu Kokki
-5902 Ryu Kokki
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
@@ -20,11 +19,8 @@
 7718 Psychic Commander
 7716 Krebons
 4054 Sangan
-5526 Spirit Reaper
-5426 Don Zaloog
 6770 Neo-Spacian Grand Mole
 6939 Card Trooper
-5031 Injection Fairy Lily
 5162 Creature Swap
 5162 Creature Swap
 4812 Graceful Charity
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+4901 Delinquent Duo
+4898 Snatch Steal
+5005 Ring of Destruction
+4481 Sinister Serpent
 
 [extra]  # 10 cards
 7736 Goyo Guardian

@@ -21,7 +21,6 @@
 4926 Mother Grizzly
 4926 Mother Grizzly
 5526 Spirit Reaper
-4608 Penguin Soldier
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
@@ -32,16 +31,17 @@
 5099 Soul Exchange
 5099 Soul Exchange
 5908 Salvage
-5908 Salvage
 5432 Book of Moon
-4989 Call of the Haunted
-6435 Des Croaking
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
 4861 Solemn Judgment
 6440 Spiritual Water Art - Aoi
 7400 Dimensional Prison
+5660 Tribe-Infecting Virus
+4844 Pot of Greed
+4343 Raigeki
+4860 Change of Heart
 
 [extra]  # 0 cards
 

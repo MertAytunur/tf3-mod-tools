@@ -4,23 +4,19 @@
 [main]  # 40 cards
 6427 Tyranno Infinity
 6427 Tyranno Infinity
-6427 Tyranno Infinity
 6479 Hydrogeddon
 6479 Hydrogeddon
 6479 Hydrogeddon
 6796 Sabersaurus
 6796 Sabersaurus
 6796 Sabersaurus
-7433 Black Veloci
 7433 Black Veloci
 7433 Black Veloci
 7108 Destroyersaurus
 7108 Destroyersaurus
 5256 Gilasaurus
-5256 Gilasaurus
 5888 Hyper Hammerhead
 5888 Hyper Hammerhead
-6816 Super Conductor Tyranno
 6707 Dimensional Fissure
 6707 Dimensional Fissure
 6707 Dimensional Fissure
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 4343 Raigeki
 4861 Solemn Judgment
+4901 Delinquent Duo
+5005 Ring of Destruction
+4907 The Forceful Sentry
+4984 Time Seal
 
 [extra]  # 0 cards
 

@@ -6,8 +6,6 @@
 7421 Dark Armed Dragon
 7421 Dark Armed Dragon
 7419 The Dark Creator
-7420 Dark Nephthys
-7563 Darknight Parshath
 7563 Darknight Parshath
 7423 Armageddon Knight
 7423 Armageddon Knight
@@ -15,10 +13,8 @@
 7561 Dark Grepher
 7561 Dark Grepher
 7600 Dark Valkyria
-7600 Dark Valkyria
 4930 Mystic Tomato
 4930 Mystic Tomato
-7351 Phantom of Chaos
 6879 Snipe Hunter
 4054 Sangan
 5526 Spirit Reaper
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 4580 Witch of the Black Forest
+4481 Sinister Serpent
+4678 Harpie's Feather Duster
+4900 Confiscation
+4343 Raigeki
 
 [extra]  # 0 cards
 

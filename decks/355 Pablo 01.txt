@@ -14,13 +14,9 @@
 4054 Sangan
 5526 Spirit Reaper
 5484 Newdoria
-5484 Newdoria
 6879 Snipe Hunter
-5426 Don Zaloog
 5323 Exiled Force
 6770 Neo-Spacian Grand Mole
-5031 Injection Fairy Lily
-7094 Exploder Dragon
 6939 Card Trooper
 5719 D.D. Warrior Lady
 7574 Honest
@@ -34,14 +30,18 @@
 5905 Smashing Ground
 5432 Book of Moon
 5432 Book of Moon
-6142 Spirit Barrier
-6142 Spirit Barrier
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
 4861 Solemn Judgment
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4891 Heavy Storm
+4342 Dark Hole
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+4984 Time Seal
 
 [extra]  # 0 cards
 

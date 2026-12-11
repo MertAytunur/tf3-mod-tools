@@ -6,11 +6,9 @@
 4372 Labyrinth Wall
 4372 Labyrinth Wall
 4788 Total Defense Shogun
-4788 Total Defense Shogun
 4915 Giant Rat
 4915 Giant Rat
 4915 Giant Rat
-4126 Dream Clown
 4126 Dream Clown
 4126 Dream Clown
 6248 Blade Rabbit
@@ -21,7 +19,6 @@
 5323 Exiled Force
 6770 Neo-Spacian Grand Mole
 5031 Injection Fairy Lily
-5840 Stumbling
 5840 Stumbling
 5840 Stumbling
 4658 Magical Labyrinth
@@ -36,12 +33,15 @@
 5432 Book of Moon
 5905 Smashing Ground
 5162 Creature Swap
-4989 Call of the Haunted
 5114 Torrential Tribute
 4887 Mirror Force
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 4861 Solemn Judgment
+4844 Pot of Greed
+4343 Raigeki
+4860 Change of Heart
+5433 Mirage of Nightmare
 
 [extra]  # 0 cards
 

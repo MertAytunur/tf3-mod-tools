@@ -7,11 +7,8 @@
 5882 Stealth Bird
 6330 Guardian Statue
 6330 Guardian Statue
-6330 Guardian Statue
 6254 Golem Sentry
 6254 Golem Sentry
-6254 Golem Sentry
-6331 Medusa Worm
 6331 Medusa Worm
 6331 Medusa Worm
 5422 Guardian Sphinx
@@ -19,7 +16,6 @@
 4915 Giant Rat
 4915 Giant Rat
 6322 Criosphinx
-5427 Des Lacooda
 5427 Des Lacooda
 4938 Messenger of Peace
 4938 Messenger of Peace
@@ -42,6 +38,10 @@
 5114 Torrential Tribute
 5124 Magic Cylinder
 5400 Bottomless Trap Hole
+4907 The Forceful Sentry
+4678 Harpie's Feather Duster
+4900 Confiscation
+4960 Imperial Order
 
 [extra]  # 0 cards
 

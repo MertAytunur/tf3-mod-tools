@@ -8,7 +8,6 @@
 7117 Raiza the Storm Monarch
 6259 Whirlwind Prodigy
 6259 Whirlwind Prodigy
-6259 Whirlwind Prodigy
 5703 Arsenal Summoner
 5703 Arsenal Summoner
 4518 Cannon Soldier
@@ -18,8 +17,6 @@
 6044 King of the Swamp
 6044 King of the Swamp
 6257 The Dark - Hex-Sealed Fusion
-6257 The Dark - Hex-Sealed Fusion
-5248 Kycoo the Ghost Destroyer
 5248 Kycoo the Ghost Destroyer
 4054 Sangan
 4837 Polymerization
@@ -29,7 +26,6 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 5099 Soul Exchange
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
+4844 Pot of Greed
+4812 Graceful Charity
+4342 Dark Hole
+5005 Ring of Destruction
 
 [extra]  # 3 cards
 4376 Labyrinth Tank

@@ -12,10 +12,8 @@
 4924 Shining Angel
 7413 Cyber Valley
 7413 Cyber Valley
-7413 Cyber Valley
 7574 Honest
 7574 Honest
-6663 Cyber Phoenix
 6663 Cyber Phoenix
 6939 Card Trooper
 6398 Power Bond
@@ -25,23 +23,25 @@
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 4803 Brain Control
 5905 Smashing Ground
 4887 Mirror Force
 5114 Torrential Tribute
 4861 Solemn Judgment
 7400 Dimensional Prison
+7400 Dimensional Prison
 7840 Ally of Justice - Cyclone Creator
 7840 Ally of Justice - Cyclone Creator
 7840 Ally of Justice - Cyclone Creator
-4817 Mind Control
 4817 Mind Control
 4817 Mind Control
 4054 Sangan
 6654 Dandylion
-7400 Dimensional Prison
 4844 Pot of Greed
+4678 Harpie's Feather Duster
+5660 Tribe-Infecting Virus
+4860 Change of Heart
+4911 Painful Choice
 
 [extra]  # 15 cards
 6396 Cyber Twin Dragon

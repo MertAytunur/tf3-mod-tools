@@ -4,7 +4,6 @@
 [main]  # 40 cards
 5426 Don Zaloog
 5426 Don Zaloog
-5426 Don Zaloog
 5771 Mefist the Infernal General
 5771 Mefist the Infernal General
 6190 Thestalos the Firestorm Monarch
@@ -15,7 +14,6 @@
 6042 Night Assailant
 4108 Mask of Darkness
 4108 Mask of Darkness
-6201 Dekoichi the Battlechanted Locomotive
 6201 Dekoichi the Battlechanted Locomotive
 5719 D.D. Warrior Lady
 6000 Marshmallon
@@ -31,8 +29,6 @@
 5905 Smashing Ground
 7473 Drastic Drop Off
 7473 Drastic Drop Off
-7473 Drastic Drop Off
-5404 Drop Off
 5404 Drop Off
 5446 Trap Dustshoot
 4667 Crush Card Virus
@@ -42,6 +38,10 @@
 4860 Change of Heart
 4861 Solemn Judgment
 4861 Solemn Judgment
+4901 Delinquent Duo
+4844 Pot of Greed
+4481 Sinister Serpent
+4812 Graceful Charity
 
 [extra]  # 0 cards
 

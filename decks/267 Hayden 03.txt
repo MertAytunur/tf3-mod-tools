@@ -14,12 +14,9 @@
 7115 Goe Goe the Gallant Ninja
 5704 Nin-Ken Dog
 5704 Nin-Ken Dog
-5704 Nin-Ken Dog
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
 5872 Mad Dog of Darkness
-6244 Behemoth the King of All Animals
-6380 Green Baboon, Defender of the Forest
 5972 Lady Ninja Yae
 5719 D.D. Warrior Lady
 6996 Advanced Ritual Art
@@ -36,12 +33,15 @@
 5905 Smashing Ground
 5992 Ninjitsu Art of Transformation
 5992 Ninjitsu Art of Transformation
-7136 Secrets of the Gallant
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
 4844 Pot of Greed
 7400 Dimensional Prison
+4481 Sinister Serpent
+4885 Last Will
+4580 Witch of the Black Forest
+4900 Confiscation
 
 [extra]  # 0 cards
 

@@ -7,15 +7,12 @@
 7111 Harpie Queen
 4980 Harpie's Brother
 4980 Harpie's Brother
-4980 Harpie's Brother
-5522 Winged Sage Falcos
 5522 Winged Sage Falcos
 5522 Winged Sage Falcos
 6721 Sonic Shooter
 6721 Sonic Shooter
 7038 Hunter Owl
 7038 Hunter Owl
-5255 Garuda the Wind Spirit
 5255 Garuda the Wind Spirit
 4927 Flying Kamakiri #1
 4927 Flying Kamakiri #1
@@ -32,7 +29,6 @@
 5432 Book of Moon
 6709 Icarus Attack
 6709 Icarus Attack
-6709 Icarus Attack
 4887 Mirror Force
 5114 Torrential Tribute
 5400 Bottomless Trap Hole
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7532 Soldier of Mist Valley
 7532 Soldier of Mist Valley
+4860 Change of Heart
+4844 Pot of Greed
+4678 Harpie's Feather Duster
+4342 Dark Hole
 
 [extra]  # 5 cards
 7734 Stardust Dragon

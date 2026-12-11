@@ -8,20 +8,16 @@
 4924 Shining Angel
 4924 Shining Angel
 5251 Soul of Purity and Light
-5251 Soul of Purity and Light
-7574 Honest
 7574 Honest
 7574 Honest
 7397 Thunder King Rai-Oh
 7397 Thunder King Rai-Oh
-5824 Freed the Brave Wanderer
 5824 Freed the Brave Wanderer
 5719 D.D. Warrior Lady
 5965 Zaborg the Thunder Monarch
 6176 The Creator
 6177 The Creator Incarnate
 6177 The Creator Incarnate
-7246 Herald of Creation
 7246 Herald of Creation
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 5799 Sakuretsu Armor
+4860 Change of Heart
+4343 Raigeki
+4678 Harpie's Feather Duster
+4481 Sinister Serpent
 
 [extra]  # 2 cards
 7403 Chimeratech Fortress Dragon

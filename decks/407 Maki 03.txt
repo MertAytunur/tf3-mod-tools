@@ -6,16 +6,12 @@
 7849 Plaguespreader Zombie
 7849 Plaguespreader Zombie
 5301 Dark Ruler Ha Des
-5301 Dark Ruler Ha Des
 6558 Gorz the Emissary of Darkness
-5222 Dark Necrofear
-6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 5762 Archfiend Soldier
 5762 Archfiend Soldier
 5762 Archfiend Soldier
-5484 Newdoria
 5484 Newdoria
 5484 Newdoria
 4921 Giant Germ
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4861 Solemn Judgment
 7400 Dimensional Prison
+4901 Delinquent Duo
+4911 Painful Choice
+4343 Raigeki
+4860 Change of Heart
 
 [extra]  # 15 cards
 7736 Goyo Guardian

@@ -4,11 +4,9 @@
 [main]  # 40 cards
 7052 Gellenduo
 7052 Gellenduo
-7052 Gellenduo
 4922 Nimble Momonga
 4922 Nimble Momonga
 4922 Nimble Momonga
-5427 Des Lacooda
 5427 Des Lacooda
 6000 Marshmallon
 5526 Spirit Reaper
@@ -17,14 +15,9 @@
 5788 Final Countdown
 5788 Final Countdown
 5788 Final Countdown
-4895 Upstart Goblin
-4895 Upstart Goblin
-4895 Upstart Goblin
 4938 Messenger of Peace
 4938 Messenger of Peace
 4938 Messenger of Peace
-5225 The Dark Door
-5225 The Dark Door
 5120 Nightmare's Steelcage
 5120 Nightmare's Steelcage
 4354 Swords of Revealing Light
@@ -41,7 +34,14 @@
 6278 Threatening Roar
 4844 Pot of Greed
 4886 Waboku
-4886 Waboku
+4842 Monster Reborn
+4887 Mirror Force
+5114 Torrential Tribute
+4803 Brain Control
+5433 Mirage of Nightmare
+4812 Graceful Charity
+4860 Change of Heart
+5660 Tribe-Infecting Virus
 
 [extra]  # 0 cards
 

@@ -11,8 +11,6 @@
 7107 Warrior of Atlantis
 5927 Abyss Soldier
 5927 Abyss Soldier
-5927 Abyss Soldier
-7566 Golden Flying Fish
 7566 Golden Flying Fish
 7566 Golden Flying Fish
 7336 Abyssal Kingshark
@@ -31,10 +29,8 @@
 4803 Brain Control
 5905 Smashing Ground
 4835 Fissure
-5908 Salvage
 5432 Book of Moon
 5432 Book of Moon
-7768 Fish Depth Charge
 7768 Fish Depth Charge
 4887 Mirror Force
 5114 Torrential Tribute
@@ -42,6 +38,10 @@
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
 4343 Raigeki
+4481 Sinister Serpent
+4898 Snatch Steal
+4984 Time Seal
+4844 Pot of Greed
 
 [extra]  # 0 cards
 

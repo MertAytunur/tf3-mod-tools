@@ -4,11 +4,9 @@
 [main]  # 40 cards
 5145 Goblin Attack Force
 5145 Goblin Attack Force
-5145 Goblin Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
 6418 Goblin Elite Attack Force
-5586 Giant Orc
 5586 Giant Orc
 5586 Giant Orc
 6421 Indomitable Fighter Lei Lei
@@ -17,8 +15,6 @@
 6599 Chainsaw Insect
 6599 Chainsaw Insect
 7346 Beast King Barbaros
-7346 Beast King Barbaros
-5768 Great Maju Garzett
 5323 Exiled Force
 4891 Heavy Storm
 4909 Mystical Space Typhoon
@@ -42,6 +38,10 @@
 7400 Dimensional Prison
 7400 Dimensional Prison
 4988 Dust Tornado
+4812 Graceful Charity
+4678 Harpie's Feather Duster
+5005 Ring of Destruction
+4885 Last Will
 
 [extra]  # 0 cards
 

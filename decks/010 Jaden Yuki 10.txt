@@ -3,13 +3,10 @@
 
 [main]  # 40 cards
 7258 Evil Hero Malicious Edge
-7258 Evil Hero Malicious Edge
 6558 Gorz the Emissary of Darkness
 7516 Caius the Shadow Monarch
-7516 Caius the Shadow Monarch
 6239 Granmarg the Rock Monarch
 6239 Granmarg the Rock Monarch
-6312 Elemental Hero Clayman
 6312 Elemental Hero Clayman
 7259 Evil Hero Infernal Gainer
 6784 Elemental Hero Stratos
@@ -42,6 +39,9 @@
 4988 Dust Tornado
 4887 Mirror Force
 5181 Illusion Gate
+4989 Call of the Haunted
+4901 Delinquent Duo
+4678 Harpie's Feather Duster
 
 [extra]  # 9 cards
 7261 Evil Hero Dark Gaia

@@ -4,8 +4,6 @@
 [main]  # 40 cards
 7052 Gellenduo
 7052 Gellenduo
-7052 Gellenduo
-5361 Kelbek
 5361 Kelbek
 5361 Kelbek
 7050 Nova Summoner
@@ -19,8 +17,6 @@
 5520 A Cat of Ill Omen
 5520 A Cat of Ill Omen
 6692 Herald of Purple Light
-6692 Herald of Purple Light
-6693 Herald of Green Light
 6693 Herald of Green Light
 5982 The Sanctuary in the Sky
 5982 The Sanctuary in the Sky
@@ -40,8 +36,12 @@
 4861 Solemn Judgment
 6278 Threatening Roar
 4844 Pot of Greed
-4886 Waboku
-4886 Waboku
+5114 Torrential Tribute
+4887 Mirror Force
+4911 Painful Choice
+4812 Graceful Charity
+4343 Raigeki
+4898 Snatch Steal
 
 [extra]  # 0 cards
 

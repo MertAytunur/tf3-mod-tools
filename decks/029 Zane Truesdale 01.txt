@@ -13,19 +13,15 @@
 6390 Cyber Dragon
 7193 Hunter Dragon
 7193 Hunter Dragon
-7193 Hunter Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 6118 Masked Dragon
 7094 Exploder Dragon
-7094 Exploder Dragon
-5030 Twin-Headed Behemoth
 4054 Sangan
 6939 Card Trooper
 4891 Heavy Storm
 4909 Mystical Space Typhoon
 4842 Monster Reborn
-4966 Premature Burial
 5236 Foolish Burial
 5236 Foolish Burial
 7570 Allure of Darkness
@@ -42,6 +38,10 @@
 4861 Solemn Judgment
 4860 Change of Heart
 5400 Bottomless Trap Hole
+4984 Time Seal
+4678 Harpie's Feather Duster
+4812 Graceful Charity
+5433 Mirage of Nightmare
 
 [extra]  # 10 cards
 5502 F.G.D.

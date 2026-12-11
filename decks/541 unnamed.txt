@@ -4,14 +4,11 @@
 [main]  # 40 cards
 7346 Beast King Barbaros
 7346 Beast King Barbaros
-7346 Beast King Barbaros
-6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 6200 Fusilier Dragon, the Dual-Mode Beast
 5145 Goblin Attack Force
 5145 Goblin Attack Force
 5145 Goblin Attack Force
-6599 Chainsaw Insect
 6599 Chainsaw Insect
 6599 Chainsaw Insect
 6418 Goblin Elite Attack Force
@@ -41,7 +38,10 @@
 5400 Bottomless Trap Hole
 5400 Bottomless Trap Hole
 7400 Dimensional Prison
-4989 Call of the Haunted
+4812 Graceful Charity
+4860 Change of Heart
+5433 Mirage of Nightmare
+4898 Snatch Steal
 
 [extra]  # 0 cards
 
